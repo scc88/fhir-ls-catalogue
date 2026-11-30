@@ -20,13 +20,9 @@ Each view has its own URL fragment, for example `type3.html#reverse/PlanDefiniti
 
 ## Rebuild the data
 
-```bash
-python3 sakura-bloom-r2/showcase/pqi-types/build_pqi_types.py
-```
-
-Run it after the examples in `sakura-bloom-r2/fhir/pqi-types/` change. The output is deterministic.
+The scripts that build this content are maintained separately and are not part of this repository. The data is rebuilt whenever the examples in `sakura-bloom-r2/fhir/pqi-types/` change. The output is deterministic.
 
 The build still resolves any canonical reference a bundle does not carry from
 `sakura-bloom-r2/fhir/dossier/sakura-bloom-r2-dossier-collection.json` and stores it in `PQIDATA.resources.registry`;
-since `fix_pqi_types.py` was run on the examples, that list is empty and the Type 3 link-integrity view reports that
+since the examples were fixed, that list is empty and the Type 3 link-integrity view reports that
 every reference resolves.

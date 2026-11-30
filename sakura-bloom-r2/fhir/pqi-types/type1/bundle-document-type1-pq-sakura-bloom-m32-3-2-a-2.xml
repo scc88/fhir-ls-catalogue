@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="bundle-document-type1-pq-sakura-bloom-m32-3-2-a-2"/>
+  <meta>
+    <profile value="http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Bundle-document-type1-pq"/>
+    <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+      <code value="HTEST"/>
+      <display value="test health data"/>
+    </security>
+  </meta>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:uuid:409d214f-8080-5c7f-8059-648995d9abe3"/>
+  </identifier>
+  <type value="document"/>
+  <timestamp value="2026-11-21T00:00:00Z"/>
+  <entry>
+    <fullUrl value="http://example.org/sakura-bloom-r2/fhir/Composition/sakura-bloom-m32-3-2-a-2-type1"/>
+    <resource>
+      <Composition>
+        <id value="sakura-bloom-m32-3-2-a-2-type1"/>
+        <meta>
+          <profile value="http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Composition-type1-pq"/>
+          <security>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+            <code value="HTEST"/>
+            <display value="test health data"/>
+          </security>
+        </meta>
+        <text>
+          <status value="additional"/>
+          <div xmlns="http://www.w3.org/1999/xhtml"><p><b>Synthetic example data.</b> This document is fictitious. Its content comes from the ICH M4Q(R2) Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the synthetic example data of the HL7 FHIR PQI team. Content none of these provide is synthetic and marked where it appears. It does not describe a real product, company or authorization.</p></div>
+        </text>
+        <identifier>
+          <system value="http://example.org/sakura-bloom-r2/fhir/document-id"/>
+          <value value="sakura-bloom-m32-3-2-a-2-type1"/>
+        </identifier>
+        <status value="final"/>
+        <type>
+          <coding>
+            <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-document-type"/>
+            <code value="m3-2-quality"/>
+          </coding>
+        </type>
+        <category>
+          <coding>
+            <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-maturity-type"/>
+            <code value="type-1"/>
+          </coding>
+        </category>
+        <subject>
+          <display value="Sakura Bloom 20 mg film-coated tablets"/>
+        </subject>
+        <date value="2025-09-15"/>
+        <author>
+          <display value="Sakura Pharma"/>
+        </author>
+        <title value="3.2.A.2 Adventitious Agents Safety Evaluation - Sakura Bloom 20 mg film-coated tablets (ICH SakuraBloom mock-up, PQI Type 1)"/>
+        <section>
+          <title value="Adventitious Agents Safety Evaluation"/>
+          <code>
+            <coding>
+              <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq"/>
+              <code value="3.2.A.2"/>
+              <display value="Adventitious Agents Safety Evaluation"/>
+            </coding>
+          </code>
+          <text>
+            <status value="additional"/>
+            <div xmlns="http://www.w3.org/1999/xhtml"><p>Sakura Bloom 20 mg film-coated tablets contain no materials of human origin. The only material of animal origin is lactose monohydrate, which is derived from bovine milk fit for human consumption (3.2.P.4.5). No viral safety evaluation is needed.</p><p><i>Synthetic content written for the PQI examples, based on the FDA example Quality Overall Summaries and the FHIR PQI team's synthetic example data. It is not part of the ICH Sakura Bloom mock-up.</i></p></div>
+          </text>
+        </section>
+      </Composition>
+    </resource>
+  </entry>
+</Bundle>

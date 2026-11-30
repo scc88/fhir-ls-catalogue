@@ -1,0 +1,102 @@
+{
+ "resourceType": "Bundle",
+ "id": "bundle-document-type1-pq-sakura-bloom-m32-3-2-a-1",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Bundle-document-type1-pq"
+  ],
+  "security": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "code": "HTEST",
+    "display": "test health data"
+   }
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:9a28a332-66aa-59a1-b4a6-c98d9a4cc0cb"
+ },
+ "type": "document",
+ "timestamp": "2026-11-21T00:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Composition/sakura-bloom-m32-3-2-a-1-type1",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "sakura-bloom-m32-3-2-a-1-type1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Composition-type1-pq"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "additional",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Synthetic example data.</b> This document is fictitious. Its content comes from the ICH M4Q(R2) Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the synthetic example data of the HL7 FHIR PQI team. Content none of these provide is synthetic and marked where it appears. It does not describe a real product, company or authorization.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/document-id",
+      "value": "sakura-bloom-m32-3-2-a-1-type1"
+     }
+    ],
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-document-type",
+       "code": "m3-2-quality"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-maturity-type",
+        "code": "type-1"
+       }
+      ]
+     }
+    ],
+    "subject": [
+     {
+      "display": "Sakura Bloom 20 mg film-coated tablets"
+     }
+    ],
+    "author": [
+     {
+      "display": "Sakura Pharma"
+     }
+    ],
+    "date": "2025-09-15",
+    "title": "3.2.A.1 Facilities and Equipment - Sakura Bloom 20 mg film-coated tablets (ICH SakuraBloom mock-up, PQI Type 1)",
+    "section": [
+     {
+      "title": "Facilities and Equipment",
+      "code": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq",
+         "code": "3.2.A.1",
+         "display": "Facilities and Equipment"
+        }
+       ]
+      },
+      "text": {
+       "status": "additional",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h3>3.2.FA Facilities</h3><p>e.g. Site Master File or GMP certificate as per regional guidelines.</p></div>"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

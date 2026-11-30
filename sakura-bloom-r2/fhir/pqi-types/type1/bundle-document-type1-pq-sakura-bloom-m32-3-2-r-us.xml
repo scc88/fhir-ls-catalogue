@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="bundle-document-type1-pq-sakura-bloom-m32-3-2-r-us"/>
+  <meta>
+    <profile value="http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Bundle-document-type1-pq"/>
+    <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+      <code value="HTEST"/>
+      <display value="test health data"/>
+    </security>
+  </meta>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:uuid:b51aab53-5c54-51c9-8f9c-d108627f32be"/>
+  </identifier>
+  <type value="document"/>
+  <timestamp value="2026-11-21T00:00:00Z"/>
+  <entry>
+    <fullUrl value="http://example.org/sakura-bloom-r2/fhir/Composition/sakura-bloom-m32-3-2-r-us-type1"/>
+    <resource>
+      <Composition>
+        <id value="sakura-bloom-m32-3-2-r-us-type1"/>
+        <meta>
+          <profile value="http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Composition-type1-pq"/>
+          <security>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+            <code value="HTEST"/>
+            <display value="test health data"/>
+          </security>
+        </meta>
+        <text>
+          <status value="additional"/>
+          <div xmlns="http://www.w3.org/1999/xhtml"><p><b>Synthetic example data.</b> This document is fictitious. Its content comes from the ICH M4Q(R2) Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the synthetic example data of the HL7 FHIR PQI team. Content none of these provide is synthetic and marked where it appears. It does not describe a real product, company or authorization.</p></div>
+        </text>
+        <identifier>
+          <system value="http://example.org/sakura-bloom-r2/fhir/document-id"/>
+          <value value="sakura-bloom-m32-3-2-r-us-type1"/>
+        </identifier>
+        <status value="final"/>
+        <type>
+          <coding>
+            <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-document-type"/>
+            <code value="m3-2-quality"/>
+          </coding>
+        </type>
+        <category>
+          <coding>
+            <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-maturity-type"/>
+            <code value="type-1"/>
+          </coding>
+        </category>
+        <subject>
+          <display value="Sakura Bloom 20 mg film-coated tablets"/>
+        </subject>
+        <date value="2025-09-15"/>
+        <author>
+          <display value="Sakura Pharma"/>
+        </author>
+        <title value="3.2.R Regional Information - Sakura Bloom 20 mg film-coated tablets (ICH SakuraBloom mock-up, PQI Type 1) - United States"/>
+        <section>
+          <title value="Regional Information"/>
+          <code>
+            <coding>
+              <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq"/>
+              <code value="3.2.R"/>
+              <display value="Regional Information"/>
+            </coding>
+          </code>
+          <text>
+            <status value="additional"/>
+            <div xmlns="http://www.w3.org/1999/xhtml"><p>Regional information for the United States. Sub-sections use the regulator's own headings.</p></div>
+          </text>
+          <section>
+            <title value="2.3.3.FA Facilities_USA"/>
+            <code>
+              <text value="US regional information: 2.3.3.FA Facilities_USA"/>
+            </code>
+            <text>
+              <status value="additional"/>
+              <div xmlns="http://www.w3.org/1999/xhtml"><h3>2.3.3.FA Facilities_USA</h3><h4>1 Manufacturer (s) - Drug Substance/Substance intermediates (CP-6 &amp; CP-7)</h4><p>Table 1-1 Manufacturer of Drug Substance</p><table border="1"><tr><td>Name/Address/Contact</td><td>FEI#</td><td>Responsibilities</td></tr><tr><td>Leukocare Science 123 Roarstreet  Kingston 12401 New York</td><td>3002867098</td><td>Development laboratory used for characterization study</td></tr><tr><td>IROHA-corp. Jiangkou R&amp;D Park, No.10867, Huangyan China-250105</td><td>3002867083</td><td>DMF holder, Manufacturing of Intermediates, Manufacturing of drug substance, Quality control (including IPC and release, Stebility testing, Storage used for packaged final drug substance</td></tr><tr><td>Warehouse Yaohai No.88 Dayu Road Hefei China-250105</td><td>3002867099</td><td>Alternative Warehouse used for packaged final drug substance</td></tr></table><h4>2. Manufacturer (s) - Drug Product</h4><p>Table 1-2 Manufacturer of Drug Product</p><table border="1"><tr><td>Site</td><td>FEI#</td><td>Responsibilities</td></tr><tr><td>Aparna Pharmaceutical Manufacturing Pte. Ltd.,  10 Green Road Gulshan Bangladesh</td><td>489236805</td><td>Manufacture of the drug product In-process control testing Analytical testing of the drug product Excipient testing Stability testing of the drug product</td></tr><tr><td>Kunchen SA   Mangelsfeld  97708 Bad Bocklet-Großenbach  Germany</td><td>415714629</td><td>Analytical testing of the drug product (Only microbiological testing)</td></tr><tr><td>Dakina Analytica SA  Via Nociola    6600 Locarno  Switzerland</td><td>487977499</td><td>Analytical testing of the drug product (all tests except microbiological testing)</td></tr><tr><td>Pack Alpha Group  Pfeffingerstrasse 42  4153 Reinach BL  Switzerland</td><td>484672803</td><td>Primary and secondary packaging of the drug product</td></tr><tr><td>Cocopharma AG  Strasse 3  4133 Pratteln   Switzerland</td><td>494124732</td><td>Primary packaging of the drug product</td></tr></table></div>
+            </text>
+          </section>
+          <section>
+            <title value="3.2.DP.M Manufacture - US addendum (Sakura Bloom) [APM][FCT][20 mg]"/>
+            <code>
+              <text value="US regional information: 3.2.DP.M Manufacture - US addendum (Sakura Bloom) [APM][FCT][20 mg]"/>
+            </code>
+            <text>
+              <status value="additional"/>
+              <div xmlns="http://www.w3.org/1999/xhtml"><h3>3.2.DP.M Manufacture - US addendum (Sakura Bloom) [APM][FCT][20 mg]</h3><h3>3.2.DP.M.1 Description of manufacturing process</h3><p>Batch records [BMR_Placeholder]</p></div>
+            </text>
+          </section>
+        </section>
+      </Composition>
+    </resource>
+  </entry>
+</Bundle>

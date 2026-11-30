@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="bundle-document-type1-pq-sakura-bloom-m32-3-2-s-6"/>
+  <meta>
+    <profile value="http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Bundle-document-type1-pq"/>
+    <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+      <code value="HTEST"/>
+      <display value="test health data"/>
+    </security>
+  </meta>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:uuid:347af1d2-6a97-5e3d-9d4a-10a560182305"/>
+  </identifier>
+  <type value="document"/>
+  <timestamp value="2026-11-21T00:00:00Z"/>
+  <entry>
+    <fullUrl value="http://example.org/sakura-bloom-r2/fhir/Composition/sakura-bloom-m32-3-2-s-6-type1"/>
+    <resource>
+      <Composition>
+        <id value="sakura-bloom-m32-3-2-s-6-type1"/>
+        <meta>
+          <profile value="http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Composition-type1-pq"/>
+          <security>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+            <code value="HTEST"/>
+            <display value="test health data"/>
+          </security>
+        </meta>
+        <text>
+          <status value="additional"/>
+          <div xmlns="http://www.w3.org/1999/xhtml"><p><b>Synthetic example data.</b> This document is fictitious. Its content comes from the ICH M4Q(R2) Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the synthetic example data of the HL7 FHIR PQI team. Content none of these provide is synthetic and marked where it appears. It does not describe a real product, company or authorization.</p></div>
+        </text>
+        <identifier>
+          <system value="http://example.org/sakura-bloom-r2/fhir/document-id"/>
+          <value value="sakura-bloom-m32-3-2-s-6-type1"/>
+        </identifier>
+        <status value="final"/>
+        <type>
+          <coding>
+            <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-document-type"/>
+            <code value="m3-2-quality"/>
+          </coding>
+        </type>
+        <category>
+          <coding>
+            <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-maturity-type"/>
+            <code value="type-1"/>
+          </coding>
+        </category>
+        <subject>
+          <display value="Sakuramil (IROHA-corp)"/>
+        </subject>
+        <date value="2025-09-15"/>
+        <author>
+          <display value="Sakura Pharma"/>
+        </author>
+        <title value="3.2.S.6 Container Closure System - Sakura Bloom 20 mg film-coated tablets (ICH SakuraBloom mock-up, PQI Type 1)"/>
+        <section>
+          <title value="Container Closure System"/>
+          <code>
+            <coding>
+              <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq"/>
+              <code value="3.2.S.6"/>
+              <display value="Container Closure System"/>
+            </coding>
+          </code>
+          <text>
+            <status value="additional"/>
+            <div xmlns="http://www.w3.org/1999/xhtml"><h3>2.3.3.DS.S Storage (Sakuramil) [IROHA-corp]</h3><h3>2.3.3.DS.S.1 Container closure system</h3><p>Table 1-1 Overview of Packaging Material</p><table border="1"><tr><td>Packaging components</td><td>Description / Type</td><td>Material</td><td>Specification</td></tr><tr><td>Packaging Material</td><td /><td /><td /></tr><tr><td>Primary</td><td>Polyethylene bags closed with tie-wrap</td><td>Low density polyethylene (LDPE)</td><td>[[Table 1‑2 Primary Packaging specification: Polyethylene Bags (LDPE bags)]]</td></tr><tr><td>Secondary</td><td>Is not considered as functional component</td><td>N/A</td><td>N/A</td></tr></table><h5>Primary Packaging specification: Polyethylene Bags (LDPE bags)</h5><p>Table 1‑2 Primary Packaging specification: Polyethylene Bags (LDPE bags)</p><table border="1"><tr><td>Polyethylene Bags</td><td /></tr><tr><td>Test and method</td><td>Requirement</td></tr><tr><td>Description</td><td /></tr><tr><td>Appearance</td><td>transparent clean bag, without foreign particles or greasy spots, without holes and other defects</td></tr><tr><td>Colour</td><td>natural colour of resin</td></tr><tr><td>Identification of the plastic</td><td /></tr><tr><td>by Infrared spectroscopy (IR)</td><td>corresponding to the reference spectrum</td></tr><tr><td>Physical Testing</td><td /></tr><tr><td>Leakage:</td><td>corresponding</td></tr><tr><td>Dimensions</td><td /></tr><tr><td>Thickness</td><td>100 µm ± 13 %</td></tr></table><h3>2.3.3.DS.S.2 Stability, storage conditions, and retest period/shelf life</h3><h5>Re-test period and storage condition</h5><table border="1"><tr><td>Re-test period</td><td>36 months</td></tr><tr><td>Storage condition</td><td>15°C- 30 °C</td></tr></table><h5>Post-approval stability commitment</h5><p>IROHA-corp. commits to place the required number of production batches of active pharmaceutical ingredient on the stability program when there are any post approval changes that require new stability studies (according to the ICH Guidelines)..</p><p>In addition, at least one regular production batch of active pharmaceutical ingredient will be placed on the long-term stability program each year if production occurs.</p><p>Stability schedule is following as outlined in [[Post Approval Stability Protocol]]</p><h5>Post Approval Stability Protocol</h5><p>Stability studies of post-approval batches will be set up as follows</p><p>Quality characters</p><table border="1"><tr><td>Quality Characteristics</td><td /></tr><tr><td>No.1</td><td>Description</td></tr><tr><td>No.2</td><td>Identification (IR)</td></tr><tr><td>No.3</td><td>Identification (HPLC)</td></tr><tr><td>No.4</td><td>Related substances (HPLC)</td></tr><tr><td>No. 5</td><td>Assay (HPLC)</td></tr></table><p>For details on limits and test procedures, please see [[2.3.3.DS.C Control (Sakuramil) [IROHA-corp]]]</p><p>Follow-up stability protocol</p><table border="1"><tr><td /><td>Storage Conditions</td><td>Test intervals (months)</td></tr><tr><td>Long-term stability</td><td>30°C ± 2°C / 75% RH ± 5% RH</td><td>0, 6, 12, 24, 36</td></tr></table><p>Test program</p><table border="1"><tr><td /><td>0</td><td>6</td><td>12</td><td>24</td><td>36</td></tr><tr><td>No.1</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>No.2</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>No.3</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>No.4</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>No.5</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr></table></div>
+          </text>
+        </section>
+      </Composition>
+    </resource>
+  </entry>
+</Bundle>

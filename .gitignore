@@ -1,3 +1,10 @@
 # macOS Finder metadata
 .DS_Store
 **/.DS_Store
+
+# Private generators and build scripts live outside this repo (Documents/Github/private-generators); never commit them
+*.py
+__pycache__/
+*.pyc
+sakura-bloom-r2/generator/
+showcases/epi-types/build/

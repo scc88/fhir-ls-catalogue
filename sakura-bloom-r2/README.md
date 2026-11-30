@@ -94,6 +94,4 @@ The warnings are expected. They are: no terminology server (UCUM/EDQM codes not 
 
 ## Rebuild
 
-```bash
-python3 generator/build.py source/sakura-bloom-r2-extract.json   # OUT=<dir> to change the output folder
-```
+The scripts that build this content are maintained separately and are not part of this repository.

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="bundle-document-type1-pq-sakura-bloom-m32-3-2-p-1"/>
+  <meta>
+    <profile value="http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Bundle-document-type1-pq"/>
+    <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+      <code value="HTEST"/>
+      <display value="test health data"/>
+    </security>
+  </meta>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:uuid:dfa67807-191f-5436-b876-370801654d9d"/>
+  </identifier>
+  <type value="document"/>
+  <timestamp value="2026-11-21T00:00:00Z"/>
+  <entry>
+    <fullUrl value="http://example.org/sakura-bloom-r2/fhir/Composition/sakura-bloom-m32-3-2-p-1-type1"/>
+    <resource>
+      <Composition>
+        <id value="sakura-bloom-m32-3-2-p-1-type1"/>
+        <meta>
+          <profile value="http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Composition-type1-pq"/>
+          <security>
+            <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+            <code value="HTEST"/>
+            <display value="test health data"/>
+          </security>
+        </meta>
+        <text>
+          <status value="additional"/>
+          <div xmlns="http://www.w3.org/1999/xhtml"><p><b>Synthetic example data.</b> This document is fictitious. Its content comes from the ICH M4Q(R2) Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the synthetic example data of the HL7 FHIR PQI team. Content none of these provide is synthetic and marked where it appears. It does not describe a real product, company or authorization.</p></div>
+        </text>
+        <identifier>
+          <system value="http://example.org/sakura-bloom-r2/fhir/document-id"/>
+          <value value="sakura-bloom-m32-3-2-p-1-type1"/>
+        </identifier>
+        <status value="final"/>
+        <type>
+          <coding>
+            <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-document-type"/>
+            <code value="m3-2-quality"/>
+          </coding>
+        </type>
+        <category>
+          <coding>
+            <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-maturity-type"/>
+            <code value="type-1"/>
+          </coding>
+        </category>
+        <subject>
+          <display value="Sakura Bloom 20 mg film-coated tablets"/>
+        </subject>
+        <date value="2025-09-15"/>
+        <author>
+          <display value="Sakura Pharma"/>
+        </author>
+        <title value="3.2.P.1 Description and Composition of the Drug Product - Sakura Bloom 20 mg film-coated tablets (ICH SakuraBloom mock-up, PQI Type 1)"/>
+        <section>
+          <title value="Description and Composition of the Drug Product"/>
+          <code>
+            <coding>
+              <system value="http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq"/>
+              <code value="3.2.P.1"/>
+              <display value="Description and Composition of the Drug Product"/>
+            </coding>
+          </code>
+          <text>
+            <status value="additional"/>
+            <div xmlns="http://www.w3.org/1999/xhtml"><h3>2.3.3.DP.D Description (Sakura Bloom)[APARNA-pharm][FCT][20 mg]</h3><h3>1 Description</h3><p>Sakura Bloom 20 mg Film-coated tablet is an immediate release dosage form for oral administration.</p><h4>1.1 Description of the drug product</h4><p>Pale red colored, round, biconvex film-coated tablet, debossed with ‘SB’ on one side and ‘20’ on the other side.</p><h3>2 Composition</h3><h5>Table 1 Composition of the drug product</h5><table border="1"><tr><td>Ingredients</td><td>Amount per film-coated tablet (mg)</td><td>Function</td><td>Reference to standards</td></tr><tr><td>Tablet core</td><td /><td /><td /></tr><tr><td>Sakuramil</td><td>20.00</td><td>Active ingredient</td><td>In-house</td></tr><tr><td>Lactose monohydrate/Lactose hydrate</td><td>136.00</td><td>Diluent</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Cellulose, microcrystalline/ Microcrystalline cellulose</td><td>20.00</td><td>Diluent</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Croscarmellose sodium</td><td>10.00</td><td>Disintegrant</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Hydroxypropyl cellulose</td><td>6.00</td><td>Binder</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Sub-total granulate</td><td>192.00</td><td /><td /></tr><tr><td>Magnesium stearate¹</td><td>2.00</td><td>Lubricant</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Weight of the tablet core</td><td>194.00</td><td /><td /></tr><tr><td>Film-coating</td><td /><td /><td /></tr><tr><td>Basic coating premix, red</td><td>6.00</td><td>Coating agent</td><td>In-house</td></tr><tr><td>Water, purified/Purified water²</td><td>q. s</td><td>Solvent for coating suspension</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Total coating weight</td><td>6.00</td><td /><td /></tr><tr><td>Total weight of film-coated tablet</td><td>200.00</td><td /><td /></tr></table><p>¹ Vegetable origin.</p><p>² Removed during processing.</p><h5>Table 2 Quantity of coating premix ingredients per film-coated tablet</h5><table border="1"><tr><td>Ingredients</td><td>Amount per film-coated tablet (mg)</td><td>Function</td><td>Reference to standards</td></tr><tr><td>Basic coating premix red¹</td><td /><td /><td /></tr><tr><td>Hypromellose</td><td>4.80</td><td>Film-forming agent</td><td>Ph. Eur., USP, JP</td></tr><tr><td>Macrogol (type 6000)/ Polyethylene glycol (6000)/ Macrogol 6000</td><td>0.60</td><td>Polishing agent</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Titanium dioxide (E 171)²/ Titanium oxide</td><td>0.60</td><td>Opacifier</td><td>Ph. Eur., Regulation (EU) 231/2012³, USP/NF, JP</td></tr><tr><td>Iron oxide, red (E 172)²/  Ferric oxide/ Red Ferric oxide</td><td>q. s</td><td>Colorant</td><td>Ph. Eur., Regulation (EU) 231/2012³, USP/NF, JP</td></tr></table><p>¹ The coating premix is a commercially available product. Minor adaptations in the quantitative composition of each coating premix may be needed to match the exact color shade of the defined color reference.</p><p>² E: Official European Union numbering system for food additives including colorants</p><p>³ Regulation (EU) 231/2012: Commission regulation (EU) laying down specifications for food additives including colorants</p><h3>3 Type of container closure system</h3><p>High-Density Polyethylene (HDPE) Bottle and Polyamide/Aluminum/ Polyvinyl Chloride (PA/AL/PVC) blister. Further information on the container closure system is provided in Section [[2.3.3.DP.S Storage (Sakura Bloom)[APM][FCT][20 mg] ]].</p></div>
+          </text>
+        </section>
+      </Composition>
+    </resource>
+  </entry>
+</Bundle>
