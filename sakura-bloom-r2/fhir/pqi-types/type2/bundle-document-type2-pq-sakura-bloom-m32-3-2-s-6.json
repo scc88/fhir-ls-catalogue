@@ -1,0 +1,2125 @@
+{
+ "resourceType": "Bundle",
+ "id": "bundle-document-type2-pq-sakura-bloom-m32-3-2-s-6",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Bundle-document-type2-pq"
+  ],
+  "security": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "code": "HTEST",
+    "display": "test health data"
+   }
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:0a7380ff-973e-5926-ac01-dbea8464d541"
+ },
+ "type": "document",
+ "timestamp": "2026-11-21T00:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Composition/sakura-bloom-m32-3-2-s-6-type2",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "sakura-bloom-m32-3-2-s-6-type2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Composition-type2-pq"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "additional",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Synthetic example data.</b> This document is fictitious. Its content comes from the ICH M4Q(R2) Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the synthetic example data of the HL7 FHIR PQI team. Content none of these provide is synthetic and marked where it appears. It does not describe a real product, company or authorization.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/document-id",
+      "value": "sakura-bloom-m32-3-2-s-6-type2"
+     }
+    ],
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-document-type",
+       "code": "m3-2-quality"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-maturity-type",
+        "code": "type-2"
+       }
+      ]
+     }
+    ],
+    "subject": [
+     {
+      "reference": "SubstanceDefinition/sakuramil",
+      "display": "Sakuramil (IROHA-corp)"
+     }
+    ],
+    "author": [
+     {
+      "reference": "Organization/sakura-pharma",
+      "display": "Sakura Pharma"
+     }
+    ],
+    "date": "2025-09-15",
+    "title": "3.2.S.6 Container Closure System - Sakura Bloom 20 mg film-coated tablets (ICH SakuraBloom mock-up, PQI Type 2)",
+    "section": [
+     {
+      "title": "Product data",
+      "code": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq",
+         "code": "pqi-product-data",
+         "display": "Product data"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><tr><th>Resource</th><th>Name</th></tr><tr><td>SubstanceDefinition/cp-4</td><td>CP-4</td></tr><tr><td>SubstanceDefinition/cp-6</td><td>CP-6</td></tr><tr><td>SubstanceDefinition/cp-7</td><td>CP-7</td></tr><tr><td>SubstanceDefinition/cp-8</td><td>CP-8</td></tr><tr><td>SubstanceDefinition/cp-9-1</td><td>CP-9-1</td></tr><tr><td>Organization/sakura-pharma</td><td>Sakura Pharmaceuticals Company, LTD</td></tr><tr><td>Organization/iroha-corp</td><td>IROHA-corp.</td></tr><tr><td>Organization/aparna-pharm</td><td>Aparna Pharmaceutical Manufacturing Pte. Ltd.</td></tr><tr><td>Organization/kunchen-sa</td><td>Kunchen SA</td></tr><tr><td>Organization/dakina-analytica</td><td>Dakina Analytica SA</td></tr><tr><td>Organization/pack-alpha</td><td>Pack Alpha Group</td></tr><tr><td>Organization/cocopharma</td><td>Cocopharma AG</td></tr><tr><td>Organization/leukocare-science</td><td>Leukocare Science</td></tr><tr><td>Organization/warehouse-yaohai</td><td>Warehouse Yaohai</td></tr><tr><td>Organization/heto-corp</td><td>HETO-corp.</td></tr><tr><td>Organization/abcr-gmbh</td><td>abcr GmbH</td></tr></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "SubstanceDefinition/cp-4"
+       },
+       {
+        "reference": "SubstanceDefinition/cp-6"
+       },
+       {
+        "reference": "SubstanceDefinition/cp-7"
+       },
+       {
+        "reference": "SubstanceDefinition/cp-8"
+       },
+       {
+        "reference": "SubstanceDefinition/cp-9-1"
+       },
+       {
+        "reference": "Organization/sakura-pharma"
+       },
+       {
+        "reference": "Organization/iroha-corp"
+       },
+       {
+        "reference": "Organization/aparna-pharm"
+       },
+       {
+        "reference": "Organization/kunchen-sa"
+       },
+       {
+        "reference": "Organization/dakina-analytica"
+       },
+       {
+        "reference": "Organization/pack-alpha"
+       },
+       {
+        "reference": "Organization/cocopharma"
+       },
+       {
+        "reference": "Organization/leukocare-science"
+       },
+       {
+        "reference": "Organization/warehouse-yaohai"
+       },
+       {
+        "reference": "Organization/heto-corp"
+       },
+       {
+        "reference": "Organization/abcr-gmbh"
+       }
+      ]
+     },
+     {
+      "title": "Container Closure System",
+      "code": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq",
+         "code": "3.2.S.6",
+         "display": "Container Closure System"
+        }
+       ]
+      },
+      "text": {
+       "status": "additional",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h3>2.3.3.DS.S Storage (Sakuramil) [IROHA-corp]</h3><h3>2.3.3.DS.S.1 Container closure system</h3><p>Table 1-1 Overview of Packaging Material</p><table border=\"1\"><tr><td>Packaging components</td><td>Description / Type</td><td>Material</td><td>Specification</td></tr><tr><td>Packaging Material</td><td /><td /><td /></tr><tr><td>Primary</td><td>Polyethylene bags closed with tie-wrap</td><td>Low density polyethylene (LDPE)</td><td>[[Table 1‑2 Primary Packaging specification: Polyethylene Bags (LDPE bags)]]</td></tr><tr><td>Secondary</td><td>Is not considered as functional component</td><td>N/A</td><td>N/A</td></tr></table><h5>Primary Packaging specification: Polyethylene Bags (LDPE bags)</h5><p>Table 1‑2 Primary Packaging specification: Polyethylene Bags (LDPE bags)</p><table border=\"1\"><tr><td>Polyethylene Bags</td><td /></tr><tr><td>Test and method</td><td>Requirement</td></tr><tr><td>Description</td><td /></tr><tr><td>Appearance</td><td>transparent clean bag, without foreign particles or greasy spots, without holes and other defects</td></tr><tr><td>Colour</td><td>natural colour of resin</td></tr><tr><td>Identification of the plastic</td><td /></tr><tr><td>by Infrared spectroscopy (IR)</td><td>corresponding to the reference spectrum</td></tr><tr><td>Physical Testing</td><td /></tr><tr><td>Leakage:</td><td>corresponding</td></tr><tr><td>Dimensions</td><td /></tr><tr><td>Thickness</td><td>100 µm ± 13 %</td></tr></table><h3>2.3.3.DS.S.2 Stability, storage conditions, and retest period/shelf life</h3><h5>Re-test period and storage condition</h5><table border=\"1\"><tr><td>Re-test period</td><td>36 months</td></tr><tr><td>Storage condition</td><td>15°C- 30 °C</td></tr></table><h5>Post-approval stability commitment</h5><p>IROHA-corp. commits to place the required number of production batches of active pharmaceutical ingredient on the stability program when there are any post approval changes that require new stability studies (according to the ICH Guidelines)..</p><p>In addition, at least one regular production batch of active pharmaceutical ingredient will be placed on the long-term stability program each year if production occurs.</p><p>Stability schedule is following as outlined in [[Post Approval Stability Protocol]]</p><h5>Post Approval Stability Protocol</h5><p>Stability studies of post-approval batches will be set up as follows</p><p>Quality characters</p><table border=\"1\"><tr><td>Quality Characteristics</td><td /></tr><tr><td>No.1</td><td>Description</td></tr><tr><td>No.2</td><td>Identification (IR)</td></tr><tr><td>No.3</td><td>Identification (HPLC)</td></tr><tr><td>No.4</td><td>Related substances (HPLC)</td></tr><tr><td>No. 5</td><td>Assay (HPLC)</td></tr></table><p>For details on limits and test procedures, please see [[2.3.3.DS.C Control (Sakuramil) [IROHA-corp]]]</p><p>Follow-up stability protocol</p><table border=\"1\"><tr><td /><td>Storage Conditions</td><td>Test intervals (months)</td></tr><tr><td>Long-term stability</td><td>30°C ± 2°C / 75% RH ± 5% RH</td><td>0, 6, 12, 24, 36</td></tr></table><p>Test program</p><table border=\"1\"><tr><td /><td>0</td><td>6</td><td>12</td><td>24</td><td>36</td></tr><tr><td>No.1</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>No.2</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>No.3</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>No.4</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>No.5</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr></table></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/sakuramil",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "sakuramil",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc81f89f56d478fe7ac949"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Sakuramil</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://cas.org",
+      "value": "262352-13-6"
+     }
+    ],
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Chemical (small molecule)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "In-house"
+     }
+    ],
+    "description": "Sakuramil (company code CP-9), the drug substance of Sakura Bloom 20 mg film-coated tablets.",
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp",
+      "display": "IROHA-corp.",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-site-utilization-pq",
+        "valueCoding": {
+         "system": "http://terminology.hl7.org/CodeSystem/product-site-utilization-type",
+         "code": "Primary manufacturing",
+         "display": "Primary Manufacturing"
+        }
+       }
+      ]
+     }
+    ],
+    "characterization": [
+     {
+      "technique": {
+       "text": "Mass spectrometry (ESI positive, Shimadzu LCM-IT-TOF)"
+      },
+      "description": "m/z 614.504 observed (predicted 614.505) on CP-9 primary working standard"
+     },
+     {
+      "technique": {
+       "text": "1H NMR (Bruker 500 MHz, D2O)"
+      }
+     },
+     {
+      "technique": {
+       "text": "13C NMR (Bruker 500 MHz, D2O)"
+      }
+     }
+    ],
+    "property": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "appearance",
+         "display": "Appearance"
+        }
+       ],
+       "text": "Appearance"
+      },
+      "valueCodeableConcept": {
+       "text": "White solid"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "solubility-water",
+         "display": "Solubility purified water"
+        }
+       ],
+       "text": "Solubility purified water"
+      },
+      "valueQuantity": {
+       "value": 0.05,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Solubility in ethanol (RT)"
+      },
+      "valueQuantity": {
+       "value": 45,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Solubility in acetone (RT)"
+      },
+      "valueQuantity": {
+       "value": 71.3,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - Deionized water"
+      },
+      "valueQuantity": {
+       "value": 0.05,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - 0.1 N HCl"
+      },
+      "valueQuantity": {
+       "comparator": "<",
+       "value": 0.01,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 1.2,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - Acetate buffer"
+      },
+      "valueQuantity": {
+       "value": 5.0,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 4.5,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - Phosphate buffer"
+      },
+      "valueQuantity": {
+       "value": 3.2,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 6.8,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - 0.1 N NaOH"
+      },
+      "valueQuantity": {
+       "value": 5.1,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 8.0,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "pH",
+         "display": "pH"
+        }
+       ],
+       "text": "pH"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-range-pq",
+        "valueRange": {
+         "low": {
+          "value": 5.0,
+          "unit": "pH",
+          "system": "http://unitsofmeasure.org",
+          "code": "[pH]"
+         },
+         "high": {
+          "value": 9.0,
+          "unit": "pH",
+          "system": "http://unitsofmeasure.org",
+          "code": "[pH]"
+         }
+        }
+       }
+      ],
+      "valueCodeableConcept": {
+       "text": "5.0 - 9.0 (RT)"
+      }
+     },
+     {
+      "type": {
+       "text": "pKa (carboxylate)"
+      },
+      "valueQuantity": {
+       "value": 12.6
+      }
+     },
+     {
+      "type": {
+       "text": "pKa (phenol CF3)"
+      },
+      "valueQuantity": {
+       "value": 15.3
+      }
+     },
+     {
+      "type": {
+       "text": "pKa (carbamate)"
+      },
+      "valueQuantity": {
+       "value": 24.2
+      }
+     },
+     {
+      "type": {
+       "text": "Partition coefficient (log P, n-octanol/water)"
+      },
+      "valueQuantity": {
+       "value": 6.3
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "hygroscopy",
+         "display": "Hygroscopy"
+        }
+       ],
+       "text": "Hygroscopy"
+      },
+      "valueCodeableConcept": {
+       "text": "Not hygroscopic"
+      }
+     },
+     {
+      "type": {
+       "text": "Melting point"
+      },
+      "valueQuantity": {
+       "value": 174,
+       "unit": "°C",
+       "system": "http://unitsofmeasure.org",
+       "code": "Cel"
+      }
+     },
+     {
+      "type": {
+       "text": "Polymorphism"
+      },
+      "valueCodeableConcept": {
+       "text": "Only one polymorph observed in synthetic manufacture and extensive polymorph screening"
+      }
+     },
+     {
+      "type": {
+       "text": "Chirality"
+      },
+      "valueCodeableConcept": {
+       "text": "Two chiral centres; no racemization observed in the manufacturing process"
+      }
+     },
+     {
+      "type": {
+       "text": "Isomerism"
+      },
+      "valueCodeableConcept": {
+       "text": "An enantiomer and two diastereomers can be formed"
+      }
+     },
+     {
+      "type": {
+       "text": "Specific optical rotation (20 °C, aqueous solution)"
+      },
+      "valueQuantity": {
+       "value": 145,
+       "unit": "deg",
+       "system": "http://unitsofmeasure.org",
+       "code": "deg"
+      }
+     },
+     {
+      "type": {
+       "text": "Particle size distribution d(0.1) (laser diffraction)"
+      },
+      "valueQuantity": {
+       "value": 26,
+       "unit": "nm",
+       "system": "http://unitsofmeasure.org",
+       "code": "nm"
+      }
+     },
+     {
+      "type": {
+       "text": "Particle size distribution d(0.5) (laser diffraction)"
+      },
+      "valueQuantity": {
+       "value": 40,
+       "unit": "nm",
+       "system": "http://unitsofmeasure.org",
+       "code": "nm"
+      }
+     },
+     {
+      "type": {
+       "text": "Particle size distribution d(0.9) (laser diffraction)"
+      },
+      "valueQuantity": {
+       "value": 66,
+       "unit": "nm",
+       "system": "http://unitsofmeasure.org",
+       "code": "nm"
+      }
+     },
+     {
+      "type": {
+       "text": "Light sensitivity"
+      },
+      "valueCodeableConcept": {
+       "text": "Not sensitive to light"
+      }
+     },
+     {
+      "type": {
+       "text": "Biopharmaceutics Classification System"
+      },
+      "valueCodeableConcept": {
+       "text": "BCS Class II (poorly soluble, highly permeable)"
+      }
+     }
+    ],
+    "molecularWeight": [
+     {
+      "type": {
+       "text": "Exact/average (free base)"
+      },
+      "amount": {
+       "value": 614.5,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "stereochemistry": {
+      "text": "(2S,4S)"
+     },
+     "molecularFormula": "C27H27F9N2O4",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-methoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate"
+      }
+     ]
+    },
+    "code": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://cas.org",
+         "code": "262352-13-6"
+        }
+       ],
+       "text": "262352-13-6"
+      }
+     },
+     {
+      "code": {
+       "text": "CP-9"
+      }
+     }
+    ],
+    "name": [
+     {
+      "name": "Sakuramil",
+      "type": {
+       "text": "INN"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Sakuramil",
+      "type": {
+       "text": "USAN"
+      }
+     },
+     {
+      "name": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-methoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     },
+     {
+      "name": "CP-9",
+      "type": {
+       "text": "Company code"
+      }
+     }
+    ],
+    "relationship": [
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "process",
+           "display": "Process Impurity"
+          }
+         ],
+         "text": "Process Impurity"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-9-1",
+       "display": "CP-9-1"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "PR-IMP",
+         "display": "Process impurity"
+        }
+       ],
+       "text": "Process impurity - Specified related substance; NMT 0.15 % (DS); NMT 0.3 %/0.5 % release/shelf-life (DP)"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "starting-material",
+           "display": "Starting Material"
+          }
+         ],
+         "text": "Starting Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-8",
+       "display": "CP-8"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "ST-IMP",
+         "display": "Starting material, forced degradation product"
+        }
+       ],
+       "text": "Starting material, forced degradation product - Specified related substance; NMT 0.10 %"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "intermediate-material",
+           "display": "Intermediate Material"
+          }
+         ],
+         "text": "Intermediate Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-6",
+       "display": "CP-6"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "INT-IMP",
+         "display": "Process intermediate, forced degradation product"
+        }
+       ],
+       "text": "Process intermediate, forced degradation product - Potentially mutagenic impurity; NMT 37.5 ppm"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "starting-material",
+           "display": "Starting Material"
+          }
+         ],
+         "text": "Starting Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-4",
+       "display": "CP-4"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "ST-IMP",
+         "display": "Starting material, forced degradation product"
+        }
+       ],
+       "text": "Starting material, forced degradation product - Potentially mutagenic; controlled via CP-6 limit and purge"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "intermediate-material",
+           "display": "Intermediate Material"
+          }
+         ],
+         "text": "Intermediate Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-5",
+       "display": "CP-5"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "INT-IMP",
+         "display": "Process intermediate, forced degradation product"
+        }
+       ],
+       "text": "Process intermediate, forced degradation product - Potentially mutagenic (structural alert); purged"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "process",
+           "display": "Process Impurity"
+          }
+         ],
+         "text": "Process Impurity"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-3",
+       "display": "CP-3"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "PR-IMP",
+         "display": "Process impurity"
+        }
+       ],
+       "text": "Process impurity - Potentially mutagenic (structural alert); purged"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "intermediate-material",
+           "display": "Intermediate Material"
+          }
+         ],
+         "text": "Intermediate Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-7",
+       "display": "CP-7"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "INT-IMP",
+         "display": "Process intermediate, forced degradation product"
+        }
+       ],
+       "text": "Process intermediate, forced degradation product - Intermediate; purged in Step 4 crystallization"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/sakura-pharma",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "sakura-pharma",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Sakura Pharmaceuticals Company, LTD</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
+      "value": "sakura-pharma"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Applicant / owner of the drug substance technology (from 2.3.2.2)"
+     }
+    ],
+    "name": "Sakura Pharmaceuticals Company, LTD"
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-4",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-4</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Starting material (SM1); potentially mutagenic"
+     }
+    ],
+    "description": "Starting material (SM1); potentially mutagenic",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 274.28,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C13H17F3N2O",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "(3R)-3-{[4-(Trifluoromethyl)phenyl]amino}hexanamide"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-4",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "(3R)-3-{[4-(Trifluoromethyl)phenyl]amino}hexanamide",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ],
+    "property": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "1233444",
+         "display": "Rule-based (Q)Sar"
+        }
+       ],
+       "text": "Rule-based (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (DEREK Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123555",
+         "display": "Statistical (Q)Sar"
+        }
+       ],
+       "text": "Statistical (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (SARAH Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123557",
+         "display": "Mutagenicity Comment"
+        }
+       ],
+       "text": "Mutagenicity Comment"
+      },
+      "valueCodeableConcept": {
+       "text": "Aniline functionality eliminated in Step 3; purged by Step 3/4 crystallizations; controlled with CP-3/CP-4/CP-5 to a total of ≤ 37.5 ppm (TTC 1.5 µg/day / MDD 40 mg)"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     },
+     {
+      "reference": "Organization/heto-corp"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-6",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-6</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Isolated intermediate (IM1); potentially mutagenic impurity"
+     }
+    ],
+    "description": "Isolated intermediate (IM1); potentially mutagenic impurity",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 316.32,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C15H19F3N2O2",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Methyl (2R, 4S)-2-propyl-6-(trifluoromethyl)-1,2,3,4-tetrahydroquinoline-4-ylcarbamate"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-6",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Methyl (2R, 4S)-2-propyl-6-(trifluoromethyl)-1,2,3,4-tetrahydroquinoline-4-ylcarbamate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ],
+    "property": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "1233444",
+         "display": "Rule-based (Q)Sar"
+        }
+       ],
+       "text": "Rule-based (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (DEREK Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123555",
+         "display": "Statistical (Q)Sar"
+        }
+       ],
+       "text": "Statistical (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (SARAH Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123557",
+         "display": "Mutagenicity Comment"
+        }
+       ],
+       "text": "Mutagenicity Comment"
+      },
+      "valueCodeableConcept": {
+       "text": "Aniline functionality eliminated in Step 3; purged by Step 3/4 crystallizations; controlled with CP-3/CP-4/CP-5 to a total of ≤ 37.5 ppm (TTC 1.5 µg/day / MDD 40 mg)"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-7",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-7</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Isolated intermediate (IM2)"
+     }
+    ],
+    "description": "Isolated intermediate (IM2)",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 387.38,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C18H22F3N2O4",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Ethyl (2R,4S)-2-propyl-4-(methoxycarbonylamino)-6-(trifluoromethyl)-3,4-dihydroxyquinoline-1(2H)-Carboxylate"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-7",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Ethyl (2R,4S)-2-propyl-4-(methoxycarbonylamino)-6-(trifluoromethyl)-3,4-dihydroxyquinoline-1(2H)-Carboxylate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-8",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-8</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Starting material (SM2); specified impurity in drug substance"
+     }
+    ],
+    "description": "Starting material (SM2); specified impurity in drug substance",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 307.03,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C9H3BrF6",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "3,5-bis(trifluoromethyl)benzyl bromide"
+      }
+     ]
+    },
+    "code": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://cas.org",
+         "code": "32247-96-4"
+        }
+       ],
+       "text": "32247-96-4"
+      }
+     }
+    ],
+    "name": [
+     {
+      "name": "CP-8",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "3,5-bis(trifluoromethyl)benzyl bromide",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     },
+     {
+      "name": "1-bromo-3,5-bis(trifluoromethyl)benzene",
+      "type": {
+       "text": "Name used in impurity tables (inconsistent in source)"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     },
+     {
+      "reference": "Organization/abcr-gmbh"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-9-1",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-9-1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-9-1</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Specified impurity / degradation product (ethyl homolog of Sakuramil)"
+     }
+    ],
+    "description": "Specified impurity / degradation product (ethyl homolog of Sakuramil)",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 628.52,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C28H29F9N2O4",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-ethoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-9-1",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-ethoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/iroha-corp",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "iroha-corp",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> IROHA-corp.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "3002363512"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "3002867083"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "drug-substance-manufacture",
+        "display": "Drug Substance Manufacture"
+       }
+      ],
+      "text": "Drug Substance Manufacture"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-stability",
+        "display": "Analytical Testing - Stability"
+       }
+      ],
+      "text": "Analytical Testing - Stability"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "storage",
+        "display": "Storage"
+       }
+      ],
+      "text": "Storage"
+     }
+    ],
+    "name": "IROHA-corp.",
+    "description": "DMF holder; manufacture of intermediates CP-6/CP-7 and drug substance Sakuramil; QC (IPC and release); stability testing; storage of packaged drug substance. Also manufacturer of starting materials CP-4 and CP-8.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Jiangkou R&D Park, No.10867"
+       ],
+       "city": "Huangyan",
+       "country": "CN",
+       "postalCode": "250105"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/aparna-pharm",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "aparna-pharm",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Aparna Pharmaceutical Manufacturing Pte. Ltd.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "489236805"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "489236805"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "drug-product-manufacture",
+        "display": "Drug Product Manufacture"
+       }
+      ],
+      "text": "Drug Product Manufacture"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-stability",
+        "display": "Analytical Testing - Stability"
+       }
+      ],
+      "text": "Analytical Testing - Stability"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "packaging",
+        "display": "Packaging"
+       }
+      ],
+      "text": "Packaging"
+     }
+    ],
+    "name": "Aparna Pharmaceutical Manufacturing Pte. Ltd.",
+    "description": "Manufacture of the drug product; in-process control testing; analytical testing of drug product and excipients; stability testing; primary and secondary packaging.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "10 Green Road"
+       ],
+       "city": "Gulshan",
+       "country": "BD"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/kunchen-sa",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "kunchen-sa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Kunchen SA</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "415714629"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "415714629"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     }
+    ],
+    "name": "Kunchen SA",
+    "description": "Analytical testing of the drug product (microbiological testing only).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Mangelsfeld"
+       ],
+       "city": "Bad Bocklet-Großenbach",
+       "country": "DE",
+       "postalCode": "97708"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/dakina-analytica",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "dakina-analytica",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Dakina Analytica SA</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "487977499"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "487977499"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     }
+    ],
+    "name": "Dakina Analytica SA",
+    "description": "Analytical testing of the drug product (all tests except microbiological testing).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Via Nociola"
+       ],
+       "city": "Locarno",
+       "country": "CH",
+       "postalCode": "6600"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/pack-alpha",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "pack-alpha",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Pack Alpha Group</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "484672803"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "484672803"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "primary-packaging",
+        "display": "Primary Packaging"
+       }
+      ],
+      "text": "Primary Packaging"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "secondary-packaging",
+        "display": "Secondary Packaging"
+       }
+      ],
+      "text": "Secondary Packaging"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-stability",
+        "display": "Analytical Testing - Stability"
+       }
+      ],
+      "text": "Analytical Testing - Stability"
+     }
+    ],
+    "name": "Pack Alpha Group",
+    "description": "Primary and secondary packaging of the drug product; stability (per 2.3.3.FA Table 1-2).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Pfeffingerstrasse 42"
+       ],
+       "city": "Reinach BL",
+       "country": "CH",
+       "postalCode": "4153"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/cocopharma",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "cocopharma",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Cocopharma AG</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "494124732"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "494124732"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "primary-packaging",
+        "display": "Primary Packaging"
+       }
+      ],
+      "text": "Primary Packaging"
+     }
+    ],
+    "name": "Cocopharma AG",
+    "description": "Primary packaging of the drug product.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Strasse 3"
+       ],
+       "city": "Pratteln",
+       "country": "CH",
+       "postalCode": "4133"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/leukocare-science",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "leukocare-science",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8147bd6ec63896f631ca"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Leukocare Science</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "3002867098"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Development laboratory"
+     }
+    ],
+    "name": "Leukocare Science",
+    "description": "Development laboratory used for characterization study (US addendum).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "123 Roarstreet"
+       ],
+       "city": "Kingston",
+       "country": "US",
+       "postalCode": "12401",
+       "state": "NY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/warehouse-yaohai",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "warehouse-yaohai",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8147bd6ec63896f631ca"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Warehouse Yaohai</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "3002867099"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "storage",
+        "display": "Storage"
+       }
+      ],
+      "text": "Storage"
+     }
+    ],
+    "name": "Warehouse Yaohai",
+    "description": "Alternative warehouse used for packaged final drug substance (US addendum).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "No.88 Dayu Road"
+       ],
+       "city": "Hefei",
+       "country": "CN",
+       "postalCode": "250105"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/heto-corp",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "heto-corp",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> HETO-corp.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
+      "value": "heto-corp"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Starting material manufacturer"
+     }
+    ],
+    "name": "HETO-corp.",
+    "description": "Manufacturer of starting material CP-4.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Wilfand-Straße 56"
+       ],
+       "city": "Hilfing",
+       "country": "DE",
+       "postalCode": "36865"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/abcr-gmbh",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "abcr-gmbh",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> abcr GmbH</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
+      "value": "abcr-gmbh"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Starting material manufacturer"
+     }
+    ],
+    "name": "abcr GmbH",
+    "description": "Manufacturer of starting material CP-8.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Im Schlehert 10"
+       ],
+       "city": "Karlsruhe",
+       "country": "DE",
+       "postalCode": "76187"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-3",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-3</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Precursor intermediate of CP-4 (non-isolated); aniline structural alert; specified impurity in CP-4"
+     }
+    ],
+    "description": "Precursor intermediate of CP-4 (non-isolated); aniline structural alert; specified impurity in CP-4",
+    "name": [
+     {
+      "name": "CP-3",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-5",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-5</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "In situ (non-isolated) intermediate; aniline structural alert"
+     }
+    ],
+    "description": "In situ (non-isolated) intermediate; aniline structural alert",
+    "name": [
+     {
+      "name": "CP-5",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     }
+    ]
+   }
+  }
+ ]
+}

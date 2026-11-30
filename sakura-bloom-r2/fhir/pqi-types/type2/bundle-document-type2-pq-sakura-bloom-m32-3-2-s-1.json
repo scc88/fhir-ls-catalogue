@@ -1,0 +1,2215 @@
+{
+ "resourceType": "Bundle",
+ "id": "bundle-document-type2-pq-sakura-bloom-m32-3-2-s-1",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Bundle-document-type2-pq"
+  ],
+  "security": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "code": "HTEST",
+    "display": "test health data"
+   }
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:e0a1a7a6-50f3-592d-b078-cd28f0f94469"
+ },
+ "type": "document",
+ "timestamp": "2026-11-21T00:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Composition/sakura-bloom-m32-3-2-s-1-type2",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "sakura-bloom-m32-3-2-s-1-type2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Composition-type2-pq"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "additional",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Synthetic example data.</b> This document is fictitious. Its content comes from the ICH M4Q(R2) Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the synthetic example data of the HL7 FHIR PQI team. Content none of these provide is synthetic and marked where it appears. It does not describe a real product, company or authorization.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/document-id",
+      "value": "sakura-bloom-m32-3-2-s-1-type2"
+     }
+    ],
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-document-type",
+       "code": "m3-2-quality"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-maturity-type",
+        "code": "type-2"
+       }
+      ]
+     }
+    ],
+    "subject": [
+     {
+      "reference": "SubstanceDefinition/sakuramil",
+      "display": "Sakuramil (IROHA-corp)"
+     }
+    ],
+    "author": [
+     {
+      "reference": "Organization/sakura-pharma",
+      "display": "Sakura Pharma"
+     }
+    ],
+    "date": "2025-09-15",
+    "title": "3.2.S.1 General Information - Sakura Bloom 20 mg film-coated tablets (ICH SakuraBloom mock-up, PQI Type 2)",
+    "section": [
+     {
+      "title": "Product data",
+      "code": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq",
+         "code": "pqi-product-data",
+         "display": "Product data"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><tr><th>Resource</th><th>Name</th></tr><tr><td>SubstanceDefinition/cp-4</td><td>CP-4</td></tr><tr><td>SubstanceDefinition/cp-6</td><td>CP-6</td></tr><tr><td>SubstanceDefinition/cp-7</td><td>CP-7</td></tr><tr><td>SubstanceDefinition/cp-8</td><td>CP-8</td></tr><tr><td>SubstanceDefinition/cp-9-1</td><td>CP-9-1</td></tr><tr><td>Organization/sakura-pharma</td><td>Sakura Pharmaceuticals Company, LTD</td></tr><tr><td>Organization/iroha-corp</td><td>IROHA-corp.</td></tr><tr><td>Organization/aparna-pharm</td><td>Aparna Pharmaceutical Manufacturing Pte. Ltd.</td></tr><tr><td>Organization/kunchen-sa</td><td>Kunchen SA</td></tr><tr><td>Organization/dakina-analytica</td><td>Dakina Analytica SA</td></tr><tr><td>Organization/pack-alpha</td><td>Pack Alpha Group</td></tr><tr><td>Organization/cocopharma</td><td>Cocopharma AG</td></tr><tr><td>Organization/leukocare-science</td><td>Leukocare Science</td></tr><tr><td>Organization/warehouse-yaohai</td><td>Warehouse Yaohai</td></tr><tr><td>Organization/heto-corp</td><td>HETO-corp.</td></tr><tr><td>Organization/abcr-gmbh</td><td>abcr GmbH</td></tr></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "SubstanceDefinition/cp-4"
+       },
+       {
+        "reference": "SubstanceDefinition/cp-6"
+       },
+       {
+        "reference": "SubstanceDefinition/cp-7"
+       },
+       {
+        "reference": "SubstanceDefinition/cp-8"
+       },
+       {
+        "reference": "SubstanceDefinition/cp-9-1"
+       },
+       {
+        "reference": "Organization/sakura-pharma"
+       },
+       {
+        "reference": "Organization/iroha-corp"
+       },
+       {
+        "reference": "Organization/aparna-pharm"
+       },
+       {
+        "reference": "Organization/kunchen-sa"
+       },
+       {
+        "reference": "Organization/dakina-analytica"
+       },
+       {
+        "reference": "Organization/pack-alpha"
+       },
+       {
+        "reference": "Organization/cocopharma"
+       },
+       {
+        "reference": "Organization/leukocare-science"
+       },
+       {
+        "reference": "Organization/warehouse-yaohai"
+       },
+       {
+        "reference": "Organization/heto-corp"
+       },
+       {
+        "reference": "Organization/abcr-gmbh"
+       }
+      ]
+     },
+     {
+      "title": "General Information",
+      "code": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq",
+         "code": "3.2.S.1",
+         "display": "General Information"
+        }
+       ]
+      },
+      "text": {
+       "status": "additional",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h3>2.3.3.DS.D Description (Sakuramil) [IROHA-corp]</h3><h4>2.3.3.DS.D.1 Nomenclature</h4><h5>International non-proprietary name (INN)</h5><p>Sakuramil</p><h5>US adopted name (USAN)</h5><p>Sakuramil</p><h5>Chemical Name (IUPAC)</h5><p>Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-methoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate</p><h5>Compendial name</h5><p>Not applicable</p><h5>Abbreviation and/or company code(s)</h5><p>CP-9</p><h5>Chemical Abstract Service (CAS) registry number</h5><p>262352-13-6</p><h4>2.3.3.DS.D.2 Structural Characteristics</h4><h5>Structural Formula</h5><p>Figure 1-1           Structural Formula</p><p><img src=\"Binary/img-a5c589b5\" alt=\"Figure 1-1           Structural Formula\" /></p><h5>Molecular Formula</h5><p>C27H27F9N2O4</p><h5>Molecular Mass</h5><p>614.5 g/mol (free base form)</p><h5>Spectral analysis</h5><p>[[2.3.4.DS.D Description (Sakuramil) [IROHA-corp] ]]</p><h3>2.3.3.DS.D.3 General properties</h3><p>Table 1-1 General properties of Sakuramil</p><table border=\"1\"><tr><td>Property</td><td>Value</td></tr><tr><td>Appearance</td><td>White solid</td></tr><tr><td>Solubility (RT)</td><td>water: 0.05 mg/ml; ethanol 45 mg/mL; acetone: 71.3 mg/mL</td></tr><tr><td>Aqueous solubility as a function of pH (RT)</td><td>• Deionized water: 0.05 mg/mL  • 0.1 N HCl (pH 1.2): &lt; 0.01 mg/mL  • Acetate buffer (pH 4.5): 5.0 mg/mL  • Phosphate buffer (pH 6.8): 3.2 mg/mL  • 0.1 N NaOH (pH 8.0): 5.1 mg/mL</td></tr><tr><td>pH (RT)</td><td>5.0 -9.0</td></tr><tr><td>pKa (RT)</td><td>pKacarboxylate = 12.6 pKaphenol CF3 = 15.3 pKacarbamate = 24.2</td></tr><tr><td>Partition Coefficient (RT)</td><td>log P value of 6.3 (equivalent to a P value of 2x106) for partition into n-octanol</td></tr><tr><td>Hygroscopicity</td><td>Not hygroscopic</td></tr><tr><td>Melting Point</td><td>174 ºC</td></tr><tr><td>Polymorphism</td><td>During development, only one polymorph of Sakuramil drug substance has been observed in the synthetic manufacture and during extensive polymorph screening.</td></tr><tr><td>Chirality</td><td>Although Sakuramil has two chiral centers, no racemization has been observed in the manufacturing process of Sakuramil drug substance</td></tr><tr><td>Isomerism</td><td>An enantiomer and two diastereomers can be formed from Sakuramil drug substance</td></tr><tr><td>Specific Optical Rotation (RT)</td><td>+145° when testing at 20°C in aqueous solution of Sakuramil</td></tr><tr><td>Particle Size Distribution</td><td>The particle size distribution of the drug substance was determined using laser diffraction (Malvern Mastersizer). The particle size range was found to be between 26nm and 66 nm, with a mean particle size (d0.5) of 40nm.</td></tr><tr><td>Light Sensitivity</td><td>Not sensitive to light</td></tr></table><p>RT: Room Temperature</p></div>"
+      },
+      "section": [
+       {
+        "title": "Nomenclature",
+        "code": {
+         "coding": [
+          {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq",
+           "code": "3.2.S.1.1",
+           "display": "Nomenclature"
+          }
+         ]
+        },
+        "text": {
+         "status": "additional",
+         "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><tr><th>Name type</th><th>Name</th></tr><tr><td>INN</td><td>Sakuramil</td></tr><tr><td>USAN</td><td>Sakuramil</td></tr><tr><td>IUPAC chemical name</td><td>Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-methoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate</td></tr><tr><td>Company code</td><td>CP-9</td></tr><tr><td>CAS registry number</td><td>262352-13-6</td></tr></table><p><i>Written from the Sakuramil substance data in the ICH Sakura Bloom mock-up.</i></p></div>"
+        }
+       },
+       {
+        "title": "Structure",
+        "code": {
+         "coding": [
+          {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq",
+           "code": "3.2.S.1.2",
+           "display": "Structure"
+          }
+         ]
+        },
+        "text": {
+         "status": "additional",
+         "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><tr><th>Item</th><th>Value</th></tr><tr><td>Molecular formula</td><td>C27H27F9N2O4</td></tr><tr><td>Relative molecular mass</td><td>614.5 g/mol (free base)</td></tr><tr><td>Stereochemistry</td><td>(2S,4S); two stereocentres</td></tr><tr><td>Chemical name</td><td>Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-methoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate</td></tr></table><p><i>Written from the Sakuramil substance data in the ICH Sakura Bloom mock-up.</i></p></div>"
+        }
+       },
+       {
+        "title": "General Properties",
+        "code": {
+         "coding": [
+          {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq",
+           "code": "3.2.S.1.3",
+           "display": "General Properties"
+          }
+         ]
+        },
+        "text": {
+         "status": "additional",
+         "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><tr><th>Property</th><th>Result</th></tr><tr><td>Appearance</td><td>White solid</td></tr><tr><td>Solubility purified water</td><td>0.05 mg/mL</td></tr><tr><td>Solubility in ethanol (RT)</td><td>45 mg/mL</td></tr><tr><td>Solubility in acetone (RT)</td><td>71.3 mg/mL</td></tr><tr><td>Aqueous solubility as a function of pH (RT) - Deionized water</td><td>0.05 mg/mL</td></tr><tr><td>Aqueous solubility as a function of pH (RT) - 0.1 N HCl</td><td>&lt;0.01 mg/mL</td></tr><tr><td>Aqueous solubility as a function of pH (RT) - Acetate buffer</td><td>5.0 mg/mL</td></tr><tr><td>Aqueous solubility as a function of pH (RT) - Phosphate buffer</td><td>3.2 mg/mL</td></tr><tr><td>Aqueous solubility as a function of pH (RT) - 0.1 N NaOH</td><td>5.1 mg/mL</td></tr><tr><td>pH</td><td>5.0 - 9.0 (RT)</td></tr><tr><td>pKa (carboxylate)</td><td>12.6</td></tr><tr><td>pKa (phenol CF3)</td><td>15.3</td></tr><tr><td>pKa (carbamate)</td><td>24.2</td></tr><tr><td>Partition coefficient (log P, n-octanol/water)</td><td>6.3</td></tr><tr><td>Hygroscopy</td><td>Not hygroscopic</td></tr><tr><td>Melting point</td><td>174 °C</td></tr><tr><td>Polymorphism</td><td>Only one polymorph observed in synthetic manufacture and extensive polymorph screening</td></tr><tr><td>Chirality</td><td>Two chiral centres; no racemization observed in the manufacturing process</td></tr><tr><td>Isomerism</td><td>An enantiomer and two diastereomers can be formed</td></tr><tr><td>Specific optical rotation (20 °C, aqueous solution)</td><td>145 deg</td></tr><tr><td>Particle size distribution d(0.1) (laser diffraction)</td><td>26 nm</td></tr><tr><td>Particle size distribution d(0.5) (laser diffraction)</td><td>40 nm</td></tr><tr><td>Particle size distribution d(0.9) (laser diffraction)</td><td>66 nm</td></tr><tr><td>Light sensitivity</td><td>Not sensitive to light</td></tr><tr><td>Biopharmaceutics Classification System</td><td>BCS Class II (poorly soluble, highly permeable)</td></tr></table><p><i>Written from the Sakuramil substance data in the ICH Sakura Bloom mock-up.</i></p></div>"
+        }
+       }
+      ],
+      "entry": [
+       {
+        "reference": "DocumentReference/fig-a5c589b5"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/DocumentReference/fig-a5c589b5",
+   "resource": {
+    "resourceType": "DocumentReference",
+    "id": "fig-a5c589b5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/DocumentReference-drug-pq"
+     ]
+    },
+    "status": "current",
+    "type": {
+     "text": "Figure"
+    },
+    "description": "Figure 1-1           Structural Formula. Structure drawn for the PQI examples from the IUPAC name given in the ICH Sakura Bloom mock-up.",
+    "content": [
+     {
+      "attachment": {
+       "contentType": "image/png",
+       "url": "Binary/img-a5c589b5",
+       "title": "Figure 1-1           Structural Formula"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Binary/img-a5c589b5",
+   "resource": {
+    "resourceType": "Binary",
+    "id": "img-a5c589b5",
+    "contentType": "image/png",
+    "data": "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"
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/sakuramil",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "sakuramil",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc81f89f56d478fe7ac949"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Sakuramil</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://cas.org",
+      "value": "262352-13-6"
+     }
+    ],
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Chemical (small molecule)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "In-house"
+     }
+    ],
+    "description": "Sakuramil (company code CP-9), the drug substance of Sakura Bloom 20 mg film-coated tablets.",
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp",
+      "display": "IROHA-corp.",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-site-utilization-pq",
+        "valueCoding": {
+         "system": "http://terminology.hl7.org/CodeSystem/product-site-utilization-type",
+         "code": "Primary manufacturing",
+         "display": "Primary Manufacturing"
+        }
+       }
+      ]
+     }
+    ],
+    "characterization": [
+     {
+      "technique": {
+       "text": "Mass spectrometry (ESI positive, Shimadzu LCM-IT-TOF)"
+      },
+      "description": "m/z 614.504 observed (predicted 614.505) on CP-9 primary working standard"
+     },
+     {
+      "technique": {
+       "text": "1H NMR (Bruker 500 MHz, D2O)"
+      }
+     },
+     {
+      "technique": {
+       "text": "13C NMR (Bruker 500 MHz, D2O)"
+      }
+     }
+    ],
+    "property": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "appearance",
+         "display": "Appearance"
+        }
+       ],
+       "text": "Appearance"
+      },
+      "valueCodeableConcept": {
+       "text": "White solid"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "solubility-water",
+         "display": "Solubility purified water"
+        }
+       ],
+       "text": "Solubility purified water"
+      },
+      "valueQuantity": {
+       "value": 0.05,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Solubility in ethanol (RT)"
+      },
+      "valueQuantity": {
+       "value": 45,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Solubility in acetone (RT)"
+      },
+      "valueQuantity": {
+       "value": 71.3,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - Deionized water"
+      },
+      "valueQuantity": {
+       "value": 0.05,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - 0.1 N HCl"
+      },
+      "valueQuantity": {
+       "comparator": "<",
+       "value": 0.01,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 1.2,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - Acetate buffer"
+      },
+      "valueQuantity": {
+       "value": 5.0,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 4.5,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - Phosphate buffer"
+      },
+      "valueQuantity": {
+       "value": 3.2,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 6.8,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - 0.1 N NaOH"
+      },
+      "valueQuantity": {
+       "value": 5.1,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 8.0,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "pH",
+         "display": "pH"
+        }
+       ],
+       "text": "pH"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-range-pq",
+        "valueRange": {
+         "low": {
+          "value": 5.0,
+          "unit": "pH",
+          "system": "http://unitsofmeasure.org",
+          "code": "[pH]"
+         },
+         "high": {
+          "value": 9.0,
+          "unit": "pH",
+          "system": "http://unitsofmeasure.org",
+          "code": "[pH]"
+         }
+        }
+       }
+      ],
+      "valueCodeableConcept": {
+       "text": "5.0 - 9.0 (RT)"
+      }
+     },
+     {
+      "type": {
+       "text": "pKa (carboxylate)"
+      },
+      "valueQuantity": {
+       "value": 12.6
+      }
+     },
+     {
+      "type": {
+       "text": "pKa (phenol CF3)"
+      },
+      "valueQuantity": {
+       "value": 15.3
+      }
+     },
+     {
+      "type": {
+       "text": "pKa (carbamate)"
+      },
+      "valueQuantity": {
+       "value": 24.2
+      }
+     },
+     {
+      "type": {
+       "text": "Partition coefficient (log P, n-octanol/water)"
+      },
+      "valueQuantity": {
+       "value": 6.3
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "hygroscopy",
+         "display": "Hygroscopy"
+        }
+       ],
+       "text": "Hygroscopy"
+      },
+      "valueCodeableConcept": {
+       "text": "Not hygroscopic"
+      }
+     },
+     {
+      "type": {
+       "text": "Melting point"
+      },
+      "valueQuantity": {
+       "value": 174,
+       "unit": "°C",
+       "system": "http://unitsofmeasure.org",
+       "code": "Cel"
+      }
+     },
+     {
+      "type": {
+       "text": "Polymorphism"
+      },
+      "valueCodeableConcept": {
+       "text": "Only one polymorph observed in synthetic manufacture and extensive polymorph screening"
+      }
+     },
+     {
+      "type": {
+       "text": "Chirality"
+      },
+      "valueCodeableConcept": {
+       "text": "Two chiral centres; no racemization observed in the manufacturing process"
+      }
+     },
+     {
+      "type": {
+       "text": "Isomerism"
+      },
+      "valueCodeableConcept": {
+       "text": "An enantiomer and two diastereomers can be formed"
+      }
+     },
+     {
+      "type": {
+       "text": "Specific optical rotation (20 °C, aqueous solution)"
+      },
+      "valueQuantity": {
+       "value": 145,
+       "unit": "deg",
+       "system": "http://unitsofmeasure.org",
+       "code": "deg"
+      }
+     },
+     {
+      "type": {
+       "text": "Particle size distribution d(0.1) (laser diffraction)"
+      },
+      "valueQuantity": {
+       "value": 26,
+       "unit": "nm",
+       "system": "http://unitsofmeasure.org",
+       "code": "nm"
+      }
+     },
+     {
+      "type": {
+       "text": "Particle size distribution d(0.5) (laser diffraction)"
+      },
+      "valueQuantity": {
+       "value": 40,
+       "unit": "nm",
+       "system": "http://unitsofmeasure.org",
+       "code": "nm"
+      }
+     },
+     {
+      "type": {
+       "text": "Particle size distribution d(0.9) (laser diffraction)"
+      },
+      "valueQuantity": {
+       "value": 66,
+       "unit": "nm",
+       "system": "http://unitsofmeasure.org",
+       "code": "nm"
+      }
+     },
+     {
+      "type": {
+       "text": "Light sensitivity"
+      },
+      "valueCodeableConcept": {
+       "text": "Not sensitive to light"
+      }
+     },
+     {
+      "type": {
+       "text": "Biopharmaceutics Classification System"
+      },
+      "valueCodeableConcept": {
+       "text": "BCS Class II (poorly soluble, highly permeable)"
+      }
+     }
+    ],
+    "molecularWeight": [
+     {
+      "type": {
+       "text": "Exact/average (free base)"
+      },
+      "amount": {
+       "value": 614.5,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "stereochemistry": {
+      "text": "(2S,4S)"
+     },
+     "molecularFormula": "C27H27F9N2O4",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-methoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate"
+      }
+     ]
+    },
+    "code": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://cas.org",
+         "code": "262352-13-6"
+        }
+       ],
+       "text": "262352-13-6"
+      }
+     },
+     {
+      "code": {
+       "text": "CP-9"
+      }
+     }
+    ],
+    "name": [
+     {
+      "name": "Sakuramil",
+      "type": {
+       "text": "INN"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Sakuramil",
+      "type": {
+       "text": "USAN"
+      }
+     },
+     {
+      "name": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-methoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     },
+     {
+      "name": "CP-9",
+      "type": {
+       "text": "Company code"
+      }
+     }
+    ],
+    "relationship": [
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "process",
+           "display": "Process Impurity"
+          }
+         ],
+         "text": "Process Impurity"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-9-1",
+       "display": "CP-9-1"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "PR-IMP",
+         "display": "Process impurity"
+        }
+       ],
+       "text": "Process impurity - Specified related substance; NMT 0.15 % (DS); NMT 0.3 %/0.5 % release/shelf-life (DP)"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "starting-material",
+           "display": "Starting Material"
+          }
+         ],
+         "text": "Starting Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-8",
+       "display": "CP-8"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "ST-IMP",
+         "display": "Starting material, forced degradation product"
+        }
+       ],
+       "text": "Starting material, forced degradation product - Specified related substance; NMT 0.10 %"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "intermediate-material",
+           "display": "Intermediate Material"
+          }
+         ],
+         "text": "Intermediate Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-6",
+       "display": "CP-6"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "INT-IMP",
+         "display": "Process intermediate, forced degradation product"
+        }
+       ],
+       "text": "Process intermediate, forced degradation product - Potentially mutagenic impurity; NMT 37.5 ppm"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "starting-material",
+           "display": "Starting Material"
+          }
+         ],
+         "text": "Starting Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-4",
+       "display": "CP-4"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "ST-IMP",
+         "display": "Starting material, forced degradation product"
+        }
+       ],
+       "text": "Starting material, forced degradation product - Potentially mutagenic; controlled via CP-6 limit and purge"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "intermediate-material",
+           "display": "Intermediate Material"
+          }
+         ],
+         "text": "Intermediate Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-5",
+       "display": "CP-5"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "INT-IMP",
+         "display": "Process intermediate, forced degradation product"
+        }
+       ],
+       "text": "Process intermediate, forced degradation product - Potentially mutagenic (structural alert); purged"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "process",
+           "display": "Process Impurity"
+          }
+         ],
+         "text": "Process Impurity"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-3",
+       "display": "CP-3"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "PR-IMP",
+         "display": "Process impurity"
+        }
+       ],
+       "text": "Process impurity - Potentially mutagenic (structural alert); purged"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "intermediate-material",
+           "display": "Intermediate Material"
+          }
+         ],
+         "text": "Intermediate Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-7",
+       "display": "CP-7"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "INT-IMP",
+         "display": "Process intermediate, forced degradation product"
+        }
+       ],
+       "text": "Process intermediate, forced degradation product - Intermediate; purged in Step 4 crystallization"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/sakura-pharma",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "sakura-pharma",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Sakura Pharmaceuticals Company, LTD</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
+      "value": "sakura-pharma"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Applicant / owner of the drug substance technology (from 2.3.2.2)"
+     }
+    ],
+    "name": "Sakura Pharmaceuticals Company, LTD"
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-4",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-4</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Starting material (SM1); potentially mutagenic"
+     }
+    ],
+    "description": "Starting material (SM1); potentially mutagenic",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 274.28,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C13H17F3N2O",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "(3R)-3-{[4-(Trifluoromethyl)phenyl]amino}hexanamide"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-4",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "(3R)-3-{[4-(Trifluoromethyl)phenyl]amino}hexanamide",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ],
+    "property": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "1233444",
+         "display": "Rule-based (Q)Sar"
+        }
+       ],
+       "text": "Rule-based (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (DEREK Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123555",
+         "display": "Statistical (Q)Sar"
+        }
+       ],
+       "text": "Statistical (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (SARAH Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123557",
+         "display": "Mutagenicity Comment"
+        }
+       ],
+       "text": "Mutagenicity Comment"
+      },
+      "valueCodeableConcept": {
+       "text": "Aniline functionality eliminated in Step 3; purged by Step 3/4 crystallizations; controlled with CP-3/CP-4/CP-5 to a total of ≤ 37.5 ppm (TTC 1.5 µg/day / MDD 40 mg)"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     },
+     {
+      "reference": "Organization/heto-corp"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-6",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-6</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Isolated intermediate (IM1); potentially mutagenic impurity"
+     }
+    ],
+    "description": "Isolated intermediate (IM1); potentially mutagenic impurity",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 316.32,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C15H19F3N2O2",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Methyl (2R, 4S)-2-propyl-6-(trifluoromethyl)-1,2,3,4-tetrahydroquinoline-4-ylcarbamate"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-6",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Methyl (2R, 4S)-2-propyl-6-(trifluoromethyl)-1,2,3,4-tetrahydroquinoline-4-ylcarbamate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ],
+    "property": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "1233444",
+         "display": "Rule-based (Q)Sar"
+        }
+       ],
+       "text": "Rule-based (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (DEREK Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123555",
+         "display": "Statistical (Q)Sar"
+        }
+       ],
+       "text": "Statistical (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (SARAH Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123557",
+         "display": "Mutagenicity Comment"
+        }
+       ],
+       "text": "Mutagenicity Comment"
+      },
+      "valueCodeableConcept": {
+       "text": "Aniline functionality eliminated in Step 3; purged by Step 3/4 crystallizations; controlled with CP-3/CP-4/CP-5 to a total of ≤ 37.5 ppm (TTC 1.5 µg/day / MDD 40 mg)"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-7",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-7</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Isolated intermediate (IM2)"
+     }
+    ],
+    "description": "Isolated intermediate (IM2)",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 387.38,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C18H22F3N2O4",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Ethyl (2R,4S)-2-propyl-4-(methoxycarbonylamino)-6-(trifluoromethyl)-3,4-dihydroxyquinoline-1(2H)-Carboxylate"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-7",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Ethyl (2R,4S)-2-propyl-4-(methoxycarbonylamino)-6-(trifluoromethyl)-3,4-dihydroxyquinoline-1(2H)-Carboxylate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-8",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-8</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Starting material (SM2); specified impurity in drug substance"
+     }
+    ],
+    "description": "Starting material (SM2); specified impurity in drug substance",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 307.03,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C9H3BrF6",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "3,5-bis(trifluoromethyl)benzyl bromide"
+      }
+     ]
+    },
+    "code": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://cas.org",
+         "code": "32247-96-4"
+        }
+       ],
+       "text": "32247-96-4"
+      }
+     }
+    ],
+    "name": [
+     {
+      "name": "CP-8",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "3,5-bis(trifluoromethyl)benzyl bromide",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     },
+     {
+      "name": "1-bromo-3,5-bis(trifluoromethyl)benzene",
+      "type": {
+       "text": "Name used in impurity tables (inconsistent in source)"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     },
+     {
+      "reference": "Organization/abcr-gmbh"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-9-1",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-9-1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-9-1</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Specified impurity / degradation product (ethyl homolog of Sakuramil)"
+     }
+    ],
+    "description": "Specified impurity / degradation product (ethyl homolog of Sakuramil)",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 628.52,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C28H29F9N2O4",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-ethoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-9-1",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-ethoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/iroha-corp",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "iroha-corp",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> IROHA-corp.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "3002363512"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "3002867083"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "drug-substance-manufacture",
+        "display": "Drug Substance Manufacture"
+       }
+      ],
+      "text": "Drug Substance Manufacture"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-stability",
+        "display": "Analytical Testing - Stability"
+       }
+      ],
+      "text": "Analytical Testing - Stability"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "storage",
+        "display": "Storage"
+       }
+      ],
+      "text": "Storage"
+     }
+    ],
+    "name": "IROHA-corp.",
+    "description": "DMF holder; manufacture of intermediates CP-6/CP-7 and drug substance Sakuramil; QC (IPC and release); stability testing; storage of packaged drug substance. Also manufacturer of starting materials CP-4 and CP-8.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Jiangkou R&D Park, No.10867"
+       ],
+       "city": "Huangyan",
+       "country": "CN",
+       "postalCode": "250105"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/aparna-pharm",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "aparna-pharm",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Aparna Pharmaceutical Manufacturing Pte. Ltd.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "489236805"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "489236805"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "drug-product-manufacture",
+        "display": "Drug Product Manufacture"
+       }
+      ],
+      "text": "Drug Product Manufacture"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-stability",
+        "display": "Analytical Testing - Stability"
+       }
+      ],
+      "text": "Analytical Testing - Stability"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "packaging",
+        "display": "Packaging"
+       }
+      ],
+      "text": "Packaging"
+     }
+    ],
+    "name": "Aparna Pharmaceutical Manufacturing Pte. Ltd.",
+    "description": "Manufacture of the drug product; in-process control testing; analytical testing of drug product and excipients; stability testing; primary and secondary packaging.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "10 Green Road"
+       ],
+       "city": "Gulshan",
+       "country": "BD"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/kunchen-sa",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "kunchen-sa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Kunchen SA</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "415714629"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "415714629"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     }
+    ],
+    "name": "Kunchen SA",
+    "description": "Analytical testing of the drug product (microbiological testing only).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Mangelsfeld"
+       ],
+       "city": "Bad Bocklet-Großenbach",
+       "country": "DE",
+       "postalCode": "97708"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/dakina-analytica",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "dakina-analytica",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Dakina Analytica SA</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "487977499"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "487977499"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     }
+    ],
+    "name": "Dakina Analytica SA",
+    "description": "Analytical testing of the drug product (all tests except microbiological testing).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Via Nociola"
+       ],
+       "city": "Locarno",
+       "country": "CH",
+       "postalCode": "6600"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/pack-alpha",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "pack-alpha",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Pack Alpha Group</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "484672803"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "484672803"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "primary-packaging",
+        "display": "Primary Packaging"
+       }
+      ],
+      "text": "Primary Packaging"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "secondary-packaging",
+        "display": "Secondary Packaging"
+       }
+      ],
+      "text": "Secondary Packaging"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-stability",
+        "display": "Analytical Testing - Stability"
+       }
+      ],
+      "text": "Analytical Testing - Stability"
+     }
+    ],
+    "name": "Pack Alpha Group",
+    "description": "Primary and secondary packaging of the drug product; stability (per 2.3.3.FA Table 1-2).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Pfeffingerstrasse 42"
+       ],
+       "city": "Reinach BL",
+       "country": "CH",
+       "postalCode": "4153"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/cocopharma",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "cocopharma",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Cocopharma AG</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "494124732"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "494124732"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "primary-packaging",
+        "display": "Primary Packaging"
+       }
+      ],
+      "text": "Primary Packaging"
+     }
+    ],
+    "name": "Cocopharma AG",
+    "description": "Primary packaging of the drug product.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Strasse 3"
+       ],
+       "city": "Pratteln",
+       "country": "CH",
+       "postalCode": "4133"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/leukocare-science",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "leukocare-science",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8147bd6ec63896f631ca"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Leukocare Science</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "3002867098"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Development laboratory"
+     }
+    ],
+    "name": "Leukocare Science",
+    "description": "Development laboratory used for characterization study (US addendum).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "123 Roarstreet"
+       ],
+       "city": "Kingston",
+       "country": "US",
+       "postalCode": "12401",
+       "state": "NY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/warehouse-yaohai",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "warehouse-yaohai",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8147bd6ec63896f631ca"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Warehouse Yaohai</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "3002867099"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "storage",
+        "display": "Storage"
+       }
+      ],
+      "text": "Storage"
+     }
+    ],
+    "name": "Warehouse Yaohai",
+    "description": "Alternative warehouse used for packaged final drug substance (US addendum).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "No.88 Dayu Road"
+       ],
+       "city": "Hefei",
+       "country": "CN",
+       "postalCode": "250105"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/heto-corp",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "heto-corp",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> HETO-corp.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
+      "value": "heto-corp"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Starting material manufacturer"
+     }
+    ],
+    "name": "HETO-corp.",
+    "description": "Manufacturer of starting material CP-4.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Wilfand-Straße 56"
+       ],
+       "city": "Hilfing",
+       "country": "DE",
+       "postalCode": "36865"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/abcr-gmbh",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "abcr-gmbh",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> abcr GmbH</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
+      "value": "abcr-gmbh"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Starting material manufacturer"
+     }
+    ],
+    "name": "abcr GmbH",
+    "description": "Manufacturer of starting material CP-8.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Im Schlehert 10"
+       ],
+       "city": "Karlsruhe",
+       "country": "DE",
+       "postalCode": "76187"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-3",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-3</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Precursor intermediate of CP-4 (non-isolated); aniline structural alert; specified impurity in CP-4"
+     }
+    ],
+    "description": "Precursor intermediate of CP-4 (non-isolated); aniline structural alert; specified impurity in CP-4",
+    "name": [
+     {
+      "name": "CP-3",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-5",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-5</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "In situ (non-isolated) intermediate; aniline structural alert"
+     }
+    ],
+    "description": "In situ (non-isolated) intermediate; aniline structural alert",
+    "name": [
+     {
+      "name": "CP-5",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     }
+    ]
+   }
+  }
+ ]
+}

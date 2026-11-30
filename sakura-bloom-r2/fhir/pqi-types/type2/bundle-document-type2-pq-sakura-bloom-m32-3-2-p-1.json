@@ -1,0 +1,5179 @@
+{
+ "resourceType": "Bundle",
+ "id": "bundle-document-type2-pq-sakura-bloom-m32-3-2-p-1",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Bundle-document-type2-pq"
+  ],
+  "security": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "code": "HTEST",
+    "display": "test health data"
+   }
+  ]
+ },
+ "identifier": {
+  "system": "urn:ietf:rfc:3986",
+  "value": "urn:uuid:f6509ddb-f896-58eb-b178-2d521d0aa051"
+ },
+ "type": "document",
+ "timestamp": "2026-11-21T00:00:00Z",
+ "entry": [
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Composition/sakura-bloom-m32-3-2-p-1-type2",
+   "resource": {
+    "resourceType": "Composition",
+    "id": "sakura-bloom-m32-3-2-p-1-type2",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Composition-type2-pq"
+     ],
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+       "code": "HTEST",
+       "display": "test health data"
+      }
+     ]
+    },
+    "text": {
+     "status": "additional",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Synthetic example data.</b> This document is fictitious. Its content comes from the ICH M4Q(R2) Sakura Bloom mock-up, the FDA example Quality Overall Summaries and the synthetic example data of the HL7 FHIR PQI team. Content none of these provide is synthetic and marked where it appears. It does not describe a real product, company or authorization.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/document-id",
+      "value": "sakura-bloom-m32-3-2-p-1-type2"
+     }
+    ],
+    "status": "final",
+    "type": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-document-type",
+       "code": "m3-2-quality"
+      }
+     ]
+    },
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/pqi-maturity-type",
+        "code": "type-2"
+       }
+      ]
+     }
+    ],
+    "subject": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg",
+      "display": "Sakura Bloom 20 mg film-coated tablets"
+     }
+    ],
+    "author": [
+     {
+      "reference": "Organization/sakura-pharma",
+      "display": "Sakura Pharma"
+     }
+    ],
+    "date": "2025-09-15",
+    "title": "3.2.P.1 Description and Composition of the Drug Product - Sakura Bloom 20 mg film-coated tablets (ICH SakuraBloom mock-up, PQI Type 2)",
+    "section": [
+     {
+      "title": "Product data",
+      "code": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq",
+         "code": "pqi-product-data",
+         "display": "Product data"
+        }
+       ]
+      },
+      "text": {
+       "status": "generated",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><tr><th>Resource</th><th>Name</th></tr><tr><td>ManufacturedItemDefinition/sakura-bloom-20mg-tablet</td><td>Sakura Bloom 20 mg film-coated tablet</td></tr><tr><td>RegulatedAuthorization/sakura-bloom-20mg-us</td><td>Marketing authorization for Sakura Bloom 20 mg film-coated tablets in the United States. Fictitious: made up for the PQI examples.</td></tr><tr><td>PackagedProductDefinition/pack-hdpe-bottle</td><td>Sakura Bloom 20 mg film-coated tablets - HDPE bottle with child-resistant closure</td></tr><tr><td>PackagedProductDefinition/pack-pa-al-pvc-blister</td><td>Sakura Bloom 20 mg film-coated tablets - PA/AL/PVC blister</td></tr><tr><td>PackagedProductDefinition/pack-bulk-alu-bag</td><td>Sakura Bloom 20 mg film-coated tablets - bulk (PETP/AL/PE bag in tinplate can)</td></tr><tr><td>Ingredient/ing-sakuramil</td><td /></tr><tr><td>Ingredient/ing-lactose-monohydrate</td><td /></tr><tr><td>Ingredient/ing-microcrystalline-cellulose</td><td /></tr><tr><td>Ingredient/ing-croscarmellose-sodium</td><td /></tr><tr><td>Ingredient/ing-hydroxypropyl-cellulose</td><td /></tr><tr><td>Ingredient/ing-magnesium-stearate</td><td /></tr><tr><td>Ingredient/ing-coating-premix-red</td><td /></tr><tr><td>Ingredient/ing-purified-water</td><td /></tr><tr><td>Ingredient/ing-hypromellose</td><td /></tr><tr><td>Ingredient/ing-macrogol-6000</td><td /></tr><tr><td>Ingredient/ing-titanium-dioxide</td><td /></tr><tr><td>Ingredient/ing-iron-oxide-red</td><td /></tr><tr><td>Organization/sakura-pharma</td><td>Sakura Pharmaceuticals Company, LTD</td></tr><tr><td>Organization/iroha-corp</td><td>IROHA-corp.</td></tr><tr><td>Organization/aparna-pharm</td><td>Aparna Pharmaceutical Manufacturing Pte. Ltd.</td></tr><tr><td>Organization/kunchen-sa</td><td>Kunchen SA</td></tr><tr><td>Organization/dakina-analytica</td><td>Dakina Analytica SA</td></tr><tr><td>Organization/pack-alpha</td><td>Pack Alpha Group</td></tr><tr><td>Organization/cocopharma</td><td>Cocopharma AG</td></tr><tr><td>Organization/leukocare-science</td><td>Leukocare Science</td></tr><tr><td>Organization/warehouse-yaohai</td><td>Warehouse Yaohai</td></tr><tr><td>Organization/heto-corp</td><td>HETO-corp.</td></tr><tr><td>Organization/abcr-gmbh</td><td>abcr GmbH</td></tr></table></div>"
+      },
+      "entry": [
+       {
+        "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+       },
+       {
+        "reference": "RegulatedAuthorization/sakura-bloom-20mg-us"
+       },
+       {
+        "reference": "PackagedProductDefinition/pack-hdpe-bottle"
+       },
+       {
+        "reference": "PackagedProductDefinition/pack-pa-al-pvc-blister"
+       },
+       {
+        "reference": "PackagedProductDefinition/pack-bulk-alu-bag"
+       },
+       {
+        "reference": "Ingredient/ing-sakuramil"
+       },
+       {
+        "reference": "Ingredient/ing-lactose-monohydrate"
+       },
+       {
+        "reference": "Ingredient/ing-microcrystalline-cellulose"
+       },
+       {
+        "reference": "Ingredient/ing-croscarmellose-sodium"
+       },
+       {
+        "reference": "Ingredient/ing-hydroxypropyl-cellulose"
+       },
+       {
+        "reference": "Ingredient/ing-magnesium-stearate"
+       },
+       {
+        "reference": "Ingredient/ing-coating-premix-red"
+       },
+       {
+        "reference": "Ingredient/ing-purified-water"
+       },
+       {
+        "reference": "Ingredient/ing-hypromellose"
+       },
+       {
+        "reference": "Ingredient/ing-macrogol-6000"
+       },
+       {
+        "reference": "Ingredient/ing-titanium-dioxide"
+       },
+       {
+        "reference": "Ingredient/ing-iron-oxide-red"
+       },
+       {
+        "reference": "Organization/sakura-pharma"
+       },
+       {
+        "reference": "Organization/iroha-corp"
+       },
+       {
+        "reference": "Organization/aparna-pharm"
+       },
+       {
+        "reference": "Organization/kunchen-sa"
+       },
+       {
+        "reference": "Organization/dakina-analytica"
+       },
+       {
+        "reference": "Organization/pack-alpha"
+       },
+       {
+        "reference": "Organization/cocopharma"
+       },
+       {
+        "reference": "Organization/leukocare-science"
+       },
+       {
+        "reference": "Organization/warehouse-yaohai"
+       },
+       {
+        "reference": "Organization/heto-corp"
+       },
+       {
+        "reference": "Organization/abcr-gmbh"
+       }
+      ]
+     },
+     {
+      "title": "Description and Composition of the Drug Product",
+      "code": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/ctd-section-pq",
+         "code": "3.2.P.1",
+         "display": "Description and Composition of the Drug Product"
+        }
+       ]
+      },
+      "text": {
+       "status": "additional",
+       "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h3>2.3.3.DP.D Description (Sakura Bloom)[APARNA-pharm][FCT][20 mg]</h3><h3>1 Description</h3><p>Sakura Bloom 20 mg Film-coated tablet is an immediate release dosage form for oral administration.</p><h4>1.1 Description of the drug product</h4><p>Pale red colored, round, biconvex film-coated tablet, debossed with ‘SB’ on one side and ‘20’ on the other side.</p><h3>2 Composition</h3><h5>Table 1 Composition of the drug product</h5><table border=\"1\"><tr><td>Ingredients</td><td>Amount per film-coated tablet (mg)</td><td>Function</td><td>Reference to standards</td></tr><tr><td>Tablet core</td><td /><td /><td /></tr><tr><td>Sakuramil</td><td>20.00</td><td>Active ingredient</td><td>In-house</td></tr><tr><td>Lactose monohydrate/Lactose hydrate</td><td>136.00</td><td>Diluent</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Cellulose, microcrystalline/ Microcrystalline cellulose</td><td>20.00</td><td>Diluent</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Croscarmellose sodium</td><td>10.00</td><td>Disintegrant</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Hydroxypropyl cellulose</td><td>6.00</td><td>Binder</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Sub-total granulate</td><td>192.00</td><td /><td /></tr><tr><td>Magnesium stearate¹</td><td>2.00</td><td>Lubricant</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Weight of the tablet core</td><td>194.00</td><td /><td /></tr><tr><td>Film-coating</td><td /><td /><td /></tr><tr><td>Basic coating premix, red</td><td>6.00</td><td>Coating agent</td><td>In-house</td></tr><tr><td>Water, purified/Purified water²</td><td>q. s</td><td>Solvent for coating suspension</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Total coating weight</td><td>6.00</td><td /><td /></tr><tr><td>Total weight of film-coated tablet</td><td>200.00</td><td /><td /></tr></table><p>¹ Vegetable origin.</p><p>² Removed during processing.</p><h5>Table 2 Quantity of coating premix ingredients per film-coated tablet</h5><table border=\"1\"><tr><td>Ingredients</td><td>Amount per film-coated tablet (mg)</td><td>Function</td><td>Reference to standards</td></tr><tr><td>Basic coating premix red¹</td><td /><td /><td /></tr><tr><td>Hypromellose</td><td>4.80</td><td>Film-forming agent</td><td>Ph. Eur., USP, JP</td></tr><tr><td>Macrogol (type 6000)/ Polyethylene glycol (6000)/ Macrogol 6000</td><td>0.60</td><td>Polishing agent</td><td>Ph. Eur., USP/NF, JP</td></tr><tr><td>Titanium dioxide (E 171)²/ Titanium oxide</td><td>0.60</td><td>Opacifier</td><td>Ph. Eur., Regulation (EU) 231/2012³, USP/NF, JP</td></tr><tr><td>Iron oxide, red (E 172)²/  Ferric oxide/ Red Ferric oxide</td><td>q. s</td><td>Colorant</td><td>Ph. Eur., Regulation (EU) 231/2012³, USP/NF, JP</td></tr></table><p>¹ The coating premix is a commercially available product. Minor adaptations in the quantitative composition of each coating premix may be needed to match the exact color shade of the defined color reference.</p><p>² E: Official European Union numbering system for food additives including colorants</p><p>³ Regulation (EU) 231/2012: Commission regulation (EU) laying down specifications for food additives including colorants</p><h3>3 Type of container closure system</h3><p>High-Density Polyethylene (HDPE) Bottle and Polyamide/Aluminum/ Polyvinyl Chloride (PA/AL/PVC) blister. Further information on the container closure system is provided in Section [[2.3.3.DP.S Storage (Sakura Bloom)[APM][FCT][20 mg] ]].</p></div>"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/MedicinalProductDefinition/sakura-bloom-20mg",
+   "resource": {
+    "resourceType": "MedicinalProductDefinition",
+    "id": "sakura-bloom-20mg",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/MedicinalProductDefinition-drug-product-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8139acafcbef7ae81c6f"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>MedicinalProductDefinition</b> Sakura Bloom 20 mg film-coated tablets</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/product-id",
+      "value": "SB-20MG-FCT"
+     }
+    ],
+    "type": {
+     "text": "Medicinal product (small molecule)"
+    },
+    "domain": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/medicinal-product-domain",
+       "code": "Human",
+       "display": "Human use"
+      }
+     ],
+     "text": "Human use"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "description": "Sakura Bloom 20 mg film-coated tablet: immediate-release film-coated tablet for oral administration, to be swallowed whole. Strength expressed as Sakuramil neutral, anhydrous base. Fictitious ICH M4Q(R2) mock-up product 'SakuraBloom R2'.",
+    "combinedPharmaceuticalDoseForm": {
+     "coding": [
+      {
+       "system": "http://standardterms.edqm.eu",
+       "code": "10221000",
+       "display": "Film-coated tablet"
+      }
+     ],
+     "text": "Film-coated tablet"
+    },
+    "route": [
+     {
+      "coding": [
+       {
+        "system": "http://standardterms.edqm.eu",
+        "code": "20053000",
+        "display": "Oral use"
+       }
+      ],
+      "text": "Oral use"
+     }
+    ],
+    "name": [
+     {
+      "productName": "Sakura Bloom 20 mg film-coated tablets",
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-productNameType-pq-example",
+         "code": "Proprietary",
+         "display": "Proprietary"
+        }
+       ],
+       "text": "Proprietary"
+      },
+      "part": [
+       {
+        "part": "Sakura Bloom",
+        "type": {
+         "text": "Invented name part"
+        }
+       },
+       {
+        "part": "20 mg",
+        "type": {
+         "text": "Strength part"
+        }
+       },
+       {
+        "part": "film-coated tablets",
+        "type": {
+         "text": "Pharmaceutical dose form part"
+        }
+       }
+      ]
+     }
+    ],
+    "operation": [
+     {
+      "type": {
+       "concept": {
+        "text": "Drug substance manufacture"
+       }
+      },
+      "organization": [
+       {
+        "reference": "Organization/iroha-corp"
+       }
+      ]
+     },
+     {
+      "type": {
+       "concept": {
+        "text": "Drug product manufacture"
+       }
+      },
+      "organization": [
+       {
+        "reference": "Organization/aparna-pharm"
+       }
+      ]
+     },
+     {
+      "type": {
+       "concept": {
+        "text": "Quality control testing (release)"
+       }
+      },
+      "organization": [
+       {
+        "reference": "Organization/aparna-pharm"
+       },
+       {
+        "reference": "Organization/dakina-analytica"
+       },
+       {
+        "reference": "Organization/kunchen-sa"
+       }
+      ]
+     },
+     {
+      "type": {
+       "concept": {
+        "text": "Primary packaging"
+       }
+      },
+      "organization": [
+       {
+        "reference": "Organization/aparna-pharm"
+       },
+       {
+        "reference": "Organization/pack-alpha"
+       },
+       {
+        "reference": "Organization/cocopharma"
+       }
+      ]
+     },
+     {
+      "type": {
+       "concept": {
+        "text": "Secondary packaging"
+       }
+      },
+      "organization": [
+       {
+        "reference": "Organization/aparna-pharm"
+       },
+       {
+        "reference": "Organization/pack-alpha"
+       }
+      ]
+     },
+     {
+      "type": {
+       "concept": {
+        "text": "Stability testing"
+       }
+      },
+      "organization": [
+       {
+        "reference": "Organization/aparna-pharm"
+       },
+       {
+        "reference": "Organization/pack-alpha"
+       }
+      ]
+     }
+    ],
+    "characteristic": [
+     {
+      "type": {
+       "text": "Drug release profile"
+      },
+      "valueCodeableConcept": {
+       "text": "Immediate release"
+      }
+     },
+     {
+      "type": {
+       "text": "Maximum daily dose"
+      },
+      "valueQuantity": {
+       "value": 40,
+       "unit": "mg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg"
+      }
+     },
+     {
+      "type": {
+       "text": "Medical device(s) or co-packaged item(s)"
+      },
+      "valueCodeableConcept": {
+       "text": "Not applicable"
+      }
+     },
+     {
+      "type": {
+       "text": "Method of administration"
+      },
+      "valueCodeableConcept": {
+       "text": "To be swallowed whole"
+      }
+     },
+     {
+      "type": {
+       "text": "Shelf life (QTPP target)"
+      },
+      "valueCodeableConcept": {
+       "text": "36 months at room temperature across all climatic zones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/sakura-pharma",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "sakura-pharma",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Sakura Pharmaceuticals Company, LTD</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
+      "value": "sakura-pharma"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Applicant / owner of the drug substance technology (from 2.3.2.2)"
+     }
+    ],
+    "name": "Sakura Pharmaceuticals Company, LTD"
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/ManufacturedItemDefinition/sakura-bloom-20mg-tablet",
+   "resource": {
+    "resourceType": "ManufacturedItemDefinition",
+    "id": "sakura-bloom-20mg-tablet",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/ManufacturedItemDefinition-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>ManufacturedItemDefinition</b> Sakura Bloom 20 mg film-coated tablet</p></div>"
+    },
+    "status": "active",
+    "name": "Sakura Bloom 20 mg film-coated tablet",
+    "manufacturedDoseForm": {
+     "coding": [
+      {
+       "system": "http://standardterms.edqm.eu",
+       "code": "10221000",
+       "display": "Film-coated tablet"
+      }
+     ],
+     "text": "Film-coated tablet"
+    },
+    "unitOfPresentation": {
+     "coding": [
+      {
+       "system": "http://standardterms.edqm.eu",
+       "code": "15054000",
+       "display": "Tablet"
+      }
+     ],
+     "text": "Tablet"
+    },
+    "manufacturer": [
+     {
+      "reference": "Organization/aparna-pharm"
+     }
+    ],
+    "property": [
+     {
+      "type": {
+       "text": "Colour"
+      },
+      "valueCodeableConcept": {
+       "text": "Pale red"
+      }
+     },
+     {
+      "type": {
+       "text": "Shape"
+      },
+      "valueCodeableConcept": {
+       "text": "Round, biconvex"
+      }
+     },
+     {
+      "type": {
+       "text": "Imprint / debossing"
+      },
+      "valueCodeableConcept": {
+       "text": "'SB' on one side and '20' on the other side"
+      }
+     },
+     {
+      "type": {
+       "text": "Total weight of film-coated tablet"
+      },
+      "valueQuantity": {
+       "value": 200.0,
+       "unit": "mg",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-manufactured-item-property-pq-example",
+         "code": "overage-by-mass",
+         "display": "Overage by mass (%)"
+        }
+       ],
+       "text": "Overage by mass (%)"
+      },
+      "valueQuantity": {
+       "value": 0,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     }
+    ],
+    "component": [
+     {
+      "type": {
+       "text": "Tablet core"
+      },
+      "amount": [
+       {
+        "value": 194.0,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "mg"
+       }
+      ],
+      "constituent": [
+       {
+        "amount": [
+         {
+          "value": 20.0,
+          "unit": "mg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg"
+         }
+        ],
+        "function": [
+         {
+          "text": "Active ingredient"
+         }
+        ],
+        "hasIngredient": [
+         {
+          "reference": {
+           "reference": "Ingredient/ing-sakuramil"
+          }
+         }
+        ]
+       },
+       {
+        "amount": [
+         {
+          "value": 136.0,
+          "unit": "mg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg"
+         }
+        ],
+        "function": [
+         {
+          "text": "Diluent"
+         }
+        ],
+        "hasIngredient": [
+         {
+          "reference": {
+           "reference": "Ingredient/ing-lactose-monohydrate"
+          }
+         }
+        ]
+       },
+       {
+        "amount": [
+         {
+          "value": 20.0,
+          "unit": "mg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg"
+         }
+        ],
+        "function": [
+         {
+          "text": "Diluent"
+         }
+        ],
+        "hasIngredient": [
+         {
+          "reference": {
+           "reference": "Ingredient/ing-microcrystalline-cellulose"
+          }
+         }
+        ]
+       },
+       {
+        "amount": [
+         {
+          "value": 10.0,
+          "unit": "mg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg"
+         }
+        ],
+        "function": [
+         {
+          "text": "Disintegrant"
+         }
+        ],
+        "hasIngredient": [
+         {
+          "reference": {
+           "reference": "Ingredient/ing-croscarmellose-sodium"
+          }
+         }
+        ]
+       },
+       {
+        "amount": [
+         {
+          "value": 6.0,
+          "unit": "mg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg"
+         }
+        ],
+        "function": [
+         {
+          "text": "Binder"
+         }
+        ],
+        "hasIngredient": [
+         {
+          "reference": {
+           "reference": "Ingredient/ing-hydroxypropyl-cellulose"
+          }
+         }
+        ]
+       },
+       {
+        "amount": [
+         {
+          "value": 2.0,
+          "unit": "mg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg"
+         }
+        ],
+        "function": [
+         {
+          "text": "Lubricant"
+         }
+        ],
+        "hasIngredient": [
+         {
+          "reference": {
+           "reference": "Ingredient/ing-magnesium-stearate"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "text": "Film-coating"
+      },
+      "amount": [
+       {
+        "value": 6.0,
+        "unit": "mg",
+        "system": "http://unitsofmeasure.org",
+        "code": "mg"
+       }
+      ],
+      "constituent": [
+       {
+        "amount": [
+         {
+          "value": 6.0,
+          "unit": "mg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg"
+         }
+        ],
+        "function": [
+         {
+          "text": "Coating agent"
+         }
+        ],
+        "hasIngredient": [
+         {
+          "reference": {
+           "reference": "Ingredient/ing-coating-premix-red"
+          }
+         }
+        ]
+       }
+      ],
+      "component": [
+       {
+        "type": {
+         "text": "Basic coating premix, red"
+        },
+        "constituent": [
+         {
+          "amount": [
+           {
+            "value": 4.8,
+            "unit": "mg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mg"
+           }
+          ],
+          "function": [
+           {
+            "text": "Film-forming agent"
+           }
+          ],
+          "hasIngredient": [
+           {
+            "reference": {
+             "reference": "Ingredient/ing-hypromellose"
+            }
+           }
+          ]
+         },
+         {
+          "amount": [
+           {
+            "value": 0.6,
+            "unit": "mg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mg"
+           }
+          ],
+          "function": [
+           {
+            "text": "Polishing agent"
+           }
+          ],
+          "hasIngredient": [
+           {
+            "reference": {
+             "reference": "Ingredient/ing-macrogol-6000"
+            }
+           }
+          ]
+         },
+         {
+          "amount": [
+           {
+            "value": 0.6,
+            "unit": "mg",
+            "system": "http://unitsofmeasure.org",
+            "code": "mg"
+           }
+          ],
+          "function": [
+           {
+            "text": "Opacifier"
+           }
+          ],
+          "hasIngredient": [
+           {
+            "reference": {
+             "reference": "Ingredient/ing-titanium-dioxide"
+            }
+           }
+          ]
+         },
+         {
+          "function": [
+           {
+            "text": "Colorant"
+           }
+          ],
+          "hasIngredient": [
+           {
+            "reference": {
+             "reference": "Ingredient/ing-iron-oxide-red"
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/RegulatedAuthorization/sakura-bloom-20mg-us",
+   "resource": {
+    "resourceType": "RegulatedAuthorization",
+    "id": "sakura-bloom-20mg-us",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/RegulatedAuthorization-drug-pq"
+     ]
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/application-number",
+      "value": "NDA-SB-000020"
+     }
+    ],
+    "subject": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     }
+    ],
+    "type": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/regulated-authorization-type",
+       "code": "MarketingAuth",
+       "display": "Marketing Authorization"
+      }
+     ]
+    },
+    "description": "Marketing authorization for Sakura Bloom 20 mg film-coated tablets in the United States. Fictitious: made up for the PQI examples.",
+    "region": [
+     {
+      "coding": [
+       {
+        "system": "urn:iso:std:iso:3166",
+        "code": "US",
+        "display": "United States of America"
+       }
+      ]
+     }
+    ],
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ]
+    },
+    "statusDate": "2025-11-14",
+    "validityPeriod": {
+     "start": "2025-11-14"
+    },
+    "holder": {
+     "reference": "Organization/sakura-pharma"
+    }
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/PackagedProductDefinition/pack-hdpe-bottle",
+   "resource": {
+    "resourceType": "PackagedProductDefinition",
+    "id": "pack-hdpe-bottle",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/PackagedProductDefinition-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8172acd6d7e4b3f69475"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>PackagedProductDefinition</b> Sakura Bloom 20 mg film-coated tablets - HDPE bottle with child-resistant closure</p></div>"
+    },
+    "name": "Sakura Bloom 20 mg film-coated tablets - HDPE bottle with child-resistant closure",
+    "type": {
+     "text": "HDPE bottle pack"
+    },
+    "packageFor": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     }
+    ],
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "description": "90 cc round HDPE bottle (Purell HDPE resin, titanium dioxide colorant, white) with 38 mm child-resistant induction seal closure (PP inner/outer cap, white lined pulpboard liner, PE inner seal), in a non-functional cardboard box.",
+    "packaging": {
+     "type": {
+      "coding": [
+       {
+        "system": "http://standardterms.edqm.eu",
+        "code": "30009000",
+        "display": "Box"
+       }
+      ],
+      "text": "Box (secondary, non-functional)"
+     },
+     "manufacturer": [
+      {
+       "reference": "Organization/pack-alpha"
+      },
+      {
+       "reference": "Organization/aparna-pharm"
+      }
+     ],
+     "packaging": [
+      {
+       "type": {
+        "coding": [
+         {
+          "system": "http://standardterms.edqm.eu",
+          "code": "30008000",
+          "display": "Bottle"
+         }
+        ],
+        "text": "Bottle"
+       },
+       "material": [
+        {
+         "text": "High-density polyethylene (HDPE Purell)"
+        },
+        {
+         "text": "Titanium dioxide colorant"
+        }
+       ],
+       "property": [
+        {
+         "type": {
+          "coding": [
+           {
+            "system": "http://terminology.hl7.org/CodeSystem/package-property",
+            "code": "Container Size",
+            "display": "Container Size"
+           }
+          ],
+          "text": "Container Size"
+         },
+         "valueQuantity": {
+          "value": 90,
+          "unit": "cc",
+          "system": "http://unitsofmeasure.org",
+          "code": "cm3"
+         }
+        },
+        {
+         "type": {
+          "coding": [
+           {
+            "system": "http://terminology.hl7.org/CodeSystem/package-property",
+            "code": "Color",
+            "display": "Color"
+           }
+          ],
+          "text": "Color"
+         },
+         "valueCodeableConcept": {
+          "text": "White"
+         }
+        },
+        {
+         "type": {
+          "coding": [
+           {
+            "system": "http://terminology.hl7.org/CodeSystem/package-property",
+            "code": "Quality Standard",
+            "display": "Quality Standard"
+           }
+          ],
+          "text": "Quality Standard"
+         },
+         "valueCodeableConcept": {
+          "text": "Complies with 21 CFR, Indirect Food Additives"
+         }
+        }
+       ],
+       "shelfLifeStorage": [
+        {
+         "type": {
+          "text": "Shelf life of the medicinal product as packaged for sale - Climatic zones I & II (EU)"
+         },
+         "periodDuration": {
+          "value": 36,
+          "unit": "months",
+          "system": "http://unitsofmeasure.org",
+          "code": "mo"
+         },
+         "specialPrecautionsForStorage": [
+          {
+           "text": "This medicinal product does not require any special storage requirement."
+          }
+         ]
+        },
+        {
+         "type": {
+          "text": "Shelf life of the medicinal product as packaged for sale - Climatic zones I & II (non-EU)"
+         },
+         "periodDuration": {
+          "value": 36,
+          "unit": "months",
+          "system": "http://unitsofmeasure.org",
+          "code": "mo"
+         },
+         "specialPrecautionsForStorage": [
+          {
+           "text": "Do not store above 30°C"
+          }
+         ]
+        },
+        {
+         "type": {
+          "text": "Shelf life of the medicinal product as packaged for sale - Climatic zones III & IVA"
+         },
+         "periodDuration": {
+          "value": 36,
+          "unit": "months",
+          "system": "http://unitsofmeasure.org",
+          "code": "mo"
+         },
+         "specialPrecautionsForStorage": [
+          {
+           "text": "Do not store above 30°C"
+          }
+         ]
+        },
+        {
+         "type": {
+          "text": "Shelf life of the medicinal product as packaged for sale - Climatic zone IVB"
+         },
+         "periodDuration": {
+          "value": 36,
+          "unit": "months",
+          "system": "http://unitsofmeasure.org",
+          "code": "mo"
+         },
+         "specialPrecautionsForStorage": [
+          {
+           "text": "Do not store above 30°C"
+          }
+         ]
+        }
+       ],
+       "manufacturer": [
+        {
+         "reference": "Organization/pack-alpha"
+        },
+        {
+         "reference": "Organization/cocopharma"
+        },
+        {
+         "reference": "Organization/aparna-pharm"
+        }
+       ],
+       "containedItem": [
+        {
+         "item": {
+          "reference": {
+           "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+          }
+         }
+        }
+       ],
+       "packaging": [
+        {
+         "type": {
+          "text": "38 mm child-resistant induction seal closure"
+         },
+         "material": [
+          {
+           "text": "Polypropylene (inner cap, natural)"
+          },
+          {
+           "text": "Polypropylene (outer cap, white)"
+          },
+          {
+           "text": "White lined pulpboard liner"
+          },
+          {
+           "text": "Polyethylene inner seal"
+          }
+         ],
+         "property": [
+          {
+           "type": {
+            "coding": [
+             {
+              "system": "http://terminology.hl7.org/CodeSystem/package-property",
+              "code": "Quality Standard",
+              "display": "Quality Standard"
+             }
+            ],
+            "text": "Quality Standard"
+           },
+           "valueCodeableConcept": {
+            "text": "Complies with 21 CFR, Indirect Food Additives"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/PackagedProductDefinition/pack-pa-al-pvc-blister",
+   "resource": {
+    "resourceType": "PackagedProductDefinition",
+    "id": "pack-pa-al-pvc-blister",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/PackagedProductDefinition-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc81d18aa0cd2f24d28718"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>PackagedProductDefinition</b> Sakura Bloom 20 mg film-coated tablets - PA/AL/PVC blister</p></div>"
+    },
+    "name": "Sakura Bloom 20 mg film-coated tablets - PA/AL/PVC blister",
+    "type": {
+     "text": "Blister pack"
+    },
+    "packageFor": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     }
+    ],
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "description": "PA/AL/PVC cold-form blister (forming foil: polyamide / aluminium / PVC product-contact layer; lidding: 20 µm aluminium foil with heat-seal lacquer and nitrocellulose-free printing primer) in a non-functional cardboard box.",
+    "packaging": {
+     "type": {
+      "coding": [
+       {
+        "system": "http://standardterms.edqm.eu",
+        "code": "30009000",
+        "display": "Box"
+       }
+      ],
+      "text": "Box (secondary, non-functional)"
+     },
+     "packaging": [
+      {
+       "type": {
+        "coding": [
+         {
+          "system": "http://standardterms.edqm.eu",
+          "code": "30007000",
+          "display": "Blister"
+         }
+        ],
+        "text": "Blister"
+       },
+       "material": [
+        {
+         "text": "Polyamide (PA)"
+        },
+        {
+         "text": "Aluminium"
+        },
+        {
+         "text": "Polyvinyl chloride (PVC)"
+        }
+       ],
+       "shelfLifeStorage": [
+        {
+         "type": {
+          "text": "Shelf life of the medicinal product as packaged for sale - Climatic zones I & II (EU)"
+         },
+         "periodDuration": {
+          "value": 36,
+          "unit": "months",
+          "system": "http://unitsofmeasure.org",
+          "code": "mo"
+         },
+         "specialPrecautionsForStorage": [
+          {
+           "text": "This medicinal product does not require any special storage requirement."
+          }
+         ]
+        },
+        {
+         "type": {
+          "text": "Shelf life of the medicinal product as packaged for sale - Climatic zones I & II (non-EU)"
+         },
+         "periodDuration": {
+          "value": 36,
+          "unit": "months",
+          "system": "http://unitsofmeasure.org",
+          "code": "mo"
+         },
+         "specialPrecautionsForStorage": [
+          {
+           "text": "Do not store above 30°C"
+          }
+         ]
+        },
+        {
+         "type": {
+          "text": "Shelf life of the medicinal product as packaged for sale - Climatic zones III & IVA"
+         },
+         "periodDuration": {
+          "value": 36,
+          "unit": "months",
+          "system": "http://unitsofmeasure.org",
+          "code": "mo"
+         },
+         "specialPrecautionsForStorage": [
+          {
+           "text": "Do not store above 30°C"
+          }
+         ]
+        },
+        {
+         "type": {
+          "text": "Shelf life of the medicinal product as packaged for sale - Climatic zone IVB"
+         },
+         "periodDuration": {
+          "value": 36,
+          "unit": "months",
+          "system": "http://unitsofmeasure.org",
+          "code": "mo"
+         },
+         "specialPrecautionsForStorage": [
+          {
+           "text": "Do not store above 30°C"
+          }
+         ]
+        }
+       ],
+       "manufacturer": [
+        {
+         "reference": "Organization/pack-alpha"
+        },
+        {
+         "reference": "Organization/cocopharma"
+        },
+        {
+         "reference": "Organization/aparna-pharm"
+        }
+       ],
+       "containedItem": [
+        {
+         "item": {
+          "reference": {
+           "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+          }
+         }
+        }
+       ],
+       "packaging": [
+        {
+         "type": {
+          "text": "Forming component: PA/AL/PVC foil"
+         },
+         "material": [
+          {
+           "text": "Polyamide (PA) film (not in contact with product)"
+          },
+          {
+           "text": "Aluminium foil (not in contact with product)"
+          },
+          {
+           "text": "PVC film (product contact layer)"
+          }
+         ],
+         "property": [
+          {
+           "type": {
+            "coding": [
+             {
+              "system": "http://terminology.hl7.org/CodeSystem/package-property",
+              "code": "Thickness",
+              "display": "Thickness"
+             }
+            ],
+            "text": "Thickness"
+           },
+           "valueCodeableConcept": {
+            "text": "≥ 150 µm (total)"
+           }
+          },
+          {
+           "type": {
+            "coding": [
+             {
+              "system": "http://terminology.hl7.org/CodeSystem/package-property",
+              "code": "Quality Standard",
+              "display": "Quality Standard"
+             }
+            ],
+            "text": "Quality Standard"
+           },
+           "valueCodeableConcept": {
+            "text": "Complies with foodstuff legislation"
+           }
+          }
+         ]
+        },
+        {
+         "type": {
+          "text": "Backing component: aluminium lidding foil"
+         },
+         "material": [
+          {
+           "text": "Heat seal lacquer (vinyl acryl resin) (product contact layer)"
+          },
+          {
+           "text": "Aluminium foil 20 µm"
+          },
+          {
+           "text": "Nitrocellulose-free printing primer"
+          }
+         ],
+         "property": [
+          {
+           "type": {
+            "coding": [
+             {
+              "system": "http://terminology.hl7.org/CodeSystem/package-property",
+              "code": "Thickness",
+              "display": "Thickness"
+             }
+            ],
+            "text": "Thickness"
+           },
+           "valueCodeableConcept": {
+            "text": "≥ 20 µm (total)"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/PackagedProductDefinition/pack-bulk-alu-bag",
+   "resource": {
+    "resourceType": "PackagedProductDefinition",
+    "id": "pack-bulk-alu-bag",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/PackagedProductDefinition-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc81889b04e8dc076f8f8f"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>PackagedProductDefinition</b> Sakura Bloom 20 mg film-coated tablets - bulk (PETP/AL/PE bag in tinplate can)</p></div>"
+    },
+    "name": "Sakura Bloom 20 mg film-coated tablets - bulk (PETP/AL/PE bag in tinplate can)",
+    "type": {
+     "text": "Bulk drug product pack"
+    },
+    "packageFor": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     }
+    ],
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "description": "Tightly sealed PETP/AL/PE aluminium composite bag placed in a tinplate can with hooded lid. Transport and intermediate storage not above +30 °C; excursions up to 40 °C permitted.",
+    "packaging": {
+     "type": {
+      "text": "Tinplate can with hooded lid (secondary container)"
+     },
+     "packaging": [
+      {
+       "type": {
+        "coding": [
+         {
+          "system": "http://standardterms.edqm.eu",
+          "code": "30001000",
+          "display": "Bag"
+         }
+        ],
+        "text": "Bag"
+       },
+       "material": [
+        {
+         "text": "PETP/AL/PE aluminium composite"
+        }
+       ],
+       "property": [
+        {
+         "type": {
+          "coding": [
+           {
+            "system": "http://terminology.hl7.org/CodeSystem/package-property",
+            "code": "Quality Standard",
+            "display": "Quality Standard"
+           }
+          ],
+          "text": "Quality Standard"
+         },
+         "valueCodeableConcept": {
+          "text": "Complies with European and US regulation"
+         }
+        }
+       ],
+       "shelfLifeStorage": [
+        {
+         "type": {
+          "text": "Holding time of packaged bulk drug product"
+         },
+         "periodDuration": {
+          "value": 18,
+          "unit": "months",
+          "system": "http://unitsofmeasure.org",
+          "code": "mo"
+         },
+         "specialPrecautionsForStorage": [
+          {
+           "text": "Do not store above 30°C"
+          }
+         ]
+        }
+       ],
+       "containedItem": [
+        {
+         "item": {
+          "reference": {
+           "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-sakuramil",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-sakuramil",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-sakuramil</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072072",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "function": [
+     {
+      "text": "Active ingredient"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/sakuramil"
+      }
+     },
+     "strength": [
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 20.0,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        },
+        "denominator": {
+         "value": 1,
+         "unit": "tablet",
+         "system": "http://unitsofmeasure.org",
+         "code": "{tablet}"
+        }
+       },
+       "textPresentation": "20.00 mg per film-coated tablet",
+       "basis": {
+        "text": "Neutral, anhydrous base form"
+       },
+       "referenceStrength": [
+        {
+         "substance": {
+          "reference": {
+           "reference": "SubstanceDefinition/sakuramil"
+          }
+         },
+         "strengthRatio": {
+          "numerator": {
+           "value": 20,
+           "unit": "mg",
+           "system": "http://unitsofmeasure.org",
+           "code": "mg"
+          },
+          "denominator": {
+           "value": 1,
+           "unit": "tablet",
+           "system": "http://unitsofmeasure.org",
+           "code": "{tablet}"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 52.0,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        },
+        "denominator": {
+         "value": 520.0,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        }
+       },
+       "textPresentation": "52.000 kg per commercial batch (520.000 kg, approx. 2,600,000 tablets)",
+       "basis": {
+        "text": "Batch formula"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-lactose-monohydrate",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-lactose-monohydrate",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-lactose-monohydrate</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072082",
+       "display": "Excipient"
+      }
+     ],
+     "text": "Excipient"
+    },
+    "function": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/ingredient-function",
+        "code": "diluent",
+        "display": "Diluent"
+       }
+      ],
+      "text": "Diluent"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/lactose-monohydrate"
+      }
+     },
+     "strength": [
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 136.0,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        },
+        "denominator": {
+         "value": 1,
+         "unit": "tablet",
+         "system": "http://unitsofmeasure.org",
+         "code": "{tablet}"
+        }
+       },
+       "textPresentation": "136.00 mg per film-coated tablet"
+      },
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 353.6,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        },
+        "denominator": {
+         "value": 520.0,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        }
+       },
+       "textPresentation": "353.600 kg per commercial batch (520.000 kg, approx. 2,600,000 tablets)",
+       "basis": {
+        "text": "Batch formula"
+       }
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-novel-excipient-pq",
+      "valueBoolean": false
+     },
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-suitability-for-use-pq",
+      "valueString": "Complies with Ph. Eur., USP/NF, JP"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-microcrystalline-cellulose",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-microcrystalline-cellulose",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-microcrystalline-cellulose</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072082",
+       "display": "Excipient"
+      }
+     ],
+     "text": "Excipient"
+    },
+    "function": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/ingredient-function",
+        "code": "diluent",
+        "display": "Diluent"
+       }
+      ],
+      "text": "Diluent"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/microcrystalline-cellulose"
+      }
+     },
+     "strength": [
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 20.0,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        },
+        "denominator": {
+         "value": 1,
+         "unit": "tablet",
+         "system": "http://unitsofmeasure.org",
+         "code": "{tablet}"
+        }
+       },
+       "textPresentation": "20.00 mg per film-coated tablet"
+      },
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 52.0,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        },
+        "denominator": {
+         "value": 520.0,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        }
+       },
+       "textPresentation": "52.000 kg per commercial batch (520.000 kg, approx. 2,600,000 tablets)",
+       "basis": {
+        "text": "Batch formula"
+       }
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-novel-excipient-pq",
+      "valueBoolean": false
+     },
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-suitability-for-use-pq",
+      "valueString": "Complies with Ph. Eur., USP/NF, JP"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-croscarmellose-sodium",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-croscarmellose-sodium",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-croscarmellose-sodium</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072082",
+       "display": "Excipient"
+      }
+     ],
+     "text": "Excipient"
+    },
+    "function": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/ingredient-function",
+        "code": "disintegrant",
+        "display": "Disintegrant"
+       }
+      ],
+      "text": "Disintegrant"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/croscarmellose-sodium"
+      }
+     },
+     "strength": [
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 10.0,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        },
+        "denominator": {
+         "value": 1,
+         "unit": "tablet",
+         "system": "http://unitsofmeasure.org",
+         "code": "{tablet}"
+        }
+       },
+       "textPresentation": "10.00 mg per film-coated tablet"
+      },
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 26.0,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        },
+        "denominator": {
+         "value": 520.0,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        }
+       },
+       "textPresentation": "26.000 kg per commercial batch (520.000 kg, approx. 2,600,000 tablets)",
+       "basis": {
+        "text": "Batch formula"
+       }
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-novel-excipient-pq",
+      "valueBoolean": false
+     },
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-suitability-for-use-pq",
+      "valueString": "Complies with Ph. Eur., USP/NF, JP"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-hydroxypropyl-cellulose",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-hydroxypropyl-cellulose",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-hydroxypropyl-cellulose</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072082",
+       "display": "Excipient"
+      }
+     ],
+     "text": "Excipient"
+    },
+    "function": [
+     {
+      "text": "Binder"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/hydroxypropyl-cellulose"
+      }
+     },
+     "strength": [
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 6.0,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        },
+        "denominator": {
+         "value": 1,
+         "unit": "tablet",
+         "system": "http://unitsofmeasure.org",
+         "code": "{tablet}"
+        }
+       },
+       "textPresentation": "6.00 mg per film-coated tablet"
+      },
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 15.6,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        },
+        "denominator": {
+         "value": 520.0,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        }
+       },
+       "textPresentation": "15.600 kg per commercial batch (520.000 kg, approx. 2,600,000 tablets)",
+       "basis": {
+        "text": "Batch formula"
+       }
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-novel-excipient-pq",
+      "valueBoolean": false
+     },
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-suitability-for-use-pq",
+      "valueString": "Complies with Ph. Eur., USP/NF, JP"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-magnesium-stearate",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-magnesium-stearate",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-magnesium-stearate</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072082",
+       "display": "Excipient"
+      }
+     ],
+     "text": "Excipient"
+    },
+    "function": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/ingredient-function",
+        "code": "lubricant",
+        "display": "Lubricant"
+       }
+      ],
+      "text": "Lubricant"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/magnesium-stearate"
+      }
+     },
+     "strength": [
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 2.0,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        },
+        "denominator": {
+         "value": 1,
+         "unit": "tablet",
+         "system": "http://unitsofmeasure.org",
+         "code": "{tablet}"
+        }
+       },
+       "textPresentation": "2.00 mg per film-coated tablet"
+      },
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 5.2,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        },
+        "denominator": {
+         "value": 520.0,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        }
+       },
+       "textPresentation": "5.200 kg per commercial batch (520.000 kg, approx. 2,600,000 tablets)",
+       "basis": {
+        "text": "Batch formula"
+       }
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-novel-excipient-pq",
+      "valueBoolean": false
+     },
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-suitability-for-use-pq",
+      "valueString": "Complies with Ph. Eur., USP/NF, JP"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-coating-premix-red",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-coating-premix-red",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-coating-premix-red</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072082",
+       "display": "Excipient"
+      }
+     ],
+     "text": "Excipient"
+    },
+    "function": [
+     {
+      "text": "Coating agent"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/coating-premix-red"
+      }
+     },
+     "strength": [
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 6.0,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        },
+        "denominator": {
+         "value": 1,
+         "unit": "tablet",
+         "system": "http://unitsofmeasure.org",
+         "code": "{tablet}"
+        }
+       },
+       "textPresentation": "6.00 mg per film-coated tablet"
+      },
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 15.6,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        },
+        "denominator": {
+         "value": 520.0,
+         "unit": "kg",
+         "system": "http://unitsofmeasure.org",
+         "code": "kg"
+        }
+       },
+       "textPresentation": "15.600 kg per commercial batch (520.000 kg, approx. 2,600,000 tablets)",
+       "basis": {
+        "text": "Batch formula"
+       }
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-novel-excipient-pq",
+      "valueBoolean": false
+     },
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-suitability-for-use-pq",
+      "valueString": "Complies with In-house"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-purified-water",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-purified-water",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-purified-water</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072082",
+       "display": "Excipient"
+      }
+     ],
+     "text": "Excipient"
+    },
+    "function": [
+     {
+      "text": "Solvent for coating suspension (removed during processing)"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/purified-water"
+      }
+     },
+     "strength": [
+      {
+       "textPresentation": "q.s."
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-novel-excipient-pq",
+      "valueBoolean": false
+     },
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-suitability-for-use-pq",
+      "valueString": "Complies with Ph. Eur., USP/NF, JP"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-hypromellose",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-hypromellose",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-hypromellose</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072082",
+       "display": "Excipient"
+      }
+     ],
+     "text": "Excipient"
+    },
+    "function": [
+     {
+      "text": "Film-forming agent (component of coating premix)"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/hypromellose"
+      }
+     },
+     "strength": [
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 4.8,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        },
+        "denominator": {
+         "value": 1,
+         "unit": "tablet",
+         "system": "http://unitsofmeasure.org",
+         "code": "{tablet}"
+        }
+       },
+       "textPresentation": "4.80 mg per film-coated tablet"
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-novel-excipient-pq",
+      "valueBoolean": false
+     },
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-suitability-for-use-pq",
+      "valueString": "Complies with Ph. Eur., USP, JP"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-macrogol-6000",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-macrogol-6000",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-macrogol-6000</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072082",
+       "display": "Excipient"
+      }
+     ],
+     "text": "Excipient"
+    },
+    "function": [
+     {
+      "text": "Polishing agent (component of coating premix)"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/macrogol-6000"
+      }
+     },
+     "strength": [
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 0.6,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        },
+        "denominator": {
+         "value": 1,
+         "unit": "tablet",
+         "system": "http://unitsofmeasure.org",
+         "code": "{tablet}"
+        }
+       },
+       "textPresentation": "0.60 mg per film-coated tablet"
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-novel-excipient-pq",
+      "valueBoolean": false
+     },
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-suitability-for-use-pq",
+      "valueString": "Complies with Ph. Eur., USP/NF, JP"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-titanium-dioxide",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-titanium-dioxide",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-titanium-dioxide</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072082",
+       "display": "Excipient"
+      }
+     ],
+     "text": "Excipient"
+    },
+    "function": [
+     {
+      "text": "Opacifier (component of coating premix)"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/titanium-dioxide"
+      }
+     },
+     "strength": [
+      {
+       "presentationRatio": {
+        "numerator": {
+         "value": 0.6,
+         "unit": "mg",
+         "system": "http://unitsofmeasure.org",
+         "code": "mg"
+        },
+        "denominator": {
+         "value": 1,
+         "unit": "tablet",
+         "system": "http://unitsofmeasure.org",
+         "code": "{tablet}"
+        }
+       },
+       "textPresentation": "0.60 mg per film-coated tablet"
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-novel-excipient-pq",
+      "valueBoolean": false
+     },
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-suitability-for-use-pq",
+      "valueString": "Complies with Ph. Eur., Regulation (EU) 231/2012, USP/NF, JP"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Ingredient/ing-iron-oxide-red",
+   "resource": {
+    "resourceType": "Ingredient",
+    "id": "ing-iron-oxide-red",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Ingredient-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8144b81ce7e58885d190"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Ingredient</b> ing-iron-oxide-red</p></div>"
+    },
+    "status": "active",
+    "for": [
+     {
+      "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+     },
+     {
+      "reference": "ManufacturedItemDefinition/sakura-bloom-20mg-tablet"
+     }
+    ],
+    "role": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/ingredient-role",
+       "code": "100000072082",
+       "display": "Excipient"
+      }
+     ],
+     "text": "Excipient"
+    },
+    "function": [
+     {
+      "text": "Colorant (component of coating premix)"
+     }
+    ],
+    "substance": {
+     "code": {
+      "reference": {
+       "reference": "SubstanceDefinition/iron-oxide-red"
+      }
+     },
+     "strength": [
+      {
+       "textPresentation": "q.s."
+      }
+     ]
+    },
+    "extension": [
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-novel-excipient-pq",
+      "valueBoolean": false
+     },
+     {
+      "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-suitability-for-use-pq",
+      "valueString": "Complies with Ph. Eur., Regulation (EU) 231/2012, USP/NF, JP"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/iroha-corp",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "iroha-corp",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> IROHA-corp.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "3002363512"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "3002867083"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "drug-substance-manufacture",
+        "display": "Drug Substance Manufacture"
+       }
+      ],
+      "text": "Drug Substance Manufacture"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-stability",
+        "display": "Analytical Testing - Stability"
+       }
+      ],
+      "text": "Analytical Testing - Stability"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "storage",
+        "display": "Storage"
+       }
+      ],
+      "text": "Storage"
+     }
+    ],
+    "name": "IROHA-corp.",
+    "description": "DMF holder; manufacture of intermediates CP-6/CP-7 and drug substance Sakuramil; QC (IPC and release); stability testing; storage of packaged drug substance. Also manufacturer of starting materials CP-4 and CP-8.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Jiangkou R&D Park, No.10867"
+       ],
+       "city": "Huangyan",
+       "country": "CN",
+       "postalCode": "250105"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/aparna-pharm",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "aparna-pharm",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Aparna Pharmaceutical Manufacturing Pte. Ltd.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "489236805"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "489236805"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "drug-product-manufacture",
+        "display": "Drug Product Manufacture"
+       }
+      ],
+      "text": "Drug Product Manufacture"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-stability",
+        "display": "Analytical Testing - Stability"
+       }
+      ],
+      "text": "Analytical Testing - Stability"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "packaging",
+        "display": "Packaging"
+       }
+      ],
+      "text": "Packaging"
+     }
+    ],
+    "name": "Aparna Pharmaceutical Manufacturing Pte. Ltd.",
+    "description": "Manufacture of the drug product; in-process control testing; analytical testing of drug product and excipients; stability testing; primary and secondary packaging.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "10 Green Road"
+       ],
+       "city": "Gulshan",
+       "country": "BD"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/kunchen-sa",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "kunchen-sa",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Kunchen SA</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "415714629"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "415714629"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     }
+    ],
+    "name": "Kunchen SA",
+    "description": "Analytical testing of the drug product (microbiological testing only).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Mangelsfeld"
+       ],
+       "city": "Bad Bocklet-Großenbach",
+       "country": "DE",
+       "postalCode": "97708"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/dakina-analytica",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "dakina-analytica",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Dakina Analytica SA</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "487977499"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "487977499"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-release",
+        "display": "Analytical Testing - Release"
+       }
+      ],
+      "text": "Analytical Testing - Release"
+     }
+    ],
+    "name": "Dakina Analytica SA",
+    "description": "Analytical testing of the drug product (all tests except microbiological testing).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Via Nociola"
+       ],
+       "city": "Locarno",
+       "country": "CH",
+       "postalCode": "6600"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/pack-alpha",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "pack-alpha",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Pack Alpha Group</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "484672803"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "484672803"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "primary-packaging",
+        "display": "Primary Packaging"
+       }
+      ],
+      "text": "Primary Packaging"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "secondary-packaging",
+        "display": "Secondary Packaging"
+       }
+      ],
+      "text": "Secondary Packaging"
+     },
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "analytical-testing-stability",
+        "display": "Analytical Testing - Stability"
+       }
+      ],
+      "text": "Analytical Testing - Stability"
+     }
+    ],
+    "name": "Pack Alpha Group",
+    "description": "Primary and secondary packaging of the drug product; stability (per 2.3.3.FA Table 1-2).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Pfeffingerstrasse 42"
+       ],
+       "city": "Reinach BL",
+       "country": "CH",
+       "postalCode": "4153"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/cocopharma",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "cocopharma",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Cocopharma AG</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:1.3.6.1.4.1.519.1",
+      "value": "494124732"
+     },
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "494124732"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "primary-packaging",
+        "display": "Primary Packaging"
+       }
+      ],
+      "text": "Primary Packaging"
+     }
+    ],
+    "name": "Cocopharma AG",
+    "description": "Primary packaging of the drug product.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Strasse 3"
+       ],
+       "city": "Pratteln",
+       "country": "CH",
+       "postalCode": "4133"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/leukocare-science",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "leukocare-science",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8147bd6ec63896f631ca"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Leukocare Science</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "3002867098"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Development laboratory"
+     }
+    ],
+    "name": "Leukocare Science",
+    "description": "Development laboratory used for characterization study (US addendum).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "123 Roarstreet"
+       ],
+       "city": "Kingston",
+       "country": "US",
+       "postalCode": "12401",
+       "state": "NY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/warehouse-yaohai",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "warehouse-yaohai",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8147bd6ec63896f631ca"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Warehouse Yaohai</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "urn:oid:2.16.840.1.113883.4.82",
+      "value": "3002867099"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+        "code": "storage",
+        "display": "Storage"
+       }
+      ],
+      "text": "Storage"
+     }
+    ],
+    "name": "Warehouse Yaohai",
+    "description": "Alternative warehouse used for packaged final drug substance (US addendum).",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "No.88 Dayu Road"
+       ],
+       "city": "Hefei",
+       "country": "CN",
+       "postalCode": "250105"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/heto-corp",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "heto-corp",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> HETO-corp.</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
+      "value": "heto-corp"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Starting material manufacturer"
+     }
+    ],
+    "name": "HETO-corp.",
+    "description": "Manufacturer of starting material CP-4.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Wilfand-Straße 56"
+       ],
+       "city": "Hilfing",
+       "country": "DE",
+       "postalCode": "36865"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/abcr-gmbh",
+   "resource": {
+    "resourceType": "Organization",
+    "id": "abcr-gmbh",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> abcr GmbH</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
+      "value": "abcr-gmbh"
+     }
+    ],
+    "active": true,
+    "type": [
+     {
+      "text": "Starting material manufacturer"
+     }
+    ],
+    "name": "abcr GmbH",
+    "description": "Manufacturer of starting material CP-8.",
+    "contact": [
+     {
+      "address": {
+       "use": "work",
+       "type": "physical",
+       "line": [
+        "Im Schlehert 10"
+       ],
+       "city": "Karlsruhe",
+       "country": "DE",
+       "postalCode": "76187"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/sakuramil",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "sakuramil",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc81f89f56d478fe7ac949"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Sakuramil</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://cas.org",
+      "value": "262352-13-6"
+     }
+    ],
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Chemical (small molecule)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "In-house"
+     }
+    ],
+    "description": "Sakuramil (company code CP-9), the drug substance of Sakura Bloom 20 mg film-coated tablets.",
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp",
+      "display": "IROHA-corp.",
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-site-utilization-pq",
+        "valueCoding": {
+         "system": "http://terminology.hl7.org/CodeSystem/product-site-utilization-type",
+         "code": "Primary manufacturing",
+         "display": "Primary Manufacturing"
+        }
+       }
+      ]
+     }
+    ],
+    "characterization": [
+     {
+      "technique": {
+       "text": "Mass spectrometry (ESI positive, Shimadzu LCM-IT-TOF)"
+      },
+      "description": "m/z 614.504 observed (predicted 614.505) on CP-9 primary working standard"
+     },
+     {
+      "technique": {
+       "text": "1H NMR (Bruker 500 MHz, D2O)"
+      }
+     },
+     {
+      "technique": {
+       "text": "13C NMR (Bruker 500 MHz, D2O)"
+      }
+     }
+    ],
+    "property": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "appearance",
+         "display": "Appearance"
+        }
+       ],
+       "text": "Appearance"
+      },
+      "valueCodeableConcept": {
+       "text": "White solid"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "solubility-water",
+         "display": "Solubility purified water"
+        }
+       ],
+       "text": "Solubility purified water"
+      },
+      "valueQuantity": {
+       "value": 0.05,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Solubility in ethanol (RT)"
+      },
+      "valueQuantity": {
+       "value": 45,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Solubility in acetone (RT)"
+      },
+      "valueQuantity": {
+       "value": 71.3,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - Deionized water"
+      },
+      "valueQuantity": {
+       "value": 0.05,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      }
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - 0.1 N HCl"
+      },
+      "valueQuantity": {
+       "comparator": "<",
+       "value": 0.01,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 1.2,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - Acetate buffer"
+      },
+      "valueQuantity": {
+       "value": 5.0,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 4.5,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - Phosphate buffer"
+      },
+      "valueQuantity": {
+       "value": 3.2,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 6.8,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "text": "Aqueous solubility as a function of pH (RT) - 0.1 N NaOH"
+      },
+      "valueQuantity": {
+       "value": 5.1,
+       "unit": "mg/mL",
+       "system": "http://unitsofmeasure.org",
+       "code": "mg/mL"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-parameter-pq",
+        "extension": [
+         {
+          "url": "parameter",
+          "valueCoding": {
+           "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+           "code": "pH",
+           "display": "pH"
+          }
+         },
+         {
+          "url": "value",
+          "valueQuantity": {
+           "value": 8.0,
+           "unit": "pH",
+           "system": "http://unitsofmeasure.org",
+           "code": "[pH]"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "pH",
+         "display": "pH"
+        }
+       ],
+       "text": "pH"
+      },
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-substance-property-range-pq",
+        "valueRange": {
+         "low": {
+          "value": 5.0,
+          "unit": "pH",
+          "system": "http://unitsofmeasure.org",
+          "code": "[pH]"
+         },
+         "high": {
+          "value": 9.0,
+          "unit": "pH",
+          "system": "http://unitsofmeasure.org",
+          "code": "[pH]"
+         }
+        }
+       }
+      ],
+      "valueCodeableConcept": {
+       "text": "5.0 - 9.0 (RT)"
+      }
+     },
+     {
+      "type": {
+       "text": "pKa (carboxylate)"
+      },
+      "valueQuantity": {
+       "value": 12.6
+      }
+     },
+     {
+      "type": {
+       "text": "pKa (phenol CF3)"
+      },
+      "valueQuantity": {
+       "value": 15.3
+      }
+     },
+     {
+      "type": {
+       "text": "pKa (carbamate)"
+      },
+      "valueQuantity": {
+       "value": 24.2
+      }
+     },
+     {
+      "type": {
+       "text": "Partition coefficient (log P, n-octanol/water)"
+      },
+      "valueQuantity": {
+       "value": 6.3
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "hygroscopy",
+         "display": "Hygroscopy"
+        }
+       ],
+       "text": "Hygroscopy"
+      },
+      "valueCodeableConcept": {
+       "text": "Not hygroscopic"
+      }
+     },
+     {
+      "type": {
+       "text": "Melting point"
+      },
+      "valueQuantity": {
+       "value": 174,
+       "unit": "°C",
+       "system": "http://unitsofmeasure.org",
+       "code": "Cel"
+      }
+     },
+     {
+      "type": {
+       "text": "Polymorphism"
+      },
+      "valueCodeableConcept": {
+       "text": "Only one polymorph observed in synthetic manufacture and extensive polymorph screening"
+      }
+     },
+     {
+      "type": {
+       "text": "Chirality"
+      },
+      "valueCodeableConcept": {
+       "text": "Two chiral centres; no racemization observed in the manufacturing process"
+      }
+     },
+     {
+      "type": {
+       "text": "Isomerism"
+      },
+      "valueCodeableConcept": {
+       "text": "An enantiomer and two diastereomers can be formed"
+      }
+     },
+     {
+      "type": {
+       "text": "Specific optical rotation (20 °C, aqueous solution)"
+      },
+      "valueQuantity": {
+       "value": 145,
+       "unit": "deg",
+       "system": "http://unitsofmeasure.org",
+       "code": "deg"
+      }
+     },
+     {
+      "type": {
+       "text": "Particle size distribution d(0.1) (laser diffraction)"
+      },
+      "valueQuantity": {
+       "value": 26,
+       "unit": "nm",
+       "system": "http://unitsofmeasure.org",
+       "code": "nm"
+      }
+     },
+     {
+      "type": {
+       "text": "Particle size distribution d(0.5) (laser diffraction)"
+      },
+      "valueQuantity": {
+       "value": 40,
+       "unit": "nm",
+       "system": "http://unitsofmeasure.org",
+       "code": "nm"
+      }
+     },
+     {
+      "type": {
+       "text": "Particle size distribution d(0.9) (laser diffraction)"
+      },
+      "valueQuantity": {
+       "value": 66,
+       "unit": "nm",
+       "system": "http://unitsofmeasure.org",
+       "code": "nm"
+      }
+     },
+     {
+      "type": {
+       "text": "Light sensitivity"
+      },
+      "valueCodeableConcept": {
+       "text": "Not sensitive to light"
+      }
+     },
+     {
+      "type": {
+       "text": "Biopharmaceutics Classification System"
+      },
+      "valueCodeableConcept": {
+       "text": "BCS Class II (poorly soluble, highly permeable)"
+      }
+     }
+    ],
+    "molecularWeight": [
+     {
+      "type": {
+       "text": "Exact/average (free base)"
+      },
+      "amount": {
+       "value": 614.5,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "stereochemistry": {
+      "text": "(2S,4S)"
+     },
+     "molecularFormula": "C27H27F9N2O4",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-methoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate"
+      }
+     ]
+    },
+    "code": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://cas.org",
+         "code": "262352-13-6"
+        }
+       ],
+       "text": "262352-13-6"
+      }
+     },
+     {
+      "code": {
+       "text": "CP-9"
+      }
+     }
+    ],
+    "name": [
+     {
+      "name": "Sakuramil",
+      "type": {
+       "text": "INN"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Sakuramil",
+      "type": {
+       "text": "USAN"
+      }
+     },
+     {
+      "name": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-methoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     },
+     {
+      "name": "CP-9",
+      "type": {
+       "text": "Company code"
+      }
+     }
+    ],
+    "relationship": [
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "process",
+           "display": "Process Impurity"
+          }
+         ],
+         "text": "Process Impurity"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-9-1",
+       "display": "CP-9-1"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "PR-IMP",
+         "display": "Process impurity"
+        }
+       ],
+       "text": "Process impurity - Specified related substance; NMT 0.15 % (DS); NMT 0.3 %/0.5 % release/shelf-life (DP)"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "starting-material",
+           "display": "Starting Material"
+          }
+         ],
+         "text": "Starting Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-8",
+       "display": "CP-8"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "ST-IMP",
+         "display": "Starting material, forced degradation product"
+        }
+       ],
+       "text": "Starting material, forced degradation product - Specified related substance; NMT 0.10 %"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "intermediate-material",
+           "display": "Intermediate Material"
+          }
+         ],
+         "text": "Intermediate Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-6",
+       "display": "CP-6"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "INT-IMP",
+         "display": "Process intermediate, forced degradation product"
+        }
+       ],
+       "text": "Process intermediate, forced degradation product - Potentially mutagenic impurity; NMT 37.5 ppm"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "starting-material",
+           "display": "Starting Material"
+          }
+         ],
+         "text": "Starting Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-4",
+       "display": "CP-4"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "ST-IMP",
+         "display": "Starting material, forced degradation product"
+        }
+       ],
+       "text": "Starting material, forced degradation product - Potentially mutagenic; controlled via CP-6 limit and purge"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "intermediate-material",
+           "display": "Intermediate Material"
+          }
+         ],
+         "text": "Intermediate Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-5",
+       "display": "CP-5"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "INT-IMP",
+         "display": "Process intermediate, forced degradation product"
+        }
+       ],
+       "text": "Process intermediate, forced degradation product - Potentially mutagenic (structural alert); purged"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "process",
+           "display": "Process Impurity"
+          }
+         ],
+         "text": "Process Impurity"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-3",
+       "display": "CP-3"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "PR-IMP",
+         "display": "Process impurity"
+        }
+       ],
+       "text": "Process impurity - Potentially mutagenic (structural alert); purged"
+      }
+     },
+     {
+      "extension": [
+       {
+        "url": "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Extension-impurity-origin-pq",
+        "valueCodeableConcept": {
+         "coding": [
+          {
+           "system": "http://terminology.hl7.org/CodeSystem/impurity-origin",
+           "code": "intermediate-material",
+           "display": "Intermediate Material"
+          }
+         ],
+         "text": "Intermediate Material"
+        }
+       }
+      ],
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/cp-7",
+       "display": "CP-7"
+      },
+      "type": {
+       "coding": [
+        {
+         "system": "http://terminology.hl7.org/CodeSystem/impurity-type",
+         "code": "INT-IMP",
+         "display": "Process intermediate, forced degradation product"
+        }
+       ],
+       "text": "Process intermediate, forced degradation product - Intermediate; purged in Step 4 crystallization"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/lactose-monohydrate",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "lactose-monohydrate",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8140bf85d7b775af66dd"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Lactose monohydrate</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Excipient (compendial)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "Ph. Eur."
+     },
+     {
+      "text": "USP/NF"
+     },
+     {
+      "text": "JP"
+     }
+    ],
+    "name": [
+     {
+      "name": "Lactose monohydrate",
+      "preferred": true,
+      "synonym": [
+       {
+        "name": "Lactose hydrate"
+       }
+      ]
+     }
+    ],
+    "sourceMaterial": {
+     "type": {
+      "text": "Animal origin (milk); TSE declarations per EMA/410/01 rev.3"
+     }
+    }
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/microcrystalline-cellulose",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "microcrystalline-cellulose",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8140bf85d7b775af66dd"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Cellulose, microcrystalline</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Excipient (compendial)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "Ph. Eur."
+     },
+     {
+      "text": "USP/NF"
+     },
+     {
+      "text": "JP"
+     }
+    ],
+    "name": [
+     {
+      "name": "Cellulose, microcrystalline",
+      "preferred": true,
+      "synonym": [
+       {
+        "name": "Microcrystalline cellulose"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/croscarmellose-sodium",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "croscarmellose-sodium",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8140bf85d7b775af66dd"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Croscarmellose sodium</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Excipient (compendial)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "Ph. Eur."
+     },
+     {
+      "text": "USP/NF"
+     },
+     {
+      "text": "JP"
+     }
+    ],
+    "name": [
+     {
+      "name": "Croscarmellose sodium",
+      "preferred": true
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/hydroxypropyl-cellulose",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "hydroxypropyl-cellulose",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8140bf85d7b775af66dd"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Hydroxypropyl cellulose</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Excipient (compendial)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "Ph. Eur."
+     },
+     {
+      "text": "USP/NF"
+     },
+     {
+      "text": "JP"
+     }
+    ],
+    "name": [
+     {
+      "name": "Hydroxypropyl cellulose",
+      "preferred": true
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/magnesium-stearate",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "magnesium-stearate",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8140bf85d7b775af66dd"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Magnesium stearate</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Excipient (compendial)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "Ph. Eur."
+     },
+     {
+      "text": "USP/NF"
+     },
+     {
+      "text": "JP"
+     }
+    ],
+    "name": [
+     {
+      "name": "Magnesium stearate",
+      "preferred": true
+     }
+    ],
+    "sourceMaterial": {
+     "type": {
+      "text": "Vegetable origin"
+     }
+    }
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/coating-premix-red",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "coating-premix-red",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8101bbdfeab0c7f1d2ed"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Basic coating premix, red</p></div>"
+    },
+    "identifier": [
+     {
+      "system": "http://example.org/sakura-bloom-r2/fhir/material-code",
+      "value": "KIRSCH2358"
+     }
+    ],
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Excipient (non-compendial mixture, commercially available)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "In-house"
+     }
+    ],
+    "description": "Basic coating premix, red. Commercially available film-coating premix; minor adaptations of the quantitative composition may be needed to match the colour reference. None of the components are of animal origin.",
+    "name": [
+     {
+      "name": "Basic coating premix, red",
+      "preferred": true,
+      "synonym": [
+       {
+        "name": "Coating premix red"
+       },
+       {
+        "name": "Coating Premix Red KIRSCH2358"
+       }
+      ]
+     }
+    ],
+    "relationship": [
+     {
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/hypromellose"
+      },
+      "type": {
+       "text": "Component of mixture"
+      },
+      "isDefining": true,
+      "amountQuantity": {
+       "value": 50.0,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/macrogol-6000"
+      },
+      "type": {
+       "text": "Component of mixture"
+      },
+      "isDefining": true,
+      "amountQuantity": {
+       "value": 20.0,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/titanium-dioxide"
+      },
+      "type": {
+       "text": "Component of mixture"
+      },
+      "isDefining": true,
+      "amountQuantity": {
+       "value": 25.0,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     },
+     {
+      "substanceDefinitionReference": {
+       "reference": "SubstanceDefinition/iron-oxide-red"
+      },
+      "type": {
+       "text": "Component of mixture"
+      },
+      "isDefining": true,
+      "amountQuantity": {
+       "value": 5.0,
+       "unit": "%",
+       "system": "http://unitsofmeasure.org",
+       "code": "%"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/purified-water",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "purified-water",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8140bf85d7b775af66dd"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Water, purified</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Excipient (compendial)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "Ph. Eur."
+     },
+     {
+      "text": "USP/NF"
+     },
+     {
+      "text": "JP"
+     }
+    ],
+    "name": [
+     {
+      "name": "Water, purified",
+      "preferred": true,
+      "synonym": [
+       {
+        "name": "Purified water"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/hypromellose",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "hypromellose",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8140bf85d7b775af66dd"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Hypromellose</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Excipient (compendial)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "Ph. Eur."
+     },
+     {
+      "text": "USP"
+     },
+     {
+      "text": "JP"
+     }
+    ],
+    "name": [
+     {
+      "name": "Hypromellose",
+      "preferred": true
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/macrogol-6000",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "macrogol-6000",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8140bf85d7b775af66dd"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Macrogol (type 6000)</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Excipient (compendial)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "Ph. Eur."
+     },
+     {
+      "text": "USP/NF"
+     },
+     {
+      "text": "JP"
+     }
+    ],
+    "name": [
+     {
+      "name": "Macrogol (type 6000)",
+      "preferred": true,
+      "synonym": [
+       {
+        "name": "Polyethylene glycol (6000)"
+       },
+       {
+        "name": "Macrogol 6000"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/titanium-dioxide",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "titanium-dioxide",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8140bf85d7b775af66dd"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Titanium dioxide (E 171)</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Excipient (compendial)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "Ph. Eur."
+     },
+     {
+      "text": "Regulation (EU) 231/2012"
+     },
+     {
+      "text": "USP/NF"
+     },
+     {
+      "text": "JP"
+     }
+    ],
+    "name": [
+     {
+      "name": "Titanium dioxide (E 171)",
+      "preferred": true,
+      "synonym": [
+       {
+        "name": "Titanium oxide"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/iron-oxide-red",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "iron-oxide-red",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc8140bf85d7b775af66dd"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> Iron oxide, red (E 172)</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Excipient (compendial)"
+     }
+    ],
+    "grade": [
+     {
+      "text": "Ph. Eur."
+     },
+     {
+      "text": "Regulation (EU) 231/2012"
+     },
+     {
+      "text": "USP/NF"
+     },
+     {
+      "text": "JP"
+     }
+    ],
+    "name": [
+     {
+      "name": "Iron oxide, red (E 172)",
+      "preferred": true,
+      "synonym": [
+       {
+        "name": "Ferric oxide"
+       },
+       {
+        "name": "Red Ferric oxide"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-3",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-3",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-3</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Precursor intermediate of CP-4 (non-isolated); aniline structural alert; specified impurity in CP-4"
+     }
+    ],
+    "description": "Precursor intermediate of CP-4 (non-isolated); aniline structural alert; specified impurity in CP-4",
+    "name": [
+     {
+      "name": "CP-3",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-4",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-4",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-4</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Starting material (SM1); potentially mutagenic"
+     }
+    ],
+    "description": "Starting material (SM1); potentially mutagenic",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 274.28,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C13H17F3N2O",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "(3R)-3-{[4-(Trifluoromethyl)phenyl]amino}hexanamide"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-4",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "(3R)-3-{[4-(Trifluoromethyl)phenyl]amino}hexanamide",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ],
+    "property": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "1233444",
+         "display": "Rule-based (Q)Sar"
+        }
+       ],
+       "text": "Rule-based (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (DEREK Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123555",
+         "display": "Statistical (Q)Sar"
+        }
+       ],
+       "text": "Statistical (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (SARAH Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123557",
+         "display": "Mutagenicity Comment"
+        }
+       ],
+       "text": "Mutagenicity Comment"
+      },
+      "valueCodeableConcept": {
+       "text": "Aniline functionality eliminated in Step 3; purged by Step 3/4 crystallizations; controlled with CP-3/CP-4/CP-5 to a total of ≤ 37.5 ppm (TTC 1.5 µg/day / MDD 40 mg)"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     },
+     {
+      "reference": "Organization/heto-corp"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-5",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-5",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-5</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "In situ (non-isolated) intermediate; aniline structural alert"
+     }
+    ],
+    "description": "In situ (non-isolated) intermediate; aniline structural alert",
+    "name": [
+     {
+      "name": "CP-5",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-6",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-6",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-6</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Isolated intermediate (IM1); potentially mutagenic impurity"
+     }
+    ],
+    "description": "Isolated intermediate (IM1); potentially mutagenic impurity",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 316.32,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C15H19F3N2O2",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Methyl (2R, 4S)-2-propyl-6-(trifluoromethyl)-1,2,3,4-tetrahydroquinoline-4-ylcarbamate"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-6",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Methyl (2R, 4S)-2-propyl-6-(trifluoromethyl)-1,2,3,4-tetrahydroquinoline-4-ylcarbamate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ],
+    "property": [
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "1233444",
+         "display": "Rule-based (Q)Sar"
+        }
+       ],
+       "text": "Rule-based (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (DEREK Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123555",
+         "display": "Statistical (Q)Sar"
+        }
+       ],
+       "text": "Statistical (Q)Sar"
+      },
+      "valueCodeableConcept": {
+       "text": "Positive (SARAH Nexus)"
+      }
+     },
+     {
+      "type": {
+       "coding": [
+        {
+         "system": "http://hl7.org/fhir/uv/pharm-quality/CodeSystem/cs-substance-property-pq-example",
+         "code": "123557",
+         "display": "Mutagenicity Comment"
+        }
+       ],
+       "text": "Mutagenicity Comment"
+      },
+      "valueCodeableConcept": {
+       "text": "Aniline functionality eliminated in Step 3; purged by Step 3/4 crystallizations; controlled with CP-3/CP-4/CP-5 to a total of ≤ 37.5 ppm (TTC 1.5 µg/day / MDD 40 mg)"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-7",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-7",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-7</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Isolated intermediate (IM2)"
+     }
+    ],
+    "description": "Isolated intermediate (IM2)",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 387.38,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C18H22F3N2O4",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Ethyl (2R,4S)-2-propyl-4-(methoxycarbonylamino)-6-(trifluoromethyl)-3,4-dihydroxyquinoline-1(2H)-Carboxylate"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-7",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Ethyl (2R,4S)-2-propyl-4-(methoxycarbonylamino)-6-(trifluoromethyl)-3,4-dihydroxyquinoline-1(2H)-Carboxylate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-8",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-8",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-8</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Starting material (SM2); specified impurity in drug substance"
+     }
+    ],
+    "description": "Starting material (SM2); specified impurity in drug substance",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 307.03,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C9H3BrF6",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "3,5-bis(trifluoromethyl)benzyl bromide"
+      }
+     ]
+    },
+    "code": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "http://cas.org",
+         "code": "32247-96-4"
+        }
+       ],
+       "text": "32247-96-4"
+      }
+     }
+    ],
+    "name": [
+     {
+      "name": "CP-8",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "3,5-bis(trifluoromethyl)benzyl bromide",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     },
+     {
+      "name": "1-bromo-3,5-bis(trifluoromethyl)benzene",
+      "type": {
+       "text": "Name used in impurity tables (inconsistent in source)"
+      }
+     }
+    ],
+    "manufacturer": [
+     {
+      "reference": "Organization/iroha-corp"
+     },
+     {
+      "reference": "Organization/abcr-gmbh"
+     }
+    ]
+   }
+  },
+  {
+   "fullUrl": "http://example.org/sakura-bloom-r2/fhir/SubstanceDefinition/cp-9-1",
+   "resource": {
+    "resourceType": "SubstanceDefinition",
+    "id": "cp-9-1",
+    "meta": {
+     "profile": [
+      "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/SubstanceDefinition-component-substance-drug-pq"
+     ],
+     "source": "https://ichm4q.notion.site/2a317984c9fc815fba60f328a2f5fc27"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>SubstanceDefinition</b> CP-9-1</p></div>"
+    },
+    "status": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/publication-status",
+       "code": "active",
+       "display": "Active"
+      }
+     ],
+     "text": "Active"
+    },
+    "classification": [
+     {
+      "text": "Specified impurity / degradation product (ethyl homolog of Sakuramil)"
+     }
+    ],
+    "description": "Specified impurity / degradation product (ethyl homolog of Sakuramil)",
+    "molecularWeight": [
+     {
+      "amount": {
+       "value": 628.52,
+       "unit": "g/mol",
+       "system": "http://unitsofmeasure.org",
+       "code": "g/mol"
+      }
+     }
+    ],
+    "structure": {
+     "molecularFormula": "C28H29F9N2O4",
+     "representation": [
+      {
+       "type": {
+        "text": "IUPAC name"
+       },
+       "representation": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-ethoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate"
+      }
+     ]
+    },
+    "name": [
+     {
+      "name": "CP-9-1",
+      "type": {
+       "text": "Company code"
+      },
+      "preferred": true
+     },
+     {
+      "name": "Propan-2-yl (2S,4S)-4-[acetyl-[[3,5-bis(trifluoromethyl)phenyl]methyl]amino]-2-ethoxy-2-methyl-6-(trifluoromethyl)-3,4-dihydroquinoline-1-carboxylate",
+      "type": {
+       "text": "IUPAC chemical name"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
