@@ -1,0 +1,991 @@
+{
+  "resourceType": "Bundle",
+  "id": "eu-variations-guidelines-e4-document",
+  "identifier": {
+    "system": "http://example.org/fhir-gra/bundle-id",
+    "value": "C-2025-5045-E.4-v1"
+  },
+  "type": "document",
+  "timestamp": "2025-09-22T00:00:00+02:00",
+  "entry": [
+    {
+      "fullUrl": "http://example.org/fhir-gra/Composition/eu-variations-guidelines-e4",
+      "resource": {
+        "resourceType": "Composition",
+        "id": "eu-variations-guidelines-e4",
+        "identifier": [
+          {
+            "system": "http://example.org/fhir-gra/guideline-id",
+            "value": "C-2025-5045-E.4"
+          }
+        ],
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://example.org/fhir-gra/CodeSystem/regulatory-document-type",
+              "code": "variation-classification-guideline",
+              "display": "Variation classification guideline"
+            }
+          ]
+        },
+        "category": [
+          {
+            "text": "Regulatory guideline"
+          }
+        ],
+        "useContext": [
+          {
+            "code": {
+              "system": "http://terminology.hl7.org/CodeSystem/usage-context-type",
+              "code": "jurisdiction"
+            },
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "system": "urn:iso:std:iso:3166",
+                  "code": "EU",
+                  "display": "European Union"
+                }
+              ]
+            }
+          }
+        ],
+        "date": "2025-09-22",
+        "author": [
+          {
+            "reference": "Organization/european-commission"
+          }
+        ],
+        "title": "Variations Guidelines (C/2025/5045), Annex, E.4: change in name and/or address",
+        "version": "C/2025/5045",
+        "relatesTo": [
+          {
+            "type": "replaces",
+            "display": "Variations Guidelines 2013/C 223/01"
+          },
+          {
+            "type": "derived-from",
+            "label": "Authoritative text",
+            "resource": "https://eur-lex.europa.eu/eli/C/2025/5045/oj"
+          },
+          {
+            "type": "documentation",
+            "label": "EMA Q&A on classification",
+            "resource": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/classification-changes-questions-and-answers"
+          }
+        ],
+        "section": [
+          {
+            "title": "About this structured extract",
+            "code": {
+              "text": "note"
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>A structured summary of category E.4 of the Annex to the Commission Variations Guidelines (C/2025/5045), applicable to variations submitted from 15 January 2026. The wording is condensed; the Official Journal text on EUR-Lex is authoritative.</p></div>"
+            }
+          },
+          {
+            "title": "E.4 Scope",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                  "code": "E.4",
+                  "display": "Change in name and/or address"
+                }
+              ],
+              "text": "E.4"
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>A change to the name and/or address of the marketing authorisation holder, an ASMF holder, or a site or supplier named in the dossier (manufacturing, packaging, batch release, quality control, cell bank storage), where nothing physical moves.</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "CodeSystem/eu-variation-category"
+              }
+            ],
+            "section": [
+              {
+                "title": "E.4.a The change concerns the marketing authorisation holder",
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                      "code": "E.4.a",
+                      "display": "The change concerns the marketing authorisation holder"
+                    }
+                  ],
+                  "text": "E.4.a"
+                },
+                "text": {
+                  "status": "generated",
+                  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>E.4.a</b> The change concerns the marketing authorisation holder. Procedure: <b>Type IAIN</b>. Conditions: C1, C2. Documentation: D1, D2.</p></div>"
+                },
+                "entry": [
+                  {
+                    "reference": "PlanDefinition/eu-variation-e-4-a"
+                  }
+                ]
+              },
+              {
+                "title": "E.4.b The change concerns a manufacturer responsible for batch release of the finished product",
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                      "code": "E.4.b",
+                      "display": "The change concerns a manufacturer responsible for batch release of the finished product"
+                    }
+                  ],
+                  "text": "E.4.b"
+                },
+                "text": {
+                  "status": "generated",
+                  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>E.4.b</b> The change concerns a manufacturer responsible for batch release of the finished product. Procedure: <b>Type IAIN</b>. Conditions: C1. Documentation: D1, D2.</p></div>"
+                },
+                "entry": [
+                  {
+                    "reference": "PlanDefinition/eu-variation-e-4-b"
+                  }
+                ]
+              },
+              {
+                "title": "E.4.c The change concerns any other site or supplier named in the dossier (not the MAH, not a batch release site)",
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                      "code": "E.4.c",
+                      "display": "The change concerns any other site or supplier named in the dossier (not the MAH, not a batch release site)"
+                    }
+                  ],
+                  "text": "E.4.c"
+                },
+                "text": {
+                  "status": "generated",
+                  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>E.4.c</b> The change concerns any other site or supplier named in the dossier (not the MAH, not a batch release site). Procedure: <b>Type IA</b>. Conditions: C1. Documentation: D1, D2, D3.</p></div>"
+                },
+                "entry": [
+                  {
+                    "reference": "PlanDefinition/eu-variation-e-4-c"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Conditions to be fulfilled",
+            "code": {
+              "text": "conditions"
+            },
+            "section": [
+              {
+                "title": "C1 Physical location and operations unchanged",
+                "code": {
+                  "text": "C1"
+                },
+                "text": {
+                  "status": "generated",
+                  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>The site stays at the same physical location and every manufacturing, packaging and testing operation carried out there stays the same. Only the name and/or the address as written changes.</p></div>"
+                }
+              },
+              {
+                "title": "C2 Same legal entity (MAH only)",
+                "code": {
+                  "text": "C2"
+                },
+                "text": {
+                  "status": "generated",
+                  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>The marketing authorisation holder remains the same legal entity. Applies to E.4.a.</p></div>"
+                }
+              }
+            ]
+          },
+          {
+            "title": "Documentation to be supplied",
+            "code": {
+              "text": "documentation"
+            },
+            "section": [
+              {
+                "title": "D1 Official proof of the new name/address",
+                "code": {
+                  "text": "D1"
+                },
+                "text": {
+                  "status": "generated",
+                  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>A formal document from an official body showing the new name and/or address, such as a commercial register extract, or from a competent authority where no such body exists; or a copy of the amended manufacturing authorisation. A self-declaration by the MAH is not enough (EMA Q&A 1.1.1).</p></div>"
+                }
+              },
+              {
+                "title": "D2 Amended dossier sections",
+                "code": {
+                  "text": "D2"
+                },
+                "text": {
+                  "status": "generated",
+                  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>The relevant sections of the dossier amended to show the new name and/or address, with revised product information where it names the organisation.</p></div>"
+                }
+              },
+              {
+                "title": "D3 Updated letter of access (ASMF holder only)",
+                "code": {
+                  "text": "D3"
+                },
+                "text": {
+                  "status": "generated",
+                  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Where the change concerns an ASMF holder, an updated letter of access.</p></div>"
+                }
+              }
+            ]
+          },
+          {
+            "title": "How to submit a Type IA",
+            "code": {
+              "text": "procedure"
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>A Type IA change can be implemented without prior review. It is notified within 12 months of implementation, normally in the Type IA annual update for the marketing authorisation. Type IAIN changes (E.4.a, E.4.b) are notified immediately after implementation.</p></div>"
+            }
+          },
+          {
+            "title": "Related EMA guidance",
+            "code": {
+              "text": "ema-qa"
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>EMA Q&amp;A 1.1.1: E.4 is used only when the physical location and operations stay the same (for example the municipality renames the street or changes the postal code); a move is a quality change. Where one site performs several activities in the same sub-category, a single E.4.c covers all of them. A self-declaration by the MAH is not sufficient proof. Organisation data must first be updated in EMA's Organisation Management Service (OMS).</p></div>"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/Organization/european-commission",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "european-commission",
+        "identifier": [
+          {
+            "system": "https://spor.ema.europa.eu/v1/organisations",
+            "value": "ORG-100000000-EC (illustrative)"
+          }
+        ],
+        "type": [
+          {
+            "text": "Regulatory body"
+          }
+        ],
+        "name": "European Commission",
+        "contact": [
+          {
+            "address": {
+              "city": "Brussels",
+              "country": "BE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "eu-variation-category",
+        "url": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+        "version": "C/2025/5045",
+        "name": "EUVariationCategory",
+        "title": "EU variation classification categories (extract: E.4)",
+        "status": "active",
+        "experimental": true,
+        "date": "2025-09-22",
+        "publisher": "Illustrative encoding by FHIR for Global Regulatory Affairs",
+        "description": "Classification categories from the Annex of the Commission Variations Guidelines (C/2025/5045). Only section E.4 is encoded here.",
+        "content": "fragment",
+        "hierarchyMeaning": "is-a",
+        "property": [
+          {
+            "code": "procedureType",
+            "uri": "http://example.org/fhir-gra/CodeSystem/eu-variation-procedure-type",
+            "type": "Coding"
+          }
+        ],
+        "concept": [
+          {
+            "code": "E",
+            "display": "Administrative changes",
+            "concept": [
+              {
+                "code": "E.4",
+                "display": "Change in the name and/or address of the MAH, ASMF holder or a manufacturing, packaging, testing, storage or supplier site named in the dossier",
+                "concept": [
+                  {
+                    "code": "E.4.a",
+                    "display": "The change concerns the marketing authorisation holder",
+                    "property": [
+                      {
+                        "code": "procedureType",
+                        "valueCoding": {
+                          "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-procedure-type",
+                          "code": "IAIN"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "code": "E.4.b",
+                    "display": "The change concerns a manufacturer responsible for batch release of the finished product",
+                    "property": [
+                      {
+                        "code": "procedureType",
+                        "valueCoding": {
+                          "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-procedure-type",
+                          "code": "IAIN"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "code": "E.4.c",
+                    "display": "The change concerns any other site or supplier named in the dossier (not the MAH, not a batch release site)",
+                    "property": [
+                      {
+                        "code": "procedureType",
+                        "valueCoding": {
+                          "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-procedure-type",
+                          "code": "IA"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-a",
+      "resource": {
+        "resourceType": "PlanDefinition",
+        "id": "eu-variation-e-4-a",
+        "url": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-a",
+        "extension": [
+          {
+            "url": "http://example.org/fhir-gra/StructureDefinition/variation-procedure-type",
+            "valueCoding": {
+              "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-procedure-type",
+              "code": "IAIN",
+              "display": "Type IA immediate notification"
+            }
+          }
+        ],
+        "version": "C/2025/5045",
+        "name": "EUVariationE4a",
+        "title": "EU variation E.4.a (Type IAIN)",
+        "subtitle": "The change concerns the marketing authorisation holder",
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+              "code": "eca-rule",
+              "display": "ECA Rule"
+            }
+          ]
+        },
+        "status": "active",
+        "experimental": true,
+        "date": "2025-09-22",
+        "publisher": "Illustrative encoding by FHIR for Global Regulatory Affairs",
+        "jurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "EU",
+                "display": "European Union"
+              }
+            ]
+          }
+        ],
+        "topic": [
+          {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                "code": "E.4.a",
+                "display": "The change concerns the marketing authorisation holder"
+              }
+            ],
+            "text": "E.4.a"
+          }
+        ],
+        "relatedArtifact": [
+          {
+            "type": "derived-from",
+            "label": "C/2025/5045 Annex, E.4",
+            "display": "Commission Variations Guidelines, applicable from 15 January 2026",
+            "citation": "OJ C, C/2025/5045, 22.9.2025",
+            "resource": "https://eur-lex.europa.eu/eli/C/2025/5045/oj"
+          },
+          {
+            "type": "documentation",
+            "label": "EMA Q&A 1.1.1",
+            "display": "EMA: Classification of changes, questions and answers",
+            "resource": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/classification-changes-questions-and-answers"
+          }
+        ],
+        "subjectCodeableConcept": {
+          "text": "Organization named in a marketing authorisation dossier"
+        },
+        "action": [
+          {
+            "linkId": "applicability",
+            "title": "Which sub-category applies",
+            "description": "The change concerns the marketing authorisation holder",
+            "condition": [
+              {
+                "kind": "applicability",
+                "expression": {
+                  "language": "text/fhirpath",
+                  "expression": "%proposed.id = %mah.id"
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "C1",
+            "prefix": "Condition 1",
+            "title": "Physical location and operations unchanged",
+            "description": "The site stays at the same physical location and every manufacturing, packaging and testing operation carried out there stays the same. Only the name and/or the address as written changes.",
+            "code": [
+              {
+                "text": "condition-to-be-fulfilled"
+              }
+            ],
+            "condition": [
+              {
+                "kind": "applicability",
+                "expression": {
+                  "language": "text/fhirpath",
+                  "expression": "%proposed.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') ~ %current.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') and %proposed.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value = %current.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value and %proposed.type ~ %current.type"
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "C2",
+            "prefix": "Condition 2",
+            "title": "Same legal entity (MAH only)",
+            "description": "The marketing authorisation holder remains the same legal entity. Applies to E.4.a.",
+            "code": [
+              {
+                "text": "condition-to-be-fulfilled"
+              }
+            ],
+            "condition": [
+              {
+                "kind": "applicability",
+                "expression": {
+                  "language": "text/fhirpath",
+                  "expression": "%proposed.identifier.where(system='https://spor.ema.europa.eu/v1/organisations').value = %current.identifier.where(system='https://spor.ema.europa.eu/v1/organisations').value"
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "D1",
+            "prefix": "Documentation 1",
+            "title": "Official proof of the new name/address",
+            "description": "A formal document from an official body showing the new name and/or address, such as a commercial register extract, or from a competent authority where no such body exists; or a copy of the amended manufacturing authorisation. A self-declaration by the MAH is not enough (EMA Q&A 1.1.1).",
+            "code": [
+              {
+                "text": "documentation-to-be-supplied"
+              }
+            ],
+            "input": [
+              {
+                "title": "Official proof of the new name/address",
+                "requirement": {
+                  "type": "DocumentReference",
+                  "codeFilter": [
+                    {
+                      "path": "category",
+                      "code": [
+                        {
+                          "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                          "code": "official-register-extract"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "D2",
+            "prefix": "Documentation 2",
+            "title": "Amended dossier sections",
+            "description": "The relevant sections of the dossier amended to show the new name and/or address, with revised product information where it names the organisation.",
+            "code": [
+              {
+                "text": "documentation-to-be-supplied"
+              }
+            ],
+            "input": [
+              {
+                "title": "Amended dossier sections",
+                "requirement": {
+                  "type": "DocumentReference",
+                  "codeFilter": [
+                    {
+                      "path": "category",
+                      "code": [
+                        {
+                          "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                          "code": "amended-dossier-section"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "timing",
+            "prefix": "Timing",
+            "title": "Notified immediately after implementation",
+            "code": [
+              {
+                "text": "timing"
+              }
+            ],
+            "description": "A Type IAIN change is notified immediately after implementation, outside the annual update."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-b",
+      "resource": {
+        "resourceType": "PlanDefinition",
+        "id": "eu-variation-e-4-b",
+        "url": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-b",
+        "extension": [
+          {
+            "url": "http://example.org/fhir-gra/StructureDefinition/variation-procedure-type",
+            "valueCoding": {
+              "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-procedure-type",
+              "code": "IAIN",
+              "display": "Type IA immediate notification"
+            }
+          }
+        ],
+        "version": "C/2025/5045",
+        "name": "EUVariationE4b",
+        "title": "EU variation E.4.b (Type IAIN)",
+        "subtitle": "The change concerns a manufacturer responsible for batch release of the finished product",
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+              "code": "eca-rule",
+              "display": "ECA Rule"
+            }
+          ]
+        },
+        "status": "active",
+        "experimental": true,
+        "date": "2025-09-22",
+        "publisher": "Illustrative encoding by FHIR for Global Regulatory Affairs",
+        "jurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "EU",
+                "display": "European Union"
+              }
+            ]
+          }
+        ],
+        "topic": [
+          {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                "code": "E.4.b",
+                "display": "The change concerns a manufacturer responsible for batch release of the finished product"
+              }
+            ],
+            "text": "E.4.b"
+          }
+        ],
+        "relatedArtifact": [
+          {
+            "type": "derived-from",
+            "label": "C/2025/5045 Annex, E.4",
+            "display": "Commission Variations Guidelines, applicable from 15 January 2026",
+            "citation": "OJ C, C/2025/5045, 22.9.2025",
+            "resource": "https://eur-lex.europa.eu/eli/C/2025/5045/oj"
+          },
+          {
+            "type": "documentation",
+            "label": "EMA Q&A 1.1.1",
+            "display": "EMA: Classification of changes, questions and answers",
+            "resource": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/classification-changes-questions-and-answers"
+          }
+        ],
+        "subjectCodeableConcept": {
+          "text": "Organization named in a marketing authorisation dossier"
+        },
+        "action": [
+          {
+            "linkId": "applicability",
+            "title": "Which sub-category applies",
+            "description": "The change concerns a manufacturer responsible for batch release of the finished product",
+            "condition": [
+              {
+                "kind": "applicability",
+                "expression": {
+                  "language": "text/fhirpath",
+                  "expression": "%proposed.id != %mah.id and %proposed.type.coding.where(system='http://example.org/fhir-gra/CodeSystem/eu-site-activity' and code='batch-release').exists()"
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "C1",
+            "prefix": "Condition 1",
+            "title": "Physical location and operations unchanged",
+            "description": "The site stays at the same physical location and every manufacturing, packaging and testing operation carried out there stays the same. Only the name and/or the address as written changes.",
+            "code": [
+              {
+                "text": "condition-to-be-fulfilled"
+              }
+            ],
+            "condition": [
+              {
+                "kind": "applicability",
+                "expression": {
+                  "language": "text/fhirpath",
+                  "expression": "%proposed.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') ~ %current.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') and %proposed.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value = %current.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value and %proposed.type ~ %current.type"
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "D1",
+            "prefix": "Documentation 1",
+            "title": "Official proof of the new name/address",
+            "description": "A formal document from an official body showing the new name and/or address, such as a commercial register extract, or from a competent authority where no such body exists; or a copy of the amended manufacturing authorisation. A self-declaration by the MAH is not enough (EMA Q&A 1.1.1).",
+            "code": [
+              {
+                "text": "documentation-to-be-supplied"
+              }
+            ],
+            "input": [
+              {
+                "title": "Official proof of the new name/address",
+                "requirement": {
+                  "type": "DocumentReference",
+                  "codeFilter": [
+                    {
+                      "path": "category",
+                      "code": [
+                        {
+                          "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                          "code": "official-register-extract"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "D2",
+            "prefix": "Documentation 2",
+            "title": "Amended dossier sections",
+            "description": "The relevant sections of the dossier amended to show the new name and/or address, with revised product information where it names the organisation.",
+            "code": [
+              {
+                "text": "documentation-to-be-supplied"
+              }
+            ],
+            "input": [
+              {
+                "title": "Amended dossier sections",
+                "requirement": {
+                  "type": "DocumentReference",
+                  "codeFilter": [
+                    {
+                      "path": "category",
+                      "code": [
+                        {
+                          "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                          "code": "amended-dossier-section"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "timing",
+            "prefix": "Timing",
+            "title": "Notified immediately after implementation",
+            "code": [
+              {
+                "text": "timing"
+              }
+            ],
+            "description": "A Type IAIN change is notified immediately after implementation, outside the annual update."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-c",
+      "resource": {
+        "resourceType": "PlanDefinition",
+        "id": "eu-variation-e-4-c",
+        "url": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-c",
+        "extension": [
+          {
+            "url": "http://example.org/fhir-gra/StructureDefinition/variation-procedure-type",
+            "valueCoding": {
+              "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-procedure-type",
+              "code": "IA",
+              "display": "Type IA"
+            }
+          }
+        ],
+        "version": "C/2025/5045",
+        "name": "EUVariationE4c",
+        "title": "EU variation E.4.c (Type IA)",
+        "subtitle": "The change concerns any other site or supplier named in the dossier (not the MAH, not a batch release site)",
+        "type": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+              "code": "eca-rule",
+              "display": "ECA Rule"
+            }
+          ]
+        },
+        "status": "active",
+        "experimental": true,
+        "date": "2025-09-22",
+        "publisher": "Illustrative encoding by FHIR for Global Regulatory Affairs",
+        "jurisdiction": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "EU",
+                "display": "European Union"
+              }
+            ]
+          }
+        ],
+        "topic": [
+          {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                "code": "E.4.c",
+                "display": "The change concerns any other site or supplier named in the dossier (not the MAH, not a batch release site)"
+              }
+            ],
+            "text": "E.4.c"
+          }
+        ],
+        "relatedArtifact": [
+          {
+            "type": "derived-from",
+            "label": "C/2025/5045 Annex, E.4",
+            "display": "Commission Variations Guidelines, applicable from 15 January 2026",
+            "citation": "OJ C, C/2025/5045, 22.9.2025",
+            "resource": "https://eur-lex.europa.eu/eli/C/2025/5045/oj"
+          },
+          {
+            "type": "documentation",
+            "label": "EMA Q&A 1.1.1",
+            "display": "EMA: Classification of changes, questions and answers",
+            "resource": "https://www.ema.europa.eu/en/human-regulatory-overview/post-authorisation/classification-changes-questions-and-answers"
+          }
+        ],
+        "subjectCodeableConcept": {
+          "text": "Organization named in a marketing authorisation dossier"
+        },
+        "action": [
+          {
+            "linkId": "applicability",
+            "title": "Which sub-category applies",
+            "description": "The change concerns any other site or supplier named in the dossier (not the MAH, not a batch release site)",
+            "condition": [
+              {
+                "kind": "applicability",
+                "expression": {
+                  "language": "text/fhirpath",
+                  "expression": "%proposed.id != %mah.id and %proposed.type.coding.where(system='http://example.org/fhir-gra/CodeSystem/eu-site-activity' and code='batch-release').empty()"
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "C1",
+            "prefix": "Condition 1",
+            "title": "Physical location and operations unchanged",
+            "description": "The site stays at the same physical location and every manufacturing, packaging and testing operation carried out there stays the same. Only the name and/or the address as written changes.",
+            "code": [
+              {
+                "text": "condition-to-be-fulfilled"
+              }
+            ],
+            "condition": [
+              {
+                "kind": "applicability",
+                "expression": {
+                  "language": "text/fhirpath",
+                  "expression": "%proposed.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') ~ %current.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') and %proposed.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value = %current.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value and %proposed.type ~ %current.type"
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "D1",
+            "prefix": "Documentation 1",
+            "title": "Official proof of the new name/address",
+            "description": "A formal document from an official body showing the new name and/or address, such as a commercial register extract, or from a competent authority where no such body exists; or a copy of the amended manufacturing authorisation. A self-declaration by the MAH is not enough (EMA Q&A 1.1.1).",
+            "code": [
+              {
+                "text": "documentation-to-be-supplied"
+              }
+            ],
+            "input": [
+              {
+                "title": "Official proof of the new name/address",
+                "requirement": {
+                  "type": "DocumentReference",
+                  "codeFilter": [
+                    {
+                      "path": "category",
+                      "code": [
+                        {
+                          "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                          "code": "official-register-extract"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "D2",
+            "prefix": "Documentation 2",
+            "title": "Amended dossier sections",
+            "description": "The relevant sections of the dossier amended to show the new name and/or address, with revised product information where it names the organisation.",
+            "code": [
+              {
+                "text": "documentation-to-be-supplied"
+              }
+            ],
+            "input": [
+              {
+                "title": "Amended dossier sections",
+                "requirement": {
+                  "type": "DocumentReference",
+                  "codeFilter": [
+                    {
+                      "path": "category",
+                      "code": [
+                        {
+                          "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                          "code": "amended-dossier-section"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "D3",
+            "prefix": "Documentation 3",
+            "title": "Updated letter of access (ASMF holder only)",
+            "description": "Where the change concerns an ASMF holder, an updated letter of access.",
+            "code": [
+              {
+                "text": "documentation-to-be-supplied"
+              }
+            ],
+            "input": [
+              {
+                "title": "Updated letter of access (ASMF holder only)",
+                "requirement": {
+                  "type": "DocumentReference",
+                  "codeFilter": [
+                    {
+                      "path": "category",
+                      "code": [
+                        {
+                          "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                          "code": "letter-of-access"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            "condition": [
+              {
+                "kind": "applicability",
+                "expression": {
+                  "language": "text/fhirpath",
+                  "expression": "%proposed.type.coding.where(system='http://example.org/fhir-gra/CodeSystem/eu-site-activity' and code='asmf-holder').exists()"
+                }
+              }
+            ]
+          },
+          {
+            "linkId": "timing",
+            "prefix": "Timing",
+            "title": "Notified within 12 months of implementation",
+            "code": [
+              {
+                "text": "timing"
+              }
+            ],
+            "description": "A Type IA change may be implemented without prior review and is notified within 12 months, normally in the annual update.",
+            "condition": [
+              {
+                "kind": "applicability",
+                "expression": {
+                  "language": "text/fhirpath",
+                  "expression": "%implemented.toDate() + 12 months >= %received.toDate()"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

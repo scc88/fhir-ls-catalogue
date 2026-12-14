@@ -1,0 +1,642 @@
+{
+  "resourceType": "Bundle",
+  "id": "variation-e4c-pack-alpha-document",
+  "identifier": {
+    "system": "http://example.org/fhir-gra/bundle-id",
+    "value": "EMEA-H-C-009999-IA-0012"
+  },
+  "type": "document",
+  "timestamp": "2026-12-10T09:00:00+01:00",
+  "entry": [
+    {
+      "fullUrl": "http://example.org/fhir-gra/Composition/variation-application-e4c",
+      "resource": {
+        "resourceType": "Composition",
+        "id": "variation-application-e4c",
+        "identifier": [
+          {
+            "system": "http://ema.europa.eu/procedure-number",
+            "value": "EMEA/H/C/009999/IA/0012"
+          }
+        ],
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://example.org/fhir-gra/CodeSystem/regulatory-document-type",
+              "code": "variation-application",
+              "display": "Variation application"
+            }
+          ]
+        },
+        "subject": [
+          {
+            "reference": "MedicinalProductDefinition/sakura-bloom-20mg",
+            "display": "Sakura Bloom 20 mg film-coated tablets"
+          }
+        ],
+        "date": "2026-12-10T09:00:00+01:00",
+        "author": [
+          {
+            "reference": "Organization/sakura-pharma-eu"
+          }
+        ],
+        "title": "Type IA variation: E.4.c change in name and address of Pack Alpha (packaging and stability site)",
+        "section": [
+          {
+            "title": "Marketing authorisation",
+            "code": {
+              "text": "authorisation"
+            },
+            "entry": [
+              {
+                "reference": "RegulatedAuthorization/ma-eu-sakura-bloom"
+              }
+            ]
+          },
+          {
+            "title": "Variation included",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                  "code": "E.4.c",
+                  "display": "The change concerns any other site or supplier named in the dossier (not the MAH, not a batch release site)"
+                }
+              ],
+              "text": "E.4.c"
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>E.4.c, Type IA, notified in the annual update. Implemented 2 March 2026.</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Task/variation-e4c-pack-alpha"
+              }
+            ]
+          },
+          {
+            "title": "Present / proposed",
+            "code": {
+              "text": "present-proposed"
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><table><tr><td>Present</td><td>Pack Alpha Group, Pfeffingerstrasse 42, 4153 Reinach BL, CH</td></tr><tr><td>Proposed</td><td>Pack Alpha AG, Kirschblütenweg 42, 4153 Reinach BL, CH</td></tr></table></div>"
+            },
+            "entry": [
+              {
+                "reference": "Organization/pack-alpha"
+              },
+              {
+                "reference": "Provenance/prov-pack-alpha-v2"
+              }
+            ]
+          },
+          {
+            "title": "Supporting documentation",
+            "code": {
+              "text": "documentation"
+            },
+            "entry": [
+              {
+                "reference": "DocumentReference/register-extract-pack-alpha"
+              },
+              {
+                "reference": "DocumentReference/amended-sections-pack-alpha"
+              }
+            ]
+          },
+          {
+            "title": "Product information",
+            "code": {
+              "text": "product-information"
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>No change. The package leaflet names the manufacturer responsible for batch release only; Pack Alpha does not release batches.</p></div>"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/RegulatedAuthorization/ma-eu-sakura-bloom",
+      "resource": {
+        "resourceType": "RegulatedAuthorization",
+        "id": "ma-eu-sakura-bloom",
+        "identifier": [
+          {
+            "system": "http://ec.europa.eu/health/documents/community-register",
+            "value": "EU/1/26/9999/001-004"
+          }
+        ],
+        "subject": [
+          {
+            "reference": "MedicinalProductDefinition/sakura-bloom-20mg",
+            "display": "Sakura Bloom 20 mg film-coated tablets"
+          }
+        ],
+        "type": {
+          "text": "Marketing authorisation (centralised procedure)"
+        },
+        "region": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "EU",
+                "display": "European Union"
+              }
+            ]
+          }
+        ],
+        "status": {
+          "text": "Valid"
+        },
+        "holder": {
+          "reference": "Organization/sakura-pharma-eu"
+        },
+        "regulator": {
+          "reference": "Organization/ema"
+        },
+        "case": {
+          "identifier": {
+            "system": "http://ema.europa.eu/procedure-number",
+            "value": "EMEA/H/C/009999/IA/0012"
+          },
+          "type": {
+            "text": "Type IA annual update"
+          },
+          "status": {
+            "text": "Submitted"
+          },
+          "datePeriod": {
+            "start": "2026-12-10"
+          }
+        }
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/Task/variation-e4c-pack-alpha",
+      "resource": {
+        "resourceType": "Task",
+        "id": "variation-e4c-pack-alpha",
+        "instantiatesCanonical": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-c",
+        "status": "requested",
+        "intent": "order",
+        "code": {
+          "coding": [
+            {
+              "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+              "code": "E.4.c",
+              "display": "The change concerns any other site or supplier named in the dossier (not the MAH, not a batch release site)"
+            }
+          ],
+          "text": "E.4.c"
+        },
+        "description": "Change in name and address of a packaging and stability testing site (no batch release). One E.4.c covers all three activities at the site.",
+        "focus": {
+          "reference": "Organization/pack-alpha"
+        },
+        "for": {
+          "reference": "MedicinalProductDefinition/sakura-bloom-20mg",
+          "display": "Sakura Bloom 20 mg film-coated tablets"
+        },
+        "authoredOn": "2026-12-10",
+        "requester": {
+          "reference": "Organization/sakura-pharma-eu"
+        },
+        "owner": {
+          "reference": "Organization/ema"
+        },
+        "executionPeriod": {
+          "start": "2026-03-02"
+        },
+        "restriction": {
+          "period": {
+            "end": "2027-03-02"
+          }
+        },
+        "input": [
+          {
+            "type": {
+              "text": "Condition 1 declared fulfilled"
+            },
+            "valueBoolean": true
+          },
+          {
+            "type": {
+              "text": "Date of implementation"
+            },
+            "valueDate": "2026-03-02"
+          },
+          {
+            "type": {
+              "text": "Present"
+            },
+            "valueReference": {
+              "reference": "Organization/pack-alpha/_history/1"
+            }
+          },
+          {
+            "type": {
+              "text": "Proposed"
+            },
+            "valueReference": {
+              "reference": "Organization/pack-alpha/_history/2"
+            }
+          },
+          {
+            "type": {
+              "text": "OMS change request"
+            },
+            "valueIdentifier": {
+              "system": "https://spor.ema.europa.eu/v1/change-requests",
+              "value": "CR-2026-0313-0042 (approved 2026-03-13)"
+            }
+          },
+          {
+            "type": {
+              "text": "Documentation 1"
+            },
+            "valueReference": {
+              "reference": "DocumentReference/register-extract-pack-alpha"
+            }
+          },
+          {
+            "type": {
+              "text": "Documentation 2"
+            },
+            "valueReference": {
+              "reference": "DocumentReference/amended-sections-pack-alpha"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/sakura-bloom-r2/fhir/Organization/pack-alpha",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "pack-alpha",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+          ],
+          "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
+          "versionId": "2",
+          "lastUpdated": "2026-03-13T10:15:00Z"
+        },
+        "identifier": [
+          {
+            "system": "urn:oid:1.3.6.1.4.1.519.1",
+            "value": "484672803"
+          },
+          {
+            "system": "urn:oid:2.16.840.1.113883.4.82",
+            "value": "484672803"
+          },
+          {
+            "system": "https://spor.ema.europa.eu/v1/organisations",
+            "value": "ORG-100099901"
+          },
+          {
+            "system": "https://spor.ema.europa.eu/v1/locations",
+            "value": "LOC-100099917"
+          },
+          {
+            "system": "urn:oid:2.16.756.5.35",
+            "value": "CHE-000.000.042"
+          }
+        ],
+        "active": true,
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                "code": "primary-packaging",
+                "display": "Primary Packaging"
+              }
+            ],
+            "text": "Primary Packaging"
+          },
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                "code": "secondary-packaging",
+                "display": "Secondary Packaging"
+              }
+            ],
+            "text": "Secondary Packaging"
+          },
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                "code": "analytical-testing-stability",
+                "display": "Analytical Testing - Stability"
+              }
+            ],
+            "text": "Analytical Testing - Stability"
+          }
+        ],
+        "name": "Pack Alpha AG",
+        "description": "Primary and secondary packaging of the drug product; stability testing. Renamed from Pack Alpha Group on 2 March 2026; street renamed by the municipality on 1 March 2026. Same site, same operations.",
+        "contact": [
+          {
+            "address": {
+              "use": "work",
+              "type": "physical",
+              "line": [
+                "Kirschblütenweg 42"
+              ],
+              "city": "Reinach BL",
+              "country": "CH",
+              "postalCode": "4153",
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
+                  "extension": [
+                    {
+                      "url": "latitude",
+                      "valueDecimal": 47.4936
+                    },
+                    {
+                      "url": "longitude",
+                      "valueDecimal": 7.5912
+                    }
+                  ]
+                }
+              ],
+              "period": {
+                "start": "2026-03-01"
+              }
+            }
+          },
+          {
+            "address": {
+              "use": "old",
+              "type": "physical",
+              "line": [
+                "Pfeffingerstrasse 42"
+              ],
+              "city": "Reinach BL",
+              "country": "CH",
+              "postalCode": "4153",
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
+                  "extension": [
+                    {
+                      "url": "latitude",
+                      "valueDecimal": 47.4936
+                    },
+                    {
+                      "url": "longitude",
+                      "valueDecimal": 7.5912
+                    }
+                  ]
+                }
+              ],
+              "period": {
+                "end": "2026-02-28"
+              }
+            }
+          }
+        ],
+        "alias": [
+          "Pack Alpha Group"
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/Provenance/prov-pack-alpha-v2",
+      "resource": {
+        "resourceType": "Provenance",
+        "id": "prov-pack-alpha-v2",
+        "target": [
+          {
+            "reference": "Organization/pack-alpha/_history/2"
+          }
+        ],
+        "occurredDateTime": "2026-03-02",
+        "recorded": "2026-03-13T10:15:00Z",
+        "authorization": [
+          {
+            "concept": {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                  "code": "E.4.c",
+                  "display": "The change concerns any other site or supplier named in the dossier (not the MAH, not a batch release site)"
+                }
+              ],
+              "text": "E.4.c"
+            }
+          }
+        ],
+        "activity": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-DataOperation",
+              "code": "UPDATE",
+              "display": "revise"
+            }
+          ]
+        },
+        "agent": [
+          {
+            "who": {
+              "reference": "Organization/sakura-pharma-eu"
+            }
+          }
+        ],
+        "entity": [
+          {
+            "role": "revision",
+            "what": {
+              "reference": "Organization/pack-alpha/_history/1"
+            }
+          },
+          {
+            "role": "source",
+            "what": {
+              "reference": "DocumentReference/register-extract-pack-alpha"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/DocumentReference/register-extract-pack-alpha",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "register-extract-pack-alpha",
+        "status": "current",
+        "type": {
+          "text": "Commercial register extract"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                "code": "official-register-extract",
+                "display": "Official register extract"
+              }
+            ]
+          }
+        ],
+        "subject": {
+          "reference": "Organization/pack-alpha"
+        },
+        "date": "2026-03-02T00:00:00+01:00",
+        "author": [
+          {
+            "display": "Cantonal commercial register (synthetic)"
+          }
+        ],
+        "description": "Synthetic extract showing the new company name Pack Alpha AG and the new street name Kirschblütenweg 42, 4153 Reinach BL, for the same enterprise identification number.",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "register-extract-pack-alpha-2026-03-02.pdf (synthetic placeholder)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/DocumentReference/amended-sections-pack-alpha",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "amended-sections-pack-alpha",
+        "status": "current",
+        "type": {
+          "text": "Amended dossier sections"
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                "code": "amended-dossier-section",
+                "display": "Amended dossier section"
+              }
+            ]
+          }
+        ],
+        "subject": {
+          "reference": "MedicinalProductDefinition/sakura-bloom-20mg",
+          "display": "Sakura Bloom 20 mg film-coated tablets"
+        },
+        "date": "2026-12-10T00:00:00+01:00",
+        "description": "Facilities tables in 2.3.3.FA (EU and US variants) regenerated from Organization/pack-alpha version 2. Structured references from the product and pack definitions are unchanged because they point at the same Organization id.",
+        "relatesTo": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/document-relationship-type",
+                  "code": "replaces"
+                }
+              ]
+            },
+            "target": {
+              "reference": "Composition/module-2-3-quality-overview"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/document-relationship-type",
+                  "code": "replaces"
+                }
+              ]
+            },
+            "target": {
+              "reference": "Composition/module-3-2-body-of-data"
+            }
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/fhir+json",
+              "title": "Regenerated Composition sections 2.3.3.FA and 3.2.FA"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/Organization/sakura-pharma-eu",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "sakura-pharma-eu",
+        "identifier": [
+          {
+            "system": "https://spor.ema.europa.eu/v1/organisations",
+            "value": "ORG-100099800"
+          },
+          {
+            "system": "https://spor.ema.europa.eu/v1/locations",
+            "value": "LOC-100099801"
+          }
+        ],
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-site-activity",
+                "code": "mah",
+                "display": "Marketing authorisation holder"
+              }
+            ]
+          }
+        ],
+        "name": "Sakura Pharmaceuticals Europe B.V.",
+        "description": "Synthetic marketing authorisation holder used for this showcase.",
+        "contact": [
+          {
+            "address": {
+              "line": [
+                "Bloesemlaan 1"
+              ],
+              "city": "Leiden",
+              "postalCode": "2333 ZZ",
+              "country": "NL"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "http://example.org/fhir-gra/Organization/ema",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "ema",
+        "type": [
+          {
+            "text": "Regulatory authority"
+          }
+        ],
+        "name": "European Medicines Agency",
+        "contact": [
+          {
+            "address": {
+              "city": "Amsterdam",
+              "country": "NL"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

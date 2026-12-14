@@ -148,6 +148,7 @@
     .std-showcases { padding: 56px 0 72px; background: var(--gray-50, #F7F8FA); }
     .std-showcases .sc-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 24px; }
     .std-showcases .sc-head h2 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: var(--text-primary, #172B4D); }
+    .std-showcases .sc-head-sub { margin-top: 48px; }
     .std-showcases .sc-head a { font-size: 14px; font-weight: 600; }
     .sc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; }
     .sc-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border, #DFE1E6); border-radius: 16px; padding: 28px; color: inherit; text-decoration: none; transition: transform .2s, box-shadow .2s, border-color .2s; }
@@ -219,12 +220,6 @@
             <p>A quality dossier read as ordinary narrative — product, drug substance, composition, batch formula, batch analysis and stability — where marked statements open the FHIR PQI resources behind them in JSON or XML. Built on a synthetic dossier.</p>
             <span class="sc-go">Open showcase →</span>
           </a>
-          <a class="sc-card" href="showcases/pqi-post-noc-intake.html">
-            <span class="sc-kind">Interactive demo</span>
-            <h3>PQI — Post Approval CMC Lifecycle Change</h3>
-            <p>How Health Canada could triage post-approval quality changes arriving as FHIR PQI bundles over an API: each change is compared with the approved dossier, categorised, risk-rated and routed to an assessor.</p>
-            <span class="sc-go">Open showcase →</span>
-          </a>
           <a class="sc-card" href="showcases/pqi-pack-layers.html">
             <span class="sc-kind">Interactive 3D</span>
             <h3>PQI — Packaged product, layer by layer</h3>
@@ -241,6 +236,27 @@
             <span class="sc-kind">Interactive demo</span>
             <h3>PQI — Manufacturing process as data</h3>
             <p>The 13-step manufacturing process (CTD 3.2.P.3.3) captured with the draft ISO 26060 model and exchanged as a validated FHIR PQI bundle. Explore the recipe step by step, query it with XPath, and see what a process-parameter change touches downstream.</p>
+            <span class="sc-go">Open showcase →</span>
+          </a>
+        </div>
+        <div class="sc-head sc-head-sub"><h2>Regulator examples</h2></div>
+        <div class="sc-grid">
+          <a class="sc-card" href="showcases/pqi-post-noc-intake.html">
+            <span class="sc-kind">Interactive demo</span>
+            <h3>PQI — Post Approval CMC Lifecycle Change</h3>
+            <p>How Health Canada could triage post-approval quality changes arriving as FHIR PQI bundles over an API: each change is compared with the approved dossier, categorised, risk-rated and routed to an assessor.</p>
+            <span class="sc-go">Open showcase →</span>
+          </a>
+          <a class="sc-card" href="showcases/pqi-ema-type-ia-e4c.html">
+            <span class="sc-kind">Interactive demo</span>
+            <h3>PQI — EU Type IA variation (E.4.c)</h3>
+            <p>A packaging site changes its name and address. The EU Variations Guidelines category E.4 is encoded as a FHIR document, the variation is sent as revised Organization data, and the classification and dossier impact are checked against it.</p>
+            <span class="sc-go">Open showcase →</span>
+          </a>
+          <a class="sc-card" href="showcases/pqi-ema-variation-intake.html">
+            <span class="sc-kind">Interactive demo</span>
+            <h3>PQI — EU variation intake (E.4)</h3>
+            <p>How an EU agency could check incoming name and address changes sent as FHIR bundles: the E.4 rules file is evaluated with FHIRPath to confirm the procedure type, check conditions, documents and timing, and risk-rate each notification.</p>
             <span class="sc-go">Open showcase →</span>
           </a>
         </div>
