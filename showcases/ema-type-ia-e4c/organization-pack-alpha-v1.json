@@ -5,9 +5,11 @@
     "profile": [
       "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
     ],
-    "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-    "versionId": "1",
-    "lastUpdated": "2025-06-30T09:00:00Z"
+    "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Pack Alpha Group</p></div>"
   },
   "identifier": [
     {
@@ -17,18 +19,6 @@
     {
       "system": "urn:oid:2.16.840.1.113883.4.82",
       "value": "484672803"
-    },
-    {
-      "system": "https://spor.ema.europa.eu/v1/organisations",
-      "value": "ORG-100099901"
-    },
-    {
-      "system": "https://spor.ema.europa.eu/v1/locations",
-      "value": "LOC-100099917"
-    },
-    {
-      "system": "urn:oid:2.16.756.5.35",
-      "value": "CHE-000.000.042"
     }
   ],
   "active": true,
@@ -76,22 +66,7 @@
         ],
         "city": "Reinach BL",
         "country": "CH",
-        "postalCode": "4153",
-        "extension": [
-          {
-            "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-            "extension": [
-              {
-                "url": "latitude",
-                "valueDecimal": 47.4936
-              },
-              {
-                "url": "longitude",
-                "valueDecimal": 7.5912
-              }
-            ]
-          }
-        ]
+        "postalCode": "4153"
       }
     }
   ]

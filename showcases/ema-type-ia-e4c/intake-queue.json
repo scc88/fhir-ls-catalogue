@@ -7,9 +7,11 @@
         "profile": [
           "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
         ],
-        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-        "versionId": "1",
-        "lastUpdated": "2025-06-30T09:00:00Z"
+        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Pack Alpha Group</p></div>"
       },
       "identifier": [
         {
@@ -19,18 +21,6 @@
         {
           "system": "urn:oid:2.16.840.1.113883.4.82",
           "value": "484672803"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/organisations",
-          "value": "ORG-100099901"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/locations",
-          "value": "LOC-100099917"
-        },
-        {
-          "system": "urn:oid:2.16.756.5.35",
-          "value": "CHE-000.000.042"
         }
       ],
       "active": true,
@@ -78,22 +68,7 @@
             ],
             "city": "Reinach BL",
             "country": "CH",
-            "postalCode": "4153",
-            "extension": [
-              {
-                "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                "extension": [
-                  {
-                    "url": "latitude",
-                    "valueDecimal": 47.4936
-                  },
-                  {
-                    "url": "longitude",
-                    "valueDecimal": 7.5912
-                  }
-                ]
-              }
-            ]
+            "postalCode": "4153"
           }
         }
       ]
@@ -132,22 +107,7 @@
             ],
             "city": "Leiden",
             "postalCode": "2333 ZZ",
-            "country": "NL",
-            "extension": [
-              {
-                "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                "extension": [
-                  {
-                    "url": "latitude",
-                    "valueDecimal": 52.1601
-                  },
-                  {
-                    "url": "longitude",
-                    "valueDecimal": 4.497
-                  }
-                ]
-              }
-            ]
+            "country": "NL"
           }
         }
       ],
@@ -162,8 +122,11 @@
         "profile": [
           "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
         ],
-        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-        "versionId": "1"
+        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Kunchen SA</p></div>"
       },
       "identifier": [
         {
@@ -173,14 +136,6 @@
         {
           "system": "urn:oid:2.16.840.1.113883.4.82",
           "value": "415714629"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/organisations",
-          "value": "ORG-100099911"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/locations",
-          "value": "LOC-100099961"
         }
       ],
       "active": true,
@@ -208,22 +163,7 @@
             ],
             "city": "Bad Bocklet-Großenbach",
             "country": "DE",
-            "postalCode": "97708",
-            "extension": [
-              {
-                "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                "extension": [
-                  {
-                    "url": "latitude",
-                    "valueDecimal": 50.2671
-                  },
-                  {
-                    "url": "longitude",
-                    "valueDecimal": 10.0901
-                  }
-                ]
-              }
-            ]
+            "postalCode": "97708"
           }
         }
       ]
@@ -235,8 +175,11 @@
         "profile": [
           "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
         ],
-        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-        "versionId": "1"
+        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Cocopharma AG</p></div>"
       },
       "identifier": [
         {
@@ -246,14 +189,6 @@
         {
           "system": "urn:oid:2.16.840.1.113883.4.82",
           "value": "494124732"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/organisations",
-          "value": "ORG-100099912"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/locations",
-          "value": "LOC-100099962"
         }
       ],
       "active": true,
@@ -281,22 +216,7 @@
             ],
             "city": "Pratteln",
             "country": "CH",
-            "postalCode": "4133",
-            "extension": [
-              {
-                "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                "extension": [
-                  {
-                    "url": "latitude",
-                    "valueDecimal": 47.5361
-                  },
-                  {
-                    "url": "longitude",
-                    "valueDecimal": 7.693
-                  }
-                ]
-              }
-            ]
+            "postalCode": "4133"
           }
         }
       ]
@@ -308,8 +228,11 @@
         "profile": [
           "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
         ],
-        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-        "versionId": "1"
+        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Dakina Analytica SA</p></div>"
       },
       "identifier": [
         {
@@ -319,14 +242,6 @@
         {
           "system": "urn:oid:2.16.840.1.113883.4.82",
           "value": "487977499"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/organisations",
-          "value": "ORG-100099913"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/locations",
-          "value": "LOC-100099963"
         }
       ],
       "active": true,
@@ -354,22 +269,7 @@
             ],
             "city": "Locarno",
             "country": "CH",
-            "postalCode": "6600",
-            "extension": [
-              {
-                "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                "extension": [
-                  {
-                    "url": "latitude",
-                    "valueDecimal": 46.167
-                  },
-                  {
-                    "url": "longitude",
-                    "valueDecimal": 8.7943
-                  }
-                ]
-              }
-            ]
+            "postalCode": "6600"
           }
         }
       ]
@@ -381,8 +281,11 @@
         "profile": [
           "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
         ],
-        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-        "versionId": "1"
+        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> IROHA-corp.</p></div>"
       },
       "identifier": [
         {
@@ -392,14 +295,6 @@
         {
           "system": "urn:oid:2.16.840.1.113883.4.82",
           "value": "3002867083"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/organisations",
-          "value": "ORG-100099914"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/locations",
-          "value": "LOC-100099964"
         }
       ],
       "active": true,
@@ -467,22 +362,7 @@
             ],
             "city": "Huangyan",
             "country": "CN",
-            "postalCode": "250105",
-            "extension": [
-              {
-                "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                "extension": [
-                  {
-                    "url": "latitude",
-                    "valueDecimal": 28.6412
-                  },
-                  {
-                    "url": "longitude",
-                    "valueDecimal": 121.26
-                  }
-                ]
-              }
-            ]
+            "postalCode": "250105"
           }
         }
       ]
@@ -494,21 +374,16 @@
         "profile": [
           "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
         ],
-        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-        "versionId": "1"
+        "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b"
+      },
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> HETO-corp.</p></div>"
       },
       "identifier": [
         {
           "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
           "value": "heto-corp"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/organisations",
-          "value": "ORG-100099915"
-        },
-        {
-          "system": "https://spor.ema.europa.eu/v1/locations",
-          "value": "LOC-100099965"
         }
       ],
       "active": true,
@@ -529,22 +404,7 @@
             ],
             "city": "Hilfing",
             "country": "DE",
-            "postalCode": "36865",
-            "extension": [
-              {
-                "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                "extension": [
-                  {
-                    "url": "latitude",
-                    "valueDecimal": 50.5501
-                  },
-                  {
-                    "url": "longitude",
-                    "valueDecimal": 9.675
-                  }
-                ]
-              }
-            ]
+            "postalCode": "36865"
           }
         }
       ]
@@ -600,22 +460,7 @@
             ],
             "city": "Darmstadt",
             "postalCode": "64283",
-            "country": "DE",
-            "extension": [
-              {
-                "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                "extension": [
-                  {
-                    "url": "latitude",
-                    "valueDecimal": 49.8728
-                  },
-                  {
-                    "url": "longitude",
-                    "valueDecimal": 8.6512
-                  }
-                ]
-              }
-            ]
+            "country": "DE"
           }
         }
       ]
@@ -623,2355 +468,2232 @@
   },
   "queue": [
     {
-      "resourceType": "Bundle",
+      "resourceType": "Task",
       "id": "euv-2026-0101",
-      "identifier": {
-        "system": "http://example.org/fhir-gra/bundle-id",
-        "value": "EUV-2026-0101"
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2026-12-01T09:12:00+01:00",
+        "profile": [
+          "http://hl7.org/fhir/uv/apix/StructureDefinition/apix-task"
+        ]
       },
-      "type": "document",
-      "timestamp": "2026-12-01T09:12:00+01:00",
-      "entry": [
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Type IA variation (E.4.c)</b>: The municipality changed the postal code of the Kunchen SA site. Same building, same microbiological testing.</p></div>"
+      },
+      "contained": [
         {
-          "fullUrl": "http://example.org/fhir-gra/Composition/euv-2026-0101",
-          "resource": {
-            "resourceType": "Composition",
-            "id": "euv-2026-0101",
-            "status": "final",
-            "type": {
+          "resourceType": "Organization",
+          "id": "proposed-organization",
+          "text": {
+            "status": "generated",
+            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Kunchen SA</p></div>"
+          },
+          "identifier": [
+            {
+              "system": "urn:oid:1.3.6.1.4.1.519.1",
+              "value": "415714629"
+            },
+            {
+              "system": "urn:oid:2.16.840.1.113883.4.82",
+              "value": "415714629"
+            }
+          ],
+          "active": true,
+          "type": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/regulatory-document-type",
-                  "code": "variation-application",
-                  "display": "Variation application"
+                  "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                  "code": "analytical-testing-release",
+                  "display": "Analytical Testing - Release"
+                }
+              ],
+              "text": "Analytical Testing - Release"
+            }
+          ],
+          "name": "Kunchen SA",
+          "description": "Analytical testing of the drug product (microbiological testing only).",
+          "contact": [
+            {
+              "address": {
+                "use": "work",
+                "type": "physical",
+                "line": [
+                  "Mangelsfeld"
+                ],
+                "city": "Bad Bocklet-Großenbach",
+                "country": "DE",
+                "postalCode": "97709"
+              }
+            }
+          ],
+          "meta": {
+            "profile": [
+              "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+            ]
+          }
+        },
+        {
+          "resourceType": "DocumentReference",
+          "id": "doc-0",
+          "status": "current",
+          "type": {
+            "text": "Commercial register extract"
+          },
+          "category": [
+            {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "official-register-extract",
+                  "display": "Commercial register extract"
                 }
               ]
-            },
-            "subject": [
-              {
-                "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Commercial register extract (synthetic placeholder)"
               }
-            ],
-            "date": "2026-12-01T09:12:00+01:00",
-            "author": [
-              {
-                "reference": "Organization/sakura-pharma-eu"
-              }
-            ],
-            "title": "Kunchen SA: new postal code (microbiological testing site)",
-            "section": [
-              {
-                "title": "Variation included",
-                "entry": [
-                  {
-                    "reference": "Task/euv-2026-0101-task"
-                  }
-                ]
-              },
-              {
-                "title": "Present / proposed",
-                "entry": [
-                  {
-                    "reference": "Organization/kunchen-sa"
-                  }
-                ]
-              },
-              {
-                "title": "Supporting documentation",
-                "entry": [
-                  {
-                    "reference": "DocumentReference/euv-2026-0101-doc-0"
-                  },
-                  {
-                    "reference": "DocumentReference/euv-2026-0101-doc-1"
-                  }
-                ]
-              }
-            ]
-          }
+            }
+          ]
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Task/euv-2026-0101-task",
-          "resource": {
-            "resourceType": "Task",
-            "id": "euv-2026-0101-task",
-            "status": "requested",
-            "intent": "order",
-            "code": {
+          "resourceType": "DocumentReference",
+          "id": "doc-1",
+          "status": "current",
+          "type": {
+            "text": "Amended dossier sections"
+          },
+          "category": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
-                  "code": "E.4.c"
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "amended-dossier-section",
+                  "display": "Amended dossier sections"
                 }
-              ],
-              "text": "E.4.c"
-            },
-            "description": "The municipality changed the postal code of the Kunchen SA site. Same building, same microbiological testing.",
-            "focus": {
-              "reference": "Organization/kunchen-sa"
-            },
-            "for": {
-              "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
-            },
-            "authoredOn": "2026-12-01",
-            "requester": {
-              "reference": "Organization/sakura-pharma-eu"
-            },
-            "executionPeriod": {
-              "start": "2026-11-20"
-            },
-            "input": [
-              {
-                "type": {
-                  "text": "Proposed"
-                },
-                "valueReference": {
-                  "reference": "Organization/kunchen-sa/_history/2"
-                }
-              },
-              {
-                "type": {
-                  "text": "Commercial register extract"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0101-doc-0"
-                }
-              },
-              {
-                "type": {
-                  "text": "Amended dossier sections"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0101-doc-1"
-                }
+              ]
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Amended dossier sections (synthetic placeholder)"
               }
-            ]
+            }
+          ]
+        }
+      ],
+      "identifier": [
+        {
+          "system": "urn:ietf:rfc:3986",
+          "value": "urn:uuid:e1562fd1-c84e-511b-9d12-b29c896f6f27"
+        },
+        {
+          "system": "http://example.org/ema/submission-number",
+          "value": "EUV-2026-0101"
+        }
+      ],
+      "instantiatesCanonical": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-c",
+      "groupIdentifier": {
+        "system": "http://example.org/ema/procedure-group",
+        "value": "urn:uuid:f5971534-0329-5887-83b1-b5123b6f4019"
+      },
+      "status": "requested",
+      "businessStatus": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-business-status",
+            "code": "submitted",
+            "display": "Submitted"
+          }
+        ]
+      },
+      "intent": "proposal",
+      "priority": "routine",
+      "code": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-task-code",
+            "code": "variation-type-ia",
+            "display": "Type IA Variation"
+          }
+        ]
+      },
+      "description": "The municipality changed the postal code of the Kunchen SA site. Same building, same microbiological testing.",
+      "for": {
+        "reference": "RegulatedAuthorization/ma-eu-sakura-bloom",
+        "display": "Sakura Bloom 20 mg film-coated tablets, EU/1/26/9999/001-004"
+      },
+      "authoredOn": "2026-12-01T09:12:00+01:00",
+      "lastModified": "2026-12-01T09:12:00+01:00",
+      "requester": {
+        "reference": "Organization/sakura-pharma-eu"
+      },
+      "owner": {
+        "reference": "Organization/ema"
+      },
+      "input": [
+        {
+          "type": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "variation-classification",
+                "display": "Variation classification"
+              }
+            ],
+            "text": "Variation classification (from the application form)"
+          },
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                "code": "E.4.c",
+                "display": "Other site"
+              }
+            ],
+            "text": "E.4.c"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Organization/kunchen-sa",
-          "resource": {
-            "resourceType": "Organization",
-            "id": "kunchen-sa",
-            "meta": {
-              "profile": [
-                "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
-              ],
-              "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-              "versionId": "2"
-            },
-            "identifier": [
+          "type": {
+            "coding": [
               {
-                "system": "urn:oid:1.3.6.1.4.1.519.1",
-                "value": "415714629"
-              },
-              {
-                "system": "urn:oid:2.16.840.1.113883.4.82",
-                "value": "415714629"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/organisations",
-                "value": "ORG-100099911"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/locations",
-                "value": "LOC-100099961"
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "implementation-date",
+                "display": "Date of implementation"
               }
             ],
-            "active": true,
-            "type": [
+            "text": "Date the change was implemented"
+          },
+          "valueDate": "2026-11-20"
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
-                    "code": "analytical-testing-release",
-                    "display": "Analytical Testing - Release"
-                  }
-                ],
-                "text": "Analytical Testing - Release"
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
             ],
-            "name": "Kunchen SA",
-            "description": "Analytical testing of the drug product (microbiological testing only).",
-            "contact": [
-              {
-                "address": {
-                  "use": "work",
-                  "type": "physical",
-                  "line": [
-                    "Mangelsfeld"
-                  ],
-                  "city": "Bad Bocklet-Großenbach",
-                  "country": "DE",
-                  "postalCode": "97709",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 50.2671
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 10.0901
-                        }
-                      ]
-                    }
-                  ]
-                }
-              },
-              {
-                "address": {
-                  "use": "old",
-                  "type": "physical",
-                  "line": [
-                    "Mangelsfeld"
-                  ],
-                  "city": "Bad Bocklet-Großenbach",
-                  "country": "DE",
-                  "postalCode": "97708",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 50.2671
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 10.0901
-                        }
-                      ]
-                    }
-                  ],
-                  "period": {
-                    "end": "2026-11-19"
-                  }
-                }
-              }
-            ]
+            "text": "Organization as proposed (structured)"
+          },
+          "valueReference": {
+            "reference": "#proposed-organization"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0101-doc-0",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0101-doc-0",
-            "status": "current",
-            "type": {
-              "text": "Commercial register extract"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "official-register-extract",
-                    "display": "Commercial register extract"
-                  }
-                ]
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "previous-version",
+                "display": "Version on file"
               }
             ],
-            "content": [
-              {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Commercial register extract (synthetic placeholder)"
-                }
-              }
-            ]
+            "text": "Organization as currently on file at EMA"
+          },
+          "valueReference": {
+            "reference": "Organization/kunchen-sa/_history/1"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0101-doc-1",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0101-doc-1",
-            "status": "current",
-            "type": {
-              "text": "Amended dossier sections"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "amended-dossier-section",
-                    "display": "Amended dossier sections"
-                  }
-                ]
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "application-form",
+                "display": "Application Form"
               }
             ],
-            "content": [
+            "text": "Commercial register extract"
+          },
+          "valueReference": {
+            "reference": "#doc-0"
+          }
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Amended dossier sections (synthetic placeholder)"
-                }
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
-            ]
+            ],
+            "text": "Amended dossier sections"
+          },
+          "valueReference": {
+            "reference": "#doc-1"
           }
         }
       ]
     },
     {
-      "resourceType": "Bundle",
+      "resourceType": "Task",
       "id": "euv-2026-0102",
-      "identifier": {
-        "system": "http://example.org/fhir-gra/bundle-id",
-        "value": "EUV-2026-0102"
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2026-12-04T14:30:00+01:00",
+        "profile": [
+          "http://hl7.org/fhir/uv/apix/StructureDefinition/apix-task"
+        ]
       },
-      "type": "document",
-      "timestamp": "2026-12-04T14:30:00+01:00",
-      "entry": [
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Type IA variation (E.4.a)</b>: Sakura Pharmaceuticals Europe B.V. is renamed Sakura Bloom Pharma Europe B.V. Same legal entity, same address.</p></div>"
+      },
+      "contained": [
         {
-          "fullUrl": "http://example.org/fhir-gra/Composition/euv-2026-0102",
-          "resource": {
-            "resourceType": "Composition",
-            "id": "euv-2026-0102",
-            "status": "final",
-            "type": {
+          "resourceType": "Organization",
+          "id": "proposed-organization",
+          "identifier": [
+            {
+              "system": "https://spor.ema.europa.eu/v1/organisations",
+              "value": "ORG-100099800"
+            },
+            {
+              "system": "https://spor.ema.europa.eu/v1/locations",
+              "value": "LOC-100099801"
+            }
+          ],
+          "type": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/regulatory-document-type",
-                  "code": "variation-application",
-                  "display": "Variation application"
+                  "system": "http://example.org/fhir-gra/CodeSystem/eu-site-activity",
+                  "code": "mah",
+                  "display": "Marketing authorisation holder"
                 }
               ]
-            },
-            "subject": [
-              {
-                "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+            }
+          ],
+          "name": "Sakura Bloom Pharma Europe B.V.",
+          "description": "Synthetic marketing authorisation holder used for this showcase.",
+          "contact": [
+            {
+              "address": {
+                "line": [
+                  "Bloesemlaan 1"
+                ],
+                "city": "Leiden",
+                "postalCode": "2333 ZZ",
+                "country": "NL"
               }
-            ],
-            "date": "2026-12-04T14:30:00+01:00",
-            "author": [
-              {
-                "reference": "Organization/sakura-pharma-eu"
-              }
-            ],
-            "title": "Marketing authorisation holder renamed",
-            "section": [
-              {
-                "title": "Variation included",
-                "entry": [
-                  {
-                    "reference": "Task/euv-2026-0102-task"
-                  }
-                ]
-              },
-              {
-                "title": "Present / proposed",
-                "entry": [
-                  {
-                    "reference": "Organization/sakura-pharma-eu"
-                  }
-                ]
-              },
-              {
-                "title": "Supporting documentation",
-                "entry": [
-                  {
-                    "reference": "DocumentReference/euv-2026-0102-doc-0"
-                  },
-                  {
-                    "reference": "DocumentReference/euv-2026-0102-doc-1"
-                  }
-                ]
-              }
-            ]
-          }
+            }
+          ]
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Task/euv-2026-0102-task",
-          "resource": {
-            "resourceType": "Task",
-            "id": "euv-2026-0102-task",
-            "status": "requested",
-            "intent": "order",
-            "code": {
+          "resourceType": "DocumentReference",
+          "id": "doc-0",
+          "status": "current",
+          "type": {
+            "text": "Commercial register extract"
+          },
+          "category": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
-                  "code": "E.4.a"
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "official-register-extract",
+                  "display": "Commercial register extract"
                 }
-              ],
-              "text": "E.4.a"
-            },
-            "description": "Sakura Pharmaceuticals Europe B.V. is renamed Sakura Bloom Pharma Europe B.V. Same legal entity, same address.",
-            "focus": {
-              "reference": "Organization/sakura-pharma-eu"
-            },
-            "for": {
-              "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
-            },
-            "authoredOn": "2026-12-04",
-            "requester": {
-              "reference": "Organization/sakura-pharma-eu"
-            },
-            "executionPeriod": {
-              "start": "2026-12-01"
-            },
-            "input": [
-              {
-                "type": {
-                  "text": "Proposed"
-                },
-                "valueReference": {
-                  "reference": "Organization/sakura-pharma-eu/_history/2"
-                }
-              },
-              {
-                "type": {
-                  "text": "Commercial register extract"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0102-doc-0"
-                }
-              },
-              {
-                "type": {
-                  "text": "Amended dossier sections"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0102-doc-1"
-                }
+              ]
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Commercial register extract (synthetic placeholder)"
               }
-            ]
+            }
+          ]
+        },
+        {
+          "resourceType": "DocumentReference",
+          "id": "doc-1",
+          "status": "current",
+          "type": {
+            "text": "Amended dossier sections"
+          },
+          "category": [
+            {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "amended-dossier-section",
+                  "display": "Amended dossier sections"
+                }
+              ]
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Amended dossier sections (synthetic placeholder)"
+              }
+            }
+          ]
+        }
+      ],
+      "identifier": [
+        {
+          "system": "urn:ietf:rfc:3986",
+          "value": "urn:uuid:3e33275f-1e26-5305-a3c9-f7adb6a09d98"
+        },
+        {
+          "system": "http://example.org/ema/submission-number",
+          "value": "EUV-2026-0102"
+        }
+      ],
+      "instantiatesCanonical": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-a",
+      "groupIdentifier": {
+        "system": "http://example.org/ema/procedure-group",
+        "value": "urn:uuid:dc049a8c-57fb-595b-aa7a-4ee1690afc63"
+      },
+      "status": "requested",
+      "businessStatus": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-business-status",
+            "code": "submitted",
+            "display": "Submitted"
+          }
+        ]
+      },
+      "intent": "proposal",
+      "priority": "routine",
+      "code": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-task-code",
+            "code": "variation-type-ia",
+            "display": "Type IA Variation"
+          }
+        ]
+      },
+      "description": "Sakura Pharmaceuticals Europe B.V. is renamed Sakura Bloom Pharma Europe B.V. Same legal entity, same address.",
+      "for": {
+        "reference": "RegulatedAuthorization/ma-eu-sakura-bloom",
+        "display": "Sakura Bloom 20 mg film-coated tablets, EU/1/26/9999/001-004"
+      },
+      "authoredOn": "2026-12-04T14:30:00+01:00",
+      "lastModified": "2026-12-04T14:30:00+01:00",
+      "requester": {
+        "reference": "Organization/sakura-pharma-eu"
+      },
+      "owner": {
+        "reference": "Organization/ema"
+      },
+      "input": [
+        {
+          "type": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "variation-classification",
+                "display": "Variation classification"
+              }
+            ],
+            "text": "Variation classification (from the application form)"
+          },
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                "code": "E.4.a",
+                "display": "MAH"
+              }
+            ],
+            "text": "E.4.a"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Organization/sakura-pharma-eu",
-          "resource": {
-            "resourceType": "Organization",
-            "id": "sakura-pharma-eu",
-            "identifier": [
+          "type": {
+            "coding": [
               {
-                "system": "https://spor.ema.europa.eu/v1/organisations",
-                "value": "ORG-100099800"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/locations",
-                "value": "LOC-100099801"
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "implementation-date",
+                "display": "Date of implementation"
               }
             ],
-            "type": [
+            "text": "Date the change was implemented"
+          },
+          "valueDate": "2026-12-01"
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/eu-site-activity",
-                    "code": "mah",
-                    "display": "Marketing authorisation holder"
-                  }
-                ]
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
             ],
-            "name": "Sakura Bloom Pharma Europe B.V.",
-            "description": "Synthetic marketing authorisation holder used for this showcase.",
-            "contact": [
-              {
-                "address": {
-                  "line": [
-                    "Bloesemlaan 1"
-                  ],
-                  "city": "Leiden",
-                  "postalCode": "2333 ZZ",
-                  "country": "NL",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 52.1601
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 4.497
-                        }
-                      ]
-                    }
-                  ]
-                }
-              }
-            ],
-            "meta": {
-              "versionId": "2"
-            },
-            "alias": [
-              "Sakura Pharmaceuticals Europe B.V."
-            ]
+            "text": "Organization as proposed (structured)"
+          },
+          "valueReference": {
+            "reference": "#proposed-organization"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0102-doc-0",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0102-doc-0",
-            "status": "current",
-            "type": {
-              "text": "Commercial register extract"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "official-register-extract",
-                    "display": "Commercial register extract"
-                  }
-                ]
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "previous-version",
+                "display": "Version on file"
               }
             ],
-            "content": [
-              {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Commercial register extract (synthetic placeholder)"
-                }
-              }
-            ]
+            "text": "Organization as currently on file at EMA"
+          },
+          "valueReference": {
+            "reference": "Organization/sakura-pharma-eu/_history/1"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0102-doc-1",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0102-doc-1",
-            "status": "current",
-            "type": {
-              "text": "Amended dossier sections"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "amended-dossier-section",
-                    "display": "Amended dossier sections"
-                  }
-                ]
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "application-form",
+                "display": "Application Form"
               }
             ],
-            "content": [
+            "text": "Commercial register extract"
+          },
+          "valueReference": {
+            "reference": "#doc-0"
+          }
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Amended dossier sections (synthetic placeholder)"
-                }
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
-            ]
+            ],
+            "text": "Amended dossier sections"
+          },
+          "valueReference": {
+            "reference": "#doc-1"
           }
         }
       ]
     },
     {
-      "resourceType": "Bundle",
+      "resourceType": "Task",
       "id": "euv-2026-0103",
-      "identifier": {
-        "system": "http://example.org/fhir-gra/bundle-id",
-        "value": "EUV-2026-0103"
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2026-12-07T10:05:00+01:00",
+        "profile": [
+          "http://hl7.org/fhir/uv/apix/StructureDefinition/apix-task"
+        ]
       },
-      "type": "document",
-      "timestamp": "2026-12-07T10:05:00+01:00",
-      "entry": [
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Type IA variation (E.4.c)</b>: The street of the batch release site in Darmstadt was renamed. The applicant filed it as E.4.c in the annual update.</p></div>"
+      },
+      "contained": [
         {
-          "fullUrl": "http://example.org/fhir-gra/Composition/euv-2026-0103",
-          "resource": {
-            "resourceType": "Composition",
-            "id": "euv-2026-0103",
-            "status": "final",
-            "type": {
-              "coding": [
-                {
-                  "system": "http://example.org/fhir-gra/CodeSystem/regulatory-document-type",
-                  "code": "variation-application",
-                  "display": "Variation application"
-                }
-              ]
+          "resourceType": "Organization",
+          "id": "proposed-organization",
+          "identifier": [
+            {
+              "system": "https://spor.ema.europa.eu/v1/organisations",
+              "value": "ORG-100099920"
             },
-            "subject": [
-              {
-                "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
-              }
-            ],
-            "date": "2026-12-07T10:05:00+01:00",
-            "author": [
-              {
-                "reference": "Organization/sakura-pharma-eu"
-              }
-            ],
-            "title": "Hanami Pharma Release GmbH: street renamed",
-            "section": [
-              {
-                "title": "Variation included",
-                "entry": [
-                  {
-                    "reference": "Task/euv-2026-0103-task"
-                  }
-                ]
-              },
-              {
-                "title": "Present / proposed",
-                "entry": [
-                  {
-                    "reference": "Organization/hanami-release"
-                  }
-                ]
-              },
-              {
-                "title": "Supporting documentation",
-                "entry": [
-                  {
-                    "reference": "DocumentReference/euv-2026-0103-doc-0"
-                  },
-                  {
-                    "reference": "DocumentReference/euv-2026-0103-doc-1"
-                  }
-                ]
-              }
-            ]
-          }
-        },
-        {
-          "fullUrl": "http://example.org/fhir-gra/Task/euv-2026-0103-task",
-          "resource": {
-            "resourceType": "Task",
-            "id": "euv-2026-0103-task",
-            "status": "requested",
-            "intent": "order",
-            "code": {
+            {
+              "system": "https://spor.ema.europa.eu/v1/locations",
+              "value": "LOC-100099970"
+            }
+          ],
+          "active": true,
+          "type": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
-                  "code": "E.4.c"
+                  "system": "http://example.org/fhir-gra/CodeSystem/eu-site-activity",
+                  "code": "batch-release",
+                  "display": "Batch release"
                 }
               ],
-              "text": "E.4.c"
+              "text": "Batch release"
             },
-            "description": "The street of the batch release site in Darmstadt was renamed. The applicant filed it as E.4.c in the annual update.",
-            "focus": {
-              "reference": "Organization/hanami-release"
-            },
-            "for": {
-              "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
-            },
-            "authoredOn": "2026-12-07",
-            "requester": {
-              "reference": "Organization/sakura-pharma-eu"
-            },
-            "executionPeriod": {
-              "start": "2026-09-15"
-            },
-            "input": [
-              {
-                "type": {
-                  "text": "Proposed"
-                },
-                "valueReference": {
-                  "reference": "Organization/hanami-release/_history/2"
+            {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                  "code": "analytical-testing-release",
+                  "display": "Analytical Testing - Release"
                 }
-              },
-              {
-                "type": {
-                  "text": "Commercial register extract"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0103-doc-0"
-                }
-              },
-              {
-                "type": {
-                  "text": "Amended dossier sections"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0103-doc-1"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "fullUrl": "http://example.org/fhir-gra/Organization/hanami-release",
-          "resource": {
-            "resourceType": "Organization",
-            "id": "hanami-release",
-            "meta": {
-              "versionId": "2"
-            },
-            "identifier": [
-              {
-                "system": "https://spor.ema.europa.eu/v1/organisations",
-                "value": "ORG-100099920"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/locations",
-                "value": "LOC-100099970"
-              }
-            ],
-            "active": true,
-            "type": [
-              {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/eu-site-activity",
-                    "code": "batch-release",
-                    "display": "Batch release"
-                  }
+              ],
+              "text": "Analytical Testing - Release"
+            }
+          ],
+          "name": "Hanami Pharma Release GmbH",
+          "description": "Synthetic EEA manufacturer responsible for batch release (EU dossier).",
+          "contact": [
+            {
+              "address": {
+                "use": "work",
+                "type": "physical",
+                "line": [
+                  "Hanamiallee 8"
                 ],
-                "text": "Batch release"
-              },
+                "city": "Darmstadt",
+                "postalCode": "64283",
+                "country": "DE"
+              }
+            }
+          ]
+        },
+        {
+          "resourceType": "DocumentReference",
+          "id": "doc-0",
+          "status": "current",
+          "type": {
+            "text": "Commercial register extract"
+          },
+          "category": [
+            {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "official-register-extract",
+                  "display": "Commercial register extract"
+                }
+              ]
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Commercial register extract (synthetic placeholder)"
+              }
+            }
+          ]
+        },
+        {
+          "resourceType": "DocumentReference",
+          "id": "doc-1",
+          "status": "current",
+          "type": {
+            "text": "Amended dossier sections"
+          },
+          "category": [
+            {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "amended-dossier-section",
+                  "display": "Amended dossier sections"
+                }
+              ]
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Amended dossier sections (synthetic placeholder)"
+              }
+            }
+          ]
+        }
+      ],
+      "identifier": [
+        {
+          "system": "urn:ietf:rfc:3986",
+          "value": "urn:uuid:7bd01d7a-cbd9-555f-979f-977bc955283c"
+        },
+        {
+          "system": "http://example.org/ema/submission-number",
+          "value": "EUV-2026-0103"
+        }
+      ],
+      "instantiatesCanonical": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-c",
+      "groupIdentifier": {
+        "system": "http://example.org/ema/procedure-group",
+        "value": "urn:uuid:170fa996-8446-5810-8fee-43765f6eabf6"
+      },
+      "status": "requested",
+      "businessStatus": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-business-status",
+            "code": "submitted",
+            "display": "Submitted"
+          }
+        ]
+      },
+      "intent": "proposal",
+      "priority": "routine",
+      "code": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-task-code",
+            "code": "variation-type-ia",
+            "display": "Type IA Variation"
+          }
+        ]
+      },
+      "description": "The street of the batch release site in Darmstadt was renamed. The applicant filed it as E.4.c in the annual update.",
+      "for": {
+        "reference": "RegulatedAuthorization/ma-eu-sakura-bloom",
+        "display": "Sakura Bloom 20 mg film-coated tablets, EU/1/26/9999/001-004"
+      },
+      "authoredOn": "2026-12-07T10:05:00+01:00",
+      "lastModified": "2026-12-07T10:05:00+01:00",
+      "requester": {
+        "reference": "Organization/sakura-pharma-eu"
+      },
+      "owner": {
+        "reference": "Organization/ema"
+      },
+      "input": [
+        {
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
-                    "code": "analytical-testing-release",
-                    "display": "Analytical Testing - Release"
-                  }
-                ],
-                "text": "Analytical Testing - Release"
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "variation-classification",
+                "display": "Variation classification"
               }
             ],
-            "name": "Hanami Pharma Release GmbH",
-            "description": "Synthetic EEA manufacturer responsible for batch release (EU dossier).",
-            "contact": [
+            "text": "Variation classification (from the application form)"
+          },
+          "valueCodeableConcept": {
+            "coding": [
               {
-                "address": {
-                  "use": "work",
-                  "type": "physical",
-                  "line": [
-                    "Hanamiallee 8"
-                  ],
-                  "city": "Darmstadt",
-                  "postalCode": "64283",
-                  "country": "DE",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 49.8728
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 8.6512
-                        }
-                      ]
-                    }
-                  ]
-                }
-              },
-              {
-                "address": {
-                  "use": "old",
-                  "type": "physical",
-                  "line": [
-                    "Sakuraweg 8"
-                  ],
-                  "city": "Darmstadt",
-                  "postalCode": "64283",
-                  "country": "DE",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 49.8728
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 8.6512
-                        }
-                      ]
-                    }
-                  ],
-                  "period": {
-                    "end": "2026-09-14"
-                  }
-                }
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                "code": "E.4.c",
+                "display": "Other site"
               }
-            ]
+            ],
+            "text": "E.4.c"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0103-doc-0",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0103-doc-0",
-            "status": "current",
-            "type": {
-              "text": "Commercial register extract"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "official-register-extract",
-                    "display": "Commercial register extract"
-                  }
-                ]
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "implementation-date",
+                "display": "Date of implementation"
               }
             ],
-            "content": [
+            "text": "Date the change was implemented"
+          },
+          "valueDate": "2026-09-15"
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Commercial register extract (synthetic placeholder)"
-                }
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
-            ]
+            ],
+            "text": "Organization as proposed (structured)"
+          },
+          "valueReference": {
+            "reference": "#proposed-organization"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0103-doc-1",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0103-doc-1",
-            "status": "current",
-            "type": {
-              "text": "Amended dossier sections"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "amended-dossier-section",
-                    "display": "Amended dossier sections"
-                  }
-                ]
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "previous-version",
+                "display": "Version on file"
               }
             ],
-            "content": [
+            "text": "Organization as currently on file at EMA"
+          },
+          "valueReference": {
+            "reference": "Organization/hanami-release/_history/1"
+          }
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Amended dossier sections (synthetic placeholder)"
-                }
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "application-form",
+                "display": "Application Form"
               }
-            ]
+            ],
+            "text": "Commercial register extract"
+          },
+          "valueReference": {
+            "reference": "#doc-0"
+          }
+        },
+        {
+          "type": {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
+              }
+            ],
+            "text": "Amended dossier sections"
+          },
+          "valueReference": {
+            "reference": "#doc-1"
           }
         }
       ]
     },
     {
-      "resourceType": "Bundle",
+      "resourceType": "Task",
       "id": "euv-2026-0104",
-      "identifier": {
-        "system": "http://example.org/fhir-gra/bundle-id",
-        "value": "EUV-2026-0104"
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2026-12-08T11:40:00+01:00",
+        "profile": [
+          "http://hl7.org/fhir/uv/apix/StructureDefinition/apix-task"
+        ]
       },
-      "type": "document",
-      "timestamp": "2026-12-08T11:40:00+01:00",
-      "entry": [
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Type IA variation (E.4.c)</b>: Cocopharma AG reports a new address in Pratteln and files it as an administrative change.</p></div>"
+      },
+      "contained": [
         {
-          "fullUrl": "http://example.org/fhir-gra/Composition/euv-2026-0104",
-          "resource": {
-            "resourceType": "Composition",
-            "id": "euv-2026-0104",
-            "status": "final",
-            "type": {
+          "resourceType": "Organization",
+          "id": "proposed-organization",
+          "text": {
+            "status": "generated",
+            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Cocopharma AG</p></div>"
+          },
+          "identifier": [
+            {
+              "system": "urn:oid:1.3.6.1.4.1.519.1",
+              "value": "494999001"
+            },
+            {
+              "system": "urn:oid:2.16.840.1.113883.4.82",
+              "value": "494999001"
+            }
+          ],
+          "active": true,
+          "type": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/regulatory-document-type",
-                  "code": "variation-application",
-                  "display": "Variation application"
+                  "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                  "code": "primary-packaging",
+                  "display": "Primary Packaging"
+                }
+              ],
+              "text": "Primary Packaging"
+            }
+          ],
+          "name": "Cocopharma AG",
+          "description": "Primary packaging of the drug product.",
+          "contact": [
+            {
+              "address": {
+                "use": "work",
+                "type": "physical",
+                "line": [
+                  "Rheinstrasse 120"
+                ],
+                "city": "Pratteln",
+                "country": "CH",
+                "postalCode": "4133"
+              }
+            }
+          ],
+          "meta": {
+            "profile": [
+              "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+            ]
+          }
+        },
+        {
+          "resourceType": "DocumentReference",
+          "id": "doc-0",
+          "status": "current",
+          "type": {
+            "text": "Commercial register extract"
+          },
+          "category": [
+            {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "official-register-extract",
+                  "display": "Commercial register extract"
                 }
               ]
-            },
-            "subject": [
-              {
-                "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Commercial register extract (synthetic placeholder)"
               }
-            ],
-            "date": "2026-12-08T11:40:00+01:00",
-            "author": [
-              {
-                "reference": "Organization/sakura-pharma-eu"
-              }
-            ],
-            "title": "Cocopharma AG: new address (primary packaging)",
-            "section": [
-              {
-                "title": "Variation included",
-                "entry": [
-                  {
-                    "reference": "Task/euv-2026-0104-task"
-                  }
-                ]
-              },
-              {
-                "title": "Present / proposed",
-                "entry": [
-                  {
-                    "reference": "Organization/cocopharma"
-                  }
-                ]
-              },
-              {
-                "title": "Supporting documentation",
-                "entry": [
-                  {
-                    "reference": "DocumentReference/euv-2026-0104-doc-0"
-                  },
-                  {
-                    "reference": "DocumentReference/euv-2026-0104-doc-1"
-                  }
-                ]
-              }
-            ]
-          }
+            }
+          ]
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Task/euv-2026-0104-task",
-          "resource": {
-            "resourceType": "Task",
-            "id": "euv-2026-0104-task",
-            "status": "requested",
-            "intent": "order",
-            "code": {
+          "resourceType": "DocumentReference",
+          "id": "doc-1",
+          "status": "current",
+          "type": {
+            "text": "Amended dossier sections"
+          },
+          "category": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
-                  "code": "E.4.c"
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "amended-dossier-section",
+                  "display": "Amended dossier sections"
                 }
-              ],
-              "text": "E.4.c"
-            },
-            "description": "Cocopharma AG reports a new address in Pratteln and files it as an administrative change.",
-            "focus": {
-              "reference": "Organization/cocopharma"
-            },
-            "for": {
-              "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
-            },
-            "authoredOn": "2026-12-08",
-            "requester": {
-              "reference": "Organization/sakura-pharma-eu"
-            },
-            "executionPeriod": {
-              "start": "2026-10-01"
-            },
-            "input": [
-              {
-                "type": {
-                  "text": "Proposed"
-                },
-                "valueReference": {
-                  "reference": "Organization/cocopharma/_history/2"
-                }
-              },
-              {
-                "type": {
-                  "text": "Commercial register extract"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0104-doc-0"
-                }
-              },
-              {
-                "type": {
-                  "text": "Amended dossier sections"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0104-doc-1"
-                }
+              ]
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Amended dossier sections (synthetic placeholder)"
               }
-            ]
+            }
+          ]
+        }
+      ],
+      "identifier": [
+        {
+          "system": "urn:ietf:rfc:3986",
+          "value": "urn:uuid:208b099d-afe2-5e2b-bac4-153bc2554e11"
+        },
+        {
+          "system": "http://example.org/ema/submission-number",
+          "value": "EUV-2026-0104"
+        }
+      ],
+      "instantiatesCanonical": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-c",
+      "groupIdentifier": {
+        "system": "http://example.org/ema/procedure-group",
+        "value": "urn:uuid:f33334f2-0cb4-5cbe-b424-96f60a13d883"
+      },
+      "status": "requested",
+      "businessStatus": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-business-status",
+            "code": "submitted",
+            "display": "Submitted"
+          }
+        ]
+      },
+      "intent": "proposal",
+      "priority": "routine",
+      "code": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-task-code",
+            "code": "variation-type-ia",
+            "display": "Type IA Variation"
+          }
+        ]
+      },
+      "description": "Cocopharma AG reports a new address in Pratteln and files it as an administrative change.",
+      "for": {
+        "reference": "RegulatedAuthorization/ma-eu-sakura-bloom",
+        "display": "Sakura Bloom 20 mg film-coated tablets, EU/1/26/9999/001-004"
+      },
+      "authoredOn": "2026-12-08T11:40:00+01:00",
+      "lastModified": "2026-12-08T11:40:00+01:00",
+      "requester": {
+        "reference": "Organization/sakura-pharma-eu"
+      },
+      "owner": {
+        "reference": "Organization/ema"
+      },
+      "input": [
+        {
+          "type": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "variation-classification",
+                "display": "Variation classification"
+              }
+            ],
+            "text": "Variation classification (from the application form)"
+          },
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                "code": "E.4.c",
+                "display": "Other site"
+              }
+            ],
+            "text": "E.4.c"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Organization/cocopharma",
-          "resource": {
-            "resourceType": "Organization",
-            "id": "cocopharma",
-            "meta": {
-              "profile": [
-                "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
-              ],
-              "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-              "versionId": "2"
-            },
-            "identifier": [
+          "type": {
+            "coding": [
               {
-                "system": "urn:oid:1.3.6.1.4.1.519.1",
-                "value": "494124732"
-              },
-              {
-                "system": "urn:oid:2.16.840.1.113883.4.82",
-                "value": "494124732"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/organisations",
-                "value": "ORG-100099912"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/locations",
-                "value": "LOC-100100555"
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "implementation-date",
+                "display": "Date of implementation"
               }
             ],
-            "active": true,
-            "type": [
+            "text": "Date the change was implemented"
+          },
+          "valueDate": "2026-10-01"
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
-                    "code": "primary-packaging",
-                    "display": "Primary Packaging"
-                  }
-                ],
-                "text": "Primary Packaging"
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
             ],
-            "name": "Cocopharma AG",
-            "description": "Primary packaging of the drug product.",
-            "contact": [
-              {
-                "address": {
-                  "use": "work",
-                  "type": "physical",
-                  "line": [
-                    "Rheinstrasse 120"
-                  ],
-                  "city": "Pratteln",
-                  "country": "CH",
-                  "postalCode": "4133",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 47.541
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 7.7032
-                        }
-                      ]
-                    }
-                  ]
-                }
-              },
-              {
-                "address": {
-                  "use": "old",
-                  "type": "physical",
-                  "line": [
-                    "Strasse 3"
-                  ],
-                  "city": "Pratteln",
-                  "country": "CH",
-                  "postalCode": "4133",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 47.5361
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 7.693
-                        }
-                      ]
-                    }
-                  ],
-                  "period": {
-                    "end": "2026-09-30"
-                  }
-                }
-              }
-            ]
+            "text": "Organization as proposed (structured)"
+          },
+          "valueReference": {
+            "reference": "#proposed-organization"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0104-doc-0",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0104-doc-0",
-            "status": "current",
-            "type": {
-              "text": "Commercial register extract"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "official-register-extract",
-                    "display": "Commercial register extract"
-                  }
-                ]
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "previous-version",
+                "display": "Version on file"
               }
             ],
-            "content": [
-              {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Commercial register extract (synthetic placeholder)"
-                }
-              }
-            ]
+            "text": "Organization as currently on file at EMA"
+          },
+          "valueReference": {
+            "reference": "Organization/cocopharma/_history/1"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0104-doc-1",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0104-doc-1",
-            "status": "current",
-            "type": {
-              "text": "Amended dossier sections"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "amended-dossier-section",
-                    "display": "Amended dossier sections"
-                  }
-                ]
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "application-form",
+                "display": "Application Form"
               }
             ],
-            "content": [
+            "text": "Commercial register extract"
+          },
+          "valueReference": {
+            "reference": "#doc-0"
+          }
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Amended dossier sections (synthetic placeholder)"
-                }
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
-            ]
+            ],
+            "text": "Amended dossier sections"
+          },
+          "valueReference": {
+            "reference": "#doc-1"
           }
         }
       ]
     },
     {
-      "resourceType": "Bundle",
+      "resourceType": "Task",
       "id": "euv-2026-0105",
-      "identifier": {
-        "system": "http://example.org/fhir-gra/bundle-id",
-        "value": "EUV-2026-0105"
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2026-12-09T09:20:00+01:00",
+        "profile": [
+          "http://hl7.org/fhir/uv/apix/StructureDefinition/apix-task"
+        ]
       },
-      "type": "document",
-      "timestamp": "2026-12-09T09:20:00+01:00",
-      "entry": [
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Type IA variation (E.4.c)</b>: Dakina Analytica SA becomes Dakina Laboratories SA. The applicant attached its own declaration of the new name.</p></div>"
+      },
+      "contained": [
         {
-          "fullUrl": "http://example.org/fhir-gra/Composition/euv-2026-0105",
-          "resource": {
-            "resourceType": "Composition",
-            "id": "euv-2026-0105",
-            "status": "final",
-            "type": {
+          "resourceType": "Organization",
+          "id": "proposed-organization",
+          "text": {
+            "status": "generated",
+            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Dakina Laboratories SA</p></div>"
+          },
+          "identifier": [
+            {
+              "system": "urn:oid:1.3.6.1.4.1.519.1",
+              "value": "487977499"
+            },
+            {
+              "system": "urn:oid:2.16.840.1.113883.4.82",
+              "value": "487977499"
+            }
+          ],
+          "active": true,
+          "type": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/regulatory-document-type",
-                  "code": "variation-application",
-                  "display": "Variation application"
+                  "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                  "code": "analytical-testing-release",
+                  "display": "Analytical Testing - Release"
+                }
+              ],
+              "text": "Analytical Testing - Release"
+            }
+          ],
+          "name": "Dakina Laboratories SA",
+          "description": "Analytical testing of the drug product (all tests except microbiological testing).",
+          "contact": [
+            {
+              "address": {
+                "use": "work",
+                "type": "physical",
+                "line": [
+                  "Via Nociola"
+                ],
+                "city": "Locarno",
+                "country": "CH",
+                "postalCode": "6600"
+              }
+            }
+          ],
+          "meta": {
+            "profile": [
+              "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+            ]
+          }
+        },
+        {
+          "resourceType": "DocumentReference",
+          "id": "doc-0",
+          "status": "current",
+          "type": {
+            "text": "Declaration by the MAH"
+          },
+          "category": [
+            {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "self-declaration",
+                  "display": "Declaration by the MAH"
                 }
               ]
-            },
-            "subject": [
-              {
-                "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Declaration by the MAH (synthetic placeholder)"
               }
-            ],
-            "date": "2026-12-09T09:20:00+01:00",
-            "author": [
-              {
-                "reference": "Organization/sakura-pharma-eu"
-              }
-            ],
-            "title": "Dakina Analytica SA renamed (release testing)",
-            "section": [
-              {
-                "title": "Variation included",
-                "entry": [
-                  {
-                    "reference": "Task/euv-2026-0105-task"
-                  }
-                ]
-              },
-              {
-                "title": "Present / proposed",
-                "entry": [
-                  {
-                    "reference": "Organization/dakina-analytica"
-                  }
-                ]
-              },
-              {
-                "title": "Supporting documentation",
-                "entry": [
-                  {
-                    "reference": "DocumentReference/euv-2026-0105-doc-0"
-                  },
-                  {
-                    "reference": "DocumentReference/euv-2026-0105-doc-1"
-                  }
-                ]
-              }
-            ]
-          }
+            }
+          ]
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Task/euv-2026-0105-task",
-          "resource": {
-            "resourceType": "Task",
-            "id": "euv-2026-0105-task",
-            "status": "requested",
-            "intent": "order",
-            "code": {
+          "resourceType": "DocumentReference",
+          "id": "doc-1",
+          "status": "current",
+          "type": {
+            "text": "Amended dossier sections"
+          },
+          "category": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
-                  "code": "E.4.c"
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "amended-dossier-section",
+                  "display": "Amended dossier sections"
                 }
-              ],
-              "text": "E.4.c"
-            },
-            "description": "Dakina Analytica SA becomes Dakina Laboratories SA. The applicant attached its own declaration of the new name.",
-            "focus": {
-              "reference": "Organization/dakina-analytica"
-            },
-            "for": {
-              "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
-            },
-            "authoredOn": "2026-12-09",
-            "requester": {
-              "reference": "Organization/sakura-pharma-eu"
-            },
-            "executionPeriod": {
-              "start": "2026-07-01"
-            },
-            "input": [
-              {
-                "type": {
-                  "text": "Proposed"
-                },
-                "valueReference": {
-                  "reference": "Organization/dakina-analytica/_history/2"
-                }
-              },
-              {
-                "type": {
-                  "text": "Declaration by the MAH"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0105-doc-0"
-                }
-              },
-              {
-                "type": {
-                  "text": "Amended dossier sections"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0105-doc-1"
-                }
+              ]
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Amended dossier sections (synthetic placeholder)"
               }
-            ]
+            }
+          ]
+        }
+      ],
+      "identifier": [
+        {
+          "system": "urn:ietf:rfc:3986",
+          "value": "urn:uuid:d2b80cce-8932-511c-9eb5-dab2738cfd47"
+        },
+        {
+          "system": "http://example.org/ema/submission-number",
+          "value": "EUV-2026-0105"
+        }
+      ],
+      "instantiatesCanonical": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-c",
+      "groupIdentifier": {
+        "system": "http://example.org/ema/procedure-group",
+        "value": "urn:uuid:dd0509f6-53a3-51b6-8e91-de7cecc61453"
+      },
+      "status": "requested",
+      "businessStatus": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-business-status",
+            "code": "submitted",
+            "display": "Submitted"
+          }
+        ]
+      },
+      "intent": "proposal",
+      "priority": "routine",
+      "code": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-task-code",
+            "code": "variation-type-ia",
+            "display": "Type IA Variation"
+          }
+        ]
+      },
+      "description": "Dakina Analytica SA becomes Dakina Laboratories SA. The applicant attached its own declaration of the new name.",
+      "for": {
+        "reference": "RegulatedAuthorization/ma-eu-sakura-bloom",
+        "display": "Sakura Bloom 20 mg film-coated tablets, EU/1/26/9999/001-004"
+      },
+      "authoredOn": "2026-12-09T09:20:00+01:00",
+      "lastModified": "2026-12-09T09:20:00+01:00",
+      "requester": {
+        "reference": "Organization/sakura-pharma-eu"
+      },
+      "owner": {
+        "reference": "Organization/ema"
+      },
+      "input": [
+        {
+          "type": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "variation-classification",
+                "display": "Variation classification"
+              }
+            ],
+            "text": "Variation classification (from the application form)"
+          },
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                "code": "E.4.c",
+                "display": "Other site"
+              }
+            ],
+            "text": "E.4.c"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Organization/dakina-analytica",
-          "resource": {
-            "resourceType": "Organization",
-            "id": "dakina-analytica",
-            "meta": {
-              "profile": [
-                "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
-              ],
-              "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-              "versionId": "2"
-            },
-            "identifier": [
+          "type": {
+            "coding": [
               {
-                "system": "urn:oid:1.3.6.1.4.1.519.1",
-                "value": "487977499"
-              },
-              {
-                "system": "urn:oid:2.16.840.1.113883.4.82",
-                "value": "487977499"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/organisations",
-                "value": "ORG-100099913"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/locations",
-                "value": "LOC-100099963"
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "implementation-date",
+                "display": "Date of implementation"
               }
             ],
-            "active": true,
-            "type": [
+            "text": "Date the change was implemented"
+          },
+          "valueDate": "2026-07-01"
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
-                    "code": "analytical-testing-release",
-                    "display": "Analytical Testing - Release"
-                  }
-                ],
-                "text": "Analytical Testing - Release"
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
             ],
-            "name": "Dakina Laboratories SA",
-            "description": "Analytical testing of the drug product (all tests except microbiological testing).",
-            "contact": [
-              {
-                "address": {
-                  "use": "work",
-                  "type": "physical",
-                  "line": [
-                    "Via Nociola"
-                  ],
-                  "city": "Locarno",
-                  "country": "CH",
-                  "postalCode": "6600",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 46.167
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 8.7943
-                        }
-                      ]
-                    }
-                  ]
-                }
-              }
-            ],
-            "alias": [
-              "Dakina Analytica SA"
-            ]
+            "text": "Organization as proposed (structured)"
+          },
+          "valueReference": {
+            "reference": "#proposed-organization"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0105-doc-0",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0105-doc-0",
-            "status": "current",
-            "type": {
-              "text": "Declaration by the MAH"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "self-declaration",
-                    "display": "Declaration by the MAH"
-                  }
-                ]
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "previous-version",
+                "display": "Version on file"
               }
             ],
-            "content": [
-              {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Declaration by the MAH (synthetic placeholder)"
-                }
-              }
-            ]
+            "text": "Organization as currently on file at EMA"
+          },
+          "valueReference": {
+            "reference": "Organization/dakina-analytica/_history/1"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0105-doc-1",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0105-doc-1",
-            "status": "current",
-            "type": {
-              "text": "Amended dossier sections"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "amended-dossier-section",
-                    "display": "Amended dossier sections"
-                  }
-                ]
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "application-form",
+                "display": "Application Form"
               }
             ],
-            "content": [
+            "text": "Declaration by the MAH"
+          },
+          "valueReference": {
+            "reference": "#doc-0"
+          }
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Amended dossier sections (synthetic placeholder)"
-                }
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
-            ]
+            ],
+            "text": "Amended dossier sections"
+          },
+          "valueReference": {
+            "reference": "#doc-1"
           }
         }
       ]
     },
     {
-      "resourceType": "Bundle",
+      "resourceType": "Task",
       "id": "euv-2026-0106",
-      "identifier": {
-        "system": "http://example.org/fhir-gra/bundle-id",
-        "value": "EUV-2026-0106"
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2026-12-09T15:55:00+01:00",
+        "profile": [
+          "http://hl7.org/fhir/uv/apix/StructureDefinition/apix-task"
+        ]
       },
-      "type": "document",
-      "timestamp": "2026-12-09T15:55:00+01:00",
-      "entry": [
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Type IA variation (E.4.c)</b>: IROHA-corp. is renamed IROHA Fine Chemicals Co., Ltd. It also holds the ASMF, so an updated letter of access is attached.</p></div>"
+      },
+      "contained": [
         {
-          "fullUrl": "http://example.org/fhir-gra/Composition/euv-2026-0106",
-          "resource": {
-            "resourceType": "Composition",
-            "id": "euv-2026-0106",
-            "status": "final",
-            "type": {
+          "resourceType": "Organization",
+          "id": "proposed-organization",
+          "text": {
+            "status": "generated",
+            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> IROHA Fine Chemicals Co., Ltd.</p></div>"
+          },
+          "identifier": [
+            {
+              "system": "urn:oid:1.3.6.1.4.1.519.1",
+              "value": "3002363512"
+            },
+            {
+              "system": "urn:oid:2.16.840.1.113883.4.82",
+              "value": "3002867083"
+            }
+          ],
+          "active": true,
+          "type": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/regulatory-document-type",
-                  "code": "variation-application",
-                  "display": "Variation application"
+                  "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                  "code": "drug-substance-manufacture",
+                  "display": "Drug Substance Manufacture"
+                }
+              ],
+              "text": "Drug Substance Manufacture"
+            },
+            {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                  "code": "analytical-testing-release",
+                  "display": "Analytical Testing - Release"
+                }
+              ],
+              "text": "Analytical Testing - Release"
+            },
+            {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                  "code": "analytical-testing-stability",
+                  "display": "Analytical Testing - Stability"
+                }
+              ],
+              "text": "Analytical Testing - Stability"
+            },
+            {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                  "code": "storage",
+                  "display": "Storage"
+                }
+              ],
+              "text": "Storage"
+            },
+            {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/eu-site-activity",
+                  "code": "asmf-holder",
+                  "display": "ASMF holder"
+                }
+              ],
+              "text": "ASMF holder"
+            }
+          ],
+          "name": "IROHA Fine Chemicals Co., Ltd.",
+          "description": "DMF holder; manufacture of intermediates CP-6/CP-7 and drug substance Sakuramil; QC (IPC and release); stability testing; storage of packaged drug substance. Also manufacturer of starting materials CP-4 and CP-8.",
+          "contact": [
+            {
+              "address": {
+                "use": "work",
+                "type": "physical",
+                "line": [
+                  "Jiangkou R&D Park, No.10867"
+                ],
+                "city": "Huangyan",
+                "country": "CN",
+                "postalCode": "250105"
+              }
+            }
+          ],
+          "meta": {
+            "profile": [
+              "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+            ]
+          }
+        },
+        {
+          "resourceType": "DocumentReference",
+          "id": "doc-0",
+          "status": "current",
+          "type": {
+            "text": "Commercial register extract"
+          },
+          "category": [
+            {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "official-register-extract",
+                  "display": "Commercial register extract"
                 }
               ]
-            },
-            "subject": [
-              {
-                "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Commercial register extract (synthetic placeholder)"
               }
-            ],
-            "date": "2026-12-09T15:55:00+01:00",
-            "author": [
-              {
-                "reference": "Organization/sakura-pharma-eu"
-              }
-            ],
-            "title": "IROHA-corp renamed (drug substance manufacturer, ASMF holder)",
-            "section": [
-              {
-                "title": "Variation included",
-                "entry": [
-                  {
-                    "reference": "Task/euv-2026-0106-task"
-                  }
-                ]
-              },
-              {
-                "title": "Present / proposed",
-                "entry": [
-                  {
-                    "reference": "Organization/iroha-corp"
-                  }
-                ]
-              },
-              {
-                "title": "Supporting documentation",
-                "entry": [
-                  {
-                    "reference": "DocumentReference/euv-2026-0106-doc-0"
-                  },
-                  {
-                    "reference": "DocumentReference/euv-2026-0106-doc-1"
-                  },
-                  {
-                    "reference": "DocumentReference/euv-2026-0106-doc-2"
-                  }
-                ]
-              }
-            ]
-          }
+            }
+          ]
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Task/euv-2026-0106-task",
-          "resource": {
-            "resourceType": "Task",
-            "id": "euv-2026-0106-task",
-            "status": "requested",
-            "intent": "order",
-            "code": {
+          "resourceType": "DocumentReference",
+          "id": "doc-1",
+          "status": "current",
+          "type": {
+            "text": "Amended dossier sections"
+          },
+          "category": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
-                  "code": "E.4.c"
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "amended-dossier-section",
+                  "display": "Amended dossier sections"
                 }
-              ],
-              "text": "E.4.c"
-            },
-            "description": "IROHA-corp. is renamed IROHA Fine Chemicals Co., Ltd. It also holds the ASMF, so an updated letter of access is attached.",
-            "focus": {
-              "reference": "Organization/iroha-corp"
-            },
-            "for": {
-              "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
-            },
-            "authoredOn": "2026-12-09",
-            "requester": {
-              "reference": "Organization/sakura-pharma-eu"
-            },
-            "executionPeriod": {
-              "start": "2026-05-12"
-            },
-            "input": [
-              {
-                "type": {
-                  "text": "Proposed"
-                },
-                "valueReference": {
-                  "reference": "Organization/iroha-corp/_history/2"
-                }
-              },
-              {
-                "type": {
-                  "text": "Commercial register extract"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0106-doc-0"
-                }
-              },
-              {
-                "type": {
-                  "text": "Amended dossier sections"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0106-doc-1"
-                }
-              },
-              {
-                "type": {
-                  "text": "Updated ASMF letter of access"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0106-doc-2"
-                }
+              ]
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Amended dossier sections (synthetic placeholder)"
               }
-            ]
+            }
+          ]
+        },
+        {
+          "resourceType": "DocumentReference",
+          "id": "doc-2",
+          "status": "current",
+          "type": {
+            "text": "Updated ASMF letter of access"
+          },
+          "category": [
+            {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "letter-of-access",
+                  "display": "Updated ASMF letter of access"
+                }
+              ]
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Updated ASMF letter of access (synthetic placeholder)"
+              }
+            }
+          ]
+        }
+      ],
+      "identifier": [
+        {
+          "system": "urn:ietf:rfc:3986",
+          "value": "urn:uuid:7574f65d-e6ae-55d0-bcbd-c16a272e2664"
+        },
+        {
+          "system": "http://example.org/ema/submission-number",
+          "value": "EUV-2026-0106"
+        }
+      ],
+      "instantiatesCanonical": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-c",
+      "groupIdentifier": {
+        "system": "http://example.org/ema/procedure-group",
+        "value": "urn:uuid:991ce3e5-bdfb-544e-990e-55a2a8f7bc1d"
+      },
+      "status": "requested",
+      "businessStatus": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-business-status",
+            "code": "submitted",
+            "display": "Submitted"
+          }
+        ]
+      },
+      "intent": "proposal",
+      "priority": "routine",
+      "code": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-task-code",
+            "code": "variation-type-ia",
+            "display": "Type IA Variation"
+          }
+        ]
+      },
+      "description": "IROHA-corp. is renamed IROHA Fine Chemicals Co., Ltd. It also holds the ASMF, so an updated letter of access is attached.",
+      "for": {
+        "reference": "RegulatedAuthorization/ma-eu-sakura-bloom",
+        "display": "Sakura Bloom 20 mg film-coated tablets, EU/1/26/9999/001-004"
+      },
+      "authoredOn": "2026-12-09T15:55:00+01:00",
+      "lastModified": "2026-12-09T15:55:00+01:00",
+      "requester": {
+        "reference": "Organization/sakura-pharma-eu"
+      },
+      "owner": {
+        "reference": "Organization/ema"
+      },
+      "input": [
+        {
+          "type": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "variation-classification",
+                "display": "Variation classification"
+              }
+            ],
+            "text": "Variation classification (from the application form)"
+          },
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                "code": "E.4.c",
+                "display": "Other site"
+              }
+            ],
+            "text": "E.4.c"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Organization/iroha-corp",
-          "resource": {
-            "resourceType": "Organization",
-            "id": "iroha-corp",
-            "meta": {
-              "profile": [
-                "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
-              ],
-              "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-              "versionId": "2"
-            },
-            "identifier": [
+          "type": {
+            "coding": [
               {
-                "system": "urn:oid:1.3.6.1.4.1.519.1",
-                "value": "3002363512"
-              },
-              {
-                "system": "urn:oid:2.16.840.1.113883.4.82",
-                "value": "3002867083"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/organisations",
-                "value": "ORG-100099914"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/locations",
-                "value": "LOC-100099964"
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "implementation-date",
+                "display": "Date of implementation"
               }
             ],
-            "active": true,
-            "type": [
+            "text": "Date the change was implemented"
+          },
+          "valueDate": "2026-05-12"
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
-                    "code": "drug-substance-manufacture",
-                    "display": "Drug Substance Manufacture"
-                  }
-                ],
-                "text": "Drug Substance Manufacture"
-              },
-              {
-                "coding": [
-                  {
-                    "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
-                    "code": "analytical-testing-release",
-                    "display": "Analytical Testing - Release"
-                  }
-                ],
-                "text": "Analytical Testing - Release"
-              },
-              {
-                "coding": [
-                  {
-                    "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
-                    "code": "analytical-testing-stability",
-                    "display": "Analytical Testing - Stability"
-                  }
-                ],
-                "text": "Analytical Testing - Stability"
-              },
-              {
-                "coding": [
-                  {
-                    "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
-                    "code": "storage",
-                    "display": "Storage"
-                  }
-                ],
-                "text": "Storage"
-              },
-              {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/eu-site-activity",
-                    "code": "asmf-holder",
-                    "display": "ASMF holder"
-                  }
-                ],
-                "text": "ASMF holder"
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
             ],
-            "name": "IROHA Fine Chemicals Co., Ltd.",
-            "description": "DMF holder; manufacture of intermediates CP-6/CP-7 and drug substance Sakuramil; QC (IPC and release); stability testing; storage of packaged drug substance. Also manufacturer of starting materials CP-4 and CP-8.",
-            "contact": [
-              {
-                "address": {
-                  "use": "work",
-                  "type": "physical",
-                  "line": [
-                    "Jiangkou R&D Park, No.10867"
-                  ],
-                  "city": "Huangyan",
-                  "country": "CN",
-                  "postalCode": "250105",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 28.6412
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 121.26
-                        }
-                      ]
-                    }
-                  ]
-                }
-              }
-            ],
-            "alias": [
-              "IROHA-corp."
-            ]
+            "text": "Organization as proposed (structured)"
+          },
+          "valueReference": {
+            "reference": "#proposed-organization"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0106-doc-0",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0106-doc-0",
-            "status": "current",
-            "type": {
-              "text": "Commercial register extract"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "official-register-extract",
-                    "display": "Commercial register extract"
-                  }
-                ]
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "previous-version",
+                "display": "Version on file"
               }
             ],
-            "content": [
-              {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Commercial register extract (synthetic placeholder)"
-                }
-              }
-            ]
+            "text": "Organization as currently on file at EMA"
+          },
+          "valueReference": {
+            "reference": "Organization/iroha-corp/_history/1"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0106-doc-1",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0106-doc-1",
-            "status": "current",
-            "type": {
-              "text": "Amended dossier sections"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "amended-dossier-section",
-                    "display": "Amended dossier sections"
-                  }
-                ]
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "application-form",
+                "display": "Application Form"
               }
             ],
-            "content": [
-              {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Amended dossier sections (synthetic placeholder)"
-                }
-              }
-            ]
+            "text": "Commercial register extract"
+          },
+          "valueReference": {
+            "reference": "#doc-0"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0106-doc-2",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0106-doc-2",
-            "status": "current",
-            "type": {
-              "text": "Updated ASMF letter of access"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "letter-of-access",
-                    "display": "Updated ASMF letter of access"
-                  }
-                ]
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
             ],
-            "content": [
+            "text": "Amended dossier sections"
+          },
+          "valueReference": {
+            "reference": "#doc-1"
+          }
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Updated ASMF letter of access (synthetic placeholder)"
-                }
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "application-form",
+                "display": "Application Form"
               }
-            ]
+            ],
+            "text": "Updated ASMF letter of access"
+          },
+          "valueReference": {
+            "reference": "#doc-2"
           }
         }
       ]
     },
     {
-      "resourceType": "Bundle",
+      "resourceType": "Task",
       "id": "euv-2026-0107",
-      "identifier": {
-        "system": "http://example.org/fhir-gra/bundle-id",
-        "value": "EUV-2026-0107"
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2026-12-10T08:45:00+01:00",
+        "profile": [
+          "http://hl7.org/fhir/uv/apix/StructureDefinition/apix-task"
+        ]
       },
-      "type": "document",
-      "timestamp": "2026-12-10T08:45:00+01:00",
-      "entry": [
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Type IA variation (E.4.c)</b>: The street address of the CP-4 starting material supplier was renumbered by the municipality in October 2025.</p></div>"
+      },
+      "contained": [
         {
-          "fullUrl": "http://example.org/fhir-gra/Composition/euv-2026-0107",
-          "resource": {
-            "resourceType": "Composition",
-            "id": "euv-2026-0107",
-            "status": "final",
-            "type": {
+          "resourceType": "Organization",
+          "id": "proposed-organization",
+          "text": {
+            "status": "generated",
+            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> HETO-corp.</p></div>"
+          },
+          "identifier": [
+            {
+              "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
+              "value": "heto-corp"
+            }
+          ],
+          "active": true,
+          "type": [
+            {
+              "text": "Starting material manufacturer"
+            }
+          ],
+          "name": "HETO-corp.",
+          "description": "Manufacturer of starting material CP-4.",
+          "contact": [
+            {
+              "address": {
+                "use": "work",
+                "type": "physical",
+                "line": [
+                  "Wilfand-Straße 58"
+                ],
+                "city": "Hilfing",
+                "country": "DE",
+                "postalCode": "36865"
+              }
+            }
+          ],
+          "meta": {
+            "profile": [
+              "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+            ]
+          }
+        },
+        {
+          "resourceType": "DocumentReference",
+          "id": "doc-0",
+          "status": "current",
+          "type": {
+            "text": "Commercial register extract"
+          },
+          "category": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/regulatory-document-type",
-                  "code": "variation-application",
-                  "display": "Variation application"
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "official-register-extract",
+                  "display": "Commercial register extract"
                 }
               ]
-            },
-            "subject": [
-              {
-                "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Commercial register extract (synthetic placeholder)"
               }
-            ],
-            "date": "2026-12-10T08:45:00+01:00",
-            "author": [
-              {
-                "reference": "Organization/sakura-pharma-eu"
-              }
-            ],
-            "title": "HETO-corp: street renumbered (starting material supplier)",
-            "section": [
-              {
-                "title": "Variation included",
-                "entry": [
-                  {
-                    "reference": "Task/euv-2026-0107-task"
-                  }
-                ]
-              },
-              {
-                "title": "Present / proposed",
-                "entry": [
-                  {
-                    "reference": "Organization/heto-corp"
-                  }
-                ]
-              },
-              {
-                "title": "Supporting documentation",
-                "entry": [
-                  {
-                    "reference": "DocumentReference/euv-2026-0107-doc-0"
-                  },
-                  {
-                    "reference": "DocumentReference/euv-2026-0107-doc-1"
-                  }
-                ]
-              }
-            ]
-          }
+            }
+          ]
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Task/euv-2026-0107-task",
-          "resource": {
-            "resourceType": "Task",
-            "id": "euv-2026-0107-task",
-            "status": "requested",
-            "intent": "order",
-            "code": {
+          "resourceType": "DocumentReference",
+          "id": "doc-1",
+          "status": "current",
+          "type": {
+            "text": "Amended dossier sections"
+          },
+          "category": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
-                  "code": "E.4.c"
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "amended-dossier-section",
+                  "display": "Amended dossier sections"
                 }
-              ],
-              "text": "E.4.c"
-            },
-            "description": "The street address of the CP-4 starting material supplier was renumbered by the municipality in October 2025.",
-            "focus": {
-              "reference": "Organization/heto-corp"
-            },
-            "for": {
-              "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
-            },
-            "authoredOn": "2026-12-10",
-            "requester": {
-              "reference": "Organization/sakura-pharma-eu"
-            },
-            "executionPeriod": {
-              "start": "2025-10-01"
-            },
-            "input": [
-              {
-                "type": {
-                  "text": "Proposed"
-                },
-                "valueReference": {
-                  "reference": "Organization/heto-corp/_history/2"
-                }
-              },
-              {
-                "type": {
-                  "text": "Commercial register extract"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0107-doc-0"
-                }
-              },
-              {
-                "type": {
-                  "text": "Amended dossier sections"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0107-doc-1"
-                }
+              ]
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Amended dossier sections (synthetic placeholder)"
               }
-            ]
+            }
+          ]
+        }
+      ],
+      "identifier": [
+        {
+          "system": "urn:ietf:rfc:3986",
+          "value": "urn:uuid:17ed9a6f-aa2a-529f-8b00-fc9c4333ae10"
+        },
+        {
+          "system": "http://example.org/ema/submission-number",
+          "value": "EUV-2026-0107"
+        }
+      ],
+      "instantiatesCanonical": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-c",
+      "groupIdentifier": {
+        "system": "http://example.org/ema/procedure-group",
+        "value": "urn:uuid:fe54ee7b-e79d-5471-98cb-1e89ad9da5cf"
+      },
+      "status": "requested",
+      "businessStatus": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-business-status",
+            "code": "submitted",
+            "display": "Submitted"
+          }
+        ]
+      },
+      "intent": "proposal",
+      "priority": "routine",
+      "code": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-task-code",
+            "code": "variation-type-ia",
+            "display": "Type IA Variation"
+          }
+        ]
+      },
+      "description": "The street address of the CP-4 starting material supplier was renumbered by the municipality in October 2025.",
+      "for": {
+        "reference": "RegulatedAuthorization/ma-eu-sakura-bloom",
+        "display": "Sakura Bloom 20 mg film-coated tablets, EU/1/26/9999/001-004"
+      },
+      "authoredOn": "2026-12-10T08:45:00+01:00",
+      "lastModified": "2026-12-10T08:45:00+01:00",
+      "requester": {
+        "reference": "Organization/sakura-pharma-eu"
+      },
+      "owner": {
+        "reference": "Organization/ema"
+      },
+      "input": [
+        {
+          "type": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "variation-classification",
+                "display": "Variation classification"
+              }
+            ],
+            "text": "Variation classification (from the application form)"
+          },
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                "code": "E.4.c",
+                "display": "Other site"
+              }
+            ],
+            "text": "E.4.c"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Organization/heto-corp",
-          "resource": {
-            "resourceType": "Organization",
-            "id": "heto-corp",
-            "meta": {
-              "profile": [
-                "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
-              ],
-              "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-              "versionId": "2"
-            },
-            "identifier": [
+          "type": {
+            "coding": [
               {
-                "system": "http://example.org/sakura-bloom-r2/fhir/organization-id",
-                "value": "heto-corp"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/organisations",
-                "value": "ORG-100099915"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/locations",
-                "value": "LOC-100099965"
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "implementation-date",
+                "display": "Date of implementation"
               }
             ],
-            "active": true,
-            "type": [
+            "text": "Date the change was implemented"
+          },
+          "valueDate": "2025-10-01"
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "text": "Starting material manufacturer"
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
             ],
-            "name": "HETO-corp.",
-            "description": "Manufacturer of starting material CP-4.",
-            "contact": [
-              {
-                "address": {
-                  "use": "work",
-                  "type": "physical",
-                  "line": [
-                    "Wilfand-Straße 58"
-                  ],
-                  "city": "Hilfing",
-                  "country": "DE",
-                  "postalCode": "36865",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 50.5501
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 9.675
-                        }
-                      ]
-                    }
-                  ]
-                }
-              },
-              {
-                "address": {
-                  "use": "old",
-                  "type": "physical",
-                  "line": [
-                    "Wilfand-Straße 56"
-                  ],
-                  "city": "Hilfing",
-                  "country": "DE",
-                  "postalCode": "36865",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 50.5501
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 9.675
-                        }
-                      ]
-                    }
-                  ],
-                  "period": {
-                    "end": "2025-09-30"
-                  }
-                }
-              }
-            ]
+            "text": "Organization as proposed (structured)"
+          },
+          "valueReference": {
+            "reference": "#proposed-organization"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0107-doc-0",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0107-doc-0",
-            "status": "current",
-            "type": {
-              "text": "Commercial register extract"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "official-register-extract",
-                    "display": "Commercial register extract"
-                  }
-                ]
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "previous-version",
+                "display": "Version on file"
               }
             ],
-            "content": [
-              {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Commercial register extract (synthetic placeholder)"
-                }
-              }
-            ]
+            "text": "Organization as currently on file at EMA"
+          },
+          "valueReference": {
+            "reference": "Organization/heto-corp/_history/1"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0107-doc-1",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0107-doc-1",
-            "status": "current",
-            "type": {
-              "text": "Amended dossier sections"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "amended-dossier-section",
-                    "display": "Amended dossier sections"
-                  }
-                ]
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "application-form",
+                "display": "Application Form"
               }
             ],
-            "content": [
+            "text": "Commercial register extract"
+          },
+          "valueReference": {
+            "reference": "#doc-0"
+          }
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Amended dossier sections (synthetic placeholder)"
-                }
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
-            ]
+            ],
+            "text": "Amended dossier sections"
+          },
+          "valueReference": {
+            "reference": "#doc-1"
           }
         }
       ]
     },
     {
-      "resourceType": "Bundle",
+      "resourceType": "Task",
       "id": "euv-2026-0108",
-      "identifier": {
-        "system": "http://example.org/fhir-gra/bundle-id",
-        "value": "EUV-2026-0108"
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2026-12-10T09:00:00+01:00",
+        "profile": [
+          "http://hl7.org/fhir/uv/apix/StructureDefinition/apix-task"
+        ]
       },
-      "type": "document",
-      "timestamp": "2026-12-10T09:00:00+01:00",
-      "entry": [
+      "text": {
+        "status": "generated",
+        "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Type IA variation (E.4.c)</b>: Pack Alpha Group becomes Pack Alpha AG and the municipality renames the street. Same site, same packaging and stability operations.</p></div>"
+      },
+      "contained": [
         {
-          "fullUrl": "http://example.org/fhir-gra/Composition/euv-2026-0108",
-          "resource": {
-            "resourceType": "Composition",
-            "id": "euv-2026-0108",
-            "status": "final",
-            "type": {
+          "resourceType": "Organization",
+          "id": "proposed-organization",
+          "text": {
+            "status": "generated",
+            "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Organization</b> Pack Alpha AG</p></div>"
+          },
+          "identifier": [
+            {
+              "system": "urn:oid:1.3.6.1.4.1.519.1",
+              "value": "484672803"
+            },
+            {
+              "system": "urn:oid:2.16.840.1.113883.4.82",
+              "value": "484672803"
+            }
+          ],
+          "active": true,
+          "type": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/regulatory-document-type",
-                  "code": "variation-application",
-                  "display": "Variation application"
+                  "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                  "code": "primary-packaging",
+                  "display": "Primary Packaging"
+                }
+              ],
+              "text": "Primary Packaging"
+            },
+            {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                  "code": "secondary-packaging",
+                  "display": "Secondary Packaging"
+                }
+              ],
+              "text": "Secondary Packaging"
+            },
+            {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
+                  "code": "analytical-testing-stability",
+                  "display": "Analytical Testing - Stability"
+                }
+              ],
+              "text": "Analytical Testing - Stability"
+            }
+          ],
+          "name": "Pack Alpha AG",
+          "description": "Primary and secondary packaging of the drug product; stability (per 2.3.3.FA Table 1-2).",
+          "contact": [
+            {
+              "address": {
+                "use": "work",
+                "type": "physical",
+                "line": [
+                  "Kirschblütenweg 42"
+                ],
+                "city": "Reinach BL",
+                "country": "CH",
+                "postalCode": "4153"
+              }
+            }
+          ],
+          "meta": {
+            "profile": [
+              "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
+            ]
+          }
+        },
+        {
+          "resourceType": "DocumentReference",
+          "id": "doc-0",
+          "status": "current",
+          "type": {
+            "text": "Commercial register extract"
+          },
+          "category": [
+            {
+              "coding": [
+                {
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "official-register-extract",
+                  "display": "Commercial register extract"
                 }
               ]
-            },
-            "subject": [
-              {
-                "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Commercial register extract (synthetic placeholder)"
               }
-            ],
-            "date": "2026-12-10T09:00:00+01:00",
-            "author": [
-              {
-                "reference": "Organization/sakura-pharma-eu"
-              }
-            ],
-            "title": "Pack Alpha: company renamed and street renamed (packaging, stability)",
-            "section": [
-              {
-                "title": "Variation included",
-                "entry": [
-                  {
-                    "reference": "Task/euv-2026-0108-task"
-                  }
-                ]
-              },
-              {
-                "title": "Present / proposed",
-                "entry": [
-                  {
-                    "reference": "Organization/pack-alpha"
-                  }
-                ]
-              },
-              {
-                "title": "Supporting documentation",
-                "entry": [
-                  {
-                    "reference": "DocumentReference/euv-2026-0108-doc-0"
-                  },
-                  {
-                    "reference": "DocumentReference/euv-2026-0108-doc-1"
-                  }
-                ]
-              }
-            ]
-          }
+            }
+          ]
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Task/euv-2026-0108-task",
-          "resource": {
-            "resourceType": "Task",
-            "id": "euv-2026-0108-task",
-            "status": "requested",
-            "intent": "order",
-            "code": {
+          "resourceType": "DocumentReference",
+          "id": "doc-1",
+          "status": "current",
+          "type": {
+            "text": "Amended dossier sections"
+          },
+          "category": [
+            {
               "coding": [
                 {
-                  "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
-                  "code": "E.4.c"
+                  "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
+                  "code": "amended-dossier-section",
+                  "display": "Amended dossier sections"
                 }
-              ],
-              "text": "E.4.c"
-            },
-            "description": "Pack Alpha Group becomes Pack Alpha AG and the municipality renames the street. Same site, same packaging and stability operations.",
-            "focus": {
-              "reference": "Organization/pack-alpha"
-            },
-            "for": {
-              "reference": "MedicinalProductDefinition/sakura-bloom-20mg"
-            },
-            "authoredOn": "2026-12-10",
-            "requester": {
-              "reference": "Organization/sakura-pharma-eu"
-            },
-            "executionPeriod": {
-              "start": "2026-03-02"
-            },
-            "input": [
-              {
-                "type": {
-                  "text": "Proposed"
-                },
-                "valueReference": {
-                  "reference": "Organization/pack-alpha/_history/2"
-                }
-              },
-              {
-                "type": {
-                  "text": "Commercial register extract"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0108-doc-0"
-                }
-              },
-              {
-                "type": {
-                  "text": "Amended dossier sections"
-                },
-                "valueReference": {
-                  "reference": "DocumentReference/euv-2026-0108-doc-1"
-                }
+              ]
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "contentType": "application/pdf",
+                "title": "Amended dossier sections (synthetic placeholder)"
               }
-            ]
+            }
+          ]
+        }
+      ],
+      "identifier": [
+        {
+          "system": "urn:ietf:rfc:3986",
+          "value": "urn:uuid:c33cf26c-f2d8-5b1b-9744-55f358b13385"
+        },
+        {
+          "system": "http://example.org/ema/submission-number",
+          "value": "EUV-2026-0108"
+        }
+      ],
+      "instantiatesCanonical": "http://example.org/fhir-gra/PlanDefinition/eu-variation-e-4-c",
+      "groupIdentifier": {
+        "system": "http://example.org/ema/procedure-group",
+        "value": "urn:uuid:4f153712-a8fb-5712-950b-e81dc0bf678b"
+      },
+      "status": "requested",
+      "businessStatus": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-business-status",
+            "code": "submitted",
+            "display": "Submitted"
+          }
+        ]
+      },
+      "intent": "proposal",
+      "priority": "routine",
+      "code": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/uv/apix/CodeSystem/apix-task-code",
+            "code": "variation-type-ia",
+            "display": "Type IA Variation"
+          }
+        ]
+      },
+      "description": "Pack Alpha Group becomes Pack Alpha AG and the municipality renames the street. Same site, same packaging and stability operations.",
+      "for": {
+        "reference": "RegulatedAuthorization/ma-eu-sakura-bloom",
+        "display": "Sakura Bloom 20 mg film-coated tablets, EU/1/26/9999/001-004"
+      },
+      "authoredOn": "2026-12-10T09:00:00+01:00",
+      "lastModified": "2026-12-10T09:00:00+01:00",
+      "requester": {
+        "reference": "Organization/sakura-pharma-eu"
+      },
+      "owner": {
+        "reference": "Organization/ema"
+      },
+      "input": [
+        {
+          "type": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "variation-classification",
+                "display": "Variation classification"
+              }
+            ],
+            "text": "Variation classification (from the application form)"
+          },
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-category",
+                "code": "E.4.c",
+                "display": "Other site"
+              }
+            ],
+            "text": "E.4.c"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/Organization/pack-alpha",
-          "resource": {
-            "resourceType": "Organization",
-            "id": "pack-alpha",
-            "meta": {
-              "profile": [
-                "http://hl7.org/fhir/uv/pharm-quality/StructureDefinition/Organization-drug-pq"
-              ],
-              "source": "https://ichm4q.notion.site/2a317984c9fc8199b90deb4c0456477b",
-              "versionId": "2",
-              "lastUpdated": "2026-03-13T10:15:00Z"
-            },
-            "identifier": [
+          "type": {
+            "coding": [
               {
-                "system": "urn:oid:1.3.6.1.4.1.519.1",
-                "value": "484672803"
-              },
-              {
-                "system": "urn:oid:2.16.840.1.113883.4.82",
-                "value": "484672803"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/organisations",
-                "value": "ORG-100099901"
-              },
-              {
-                "system": "https://spor.ema.europa.eu/v1/locations",
-                "value": "LOC-100099917"
-              },
-              {
-                "system": "urn:oid:2.16.756.5.35",
-                "value": "CHE-000.000.042"
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "implementation-date",
+                "display": "Date of implementation"
               }
             ],
-            "active": true,
-            "type": [
+            "text": "Date the change was implemented"
+          },
+          "valueDate": "2026-03-02"
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
-                    "code": "primary-packaging",
-                    "display": "Primary Packaging"
-                  }
-                ],
-                "text": "Primary Packaging"
-              },
-              {
-                "coding": [
-                  {
-                    "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
-                    "code": "secondary-packaging",
-                    "display": "Secondary Packaging"
-                  }
-                ],
-                "text": "Secondary Packaging"
-              },
-              {
-                "coding": [
-                  {
-                    "system": "http://terminology.hl7.org/CodeSystem/pharmaceutical-organization-type",
-                    "code": "analytical-testing-stability",
-                    "display": "Analytical Testing - Stability"
-                  }
-                ],
-                "text": "Analytical Testing - Stability"
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
             ],
-            "name": "Pack Alpha AG",
-            "description": "Primary and secondary packaging of the drug product; stability testing. Renamed from Pack Alpha Group on 2 March 2026; street renamed by the municipality on 1 March 2026. Same site, same operations.",
-            "contact": [
-              {
-                "address": {
-                  "use": "work",
-                  "type": "physical",
-                  "line": [
-                    "Kirschblütenweg 42"
-                  ],
-                  "city": "Reinach BL",
-                  "country": "CH",
-                  "postalCode": "4153",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 47.4936
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 7.5912
-                        }
-                      ]
-                    }
-                  ],
-                  "period": {
-                    "start": "2026-03-01"
-                  }
-                }
-              },
-              {
-                "address": {
-                  "use": "old",
-                  "type": "physical",
-                  "line": [
-                    "Pfeffingerstrasse 42"
-                  ],
-                  "city": "Reinach BL",
-                  "country": "CH",
-                  "postalCode": "4153",
-                  "extension": [
-                    {
-                      "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
-                      "extension": [
-                        {
-                          "url": "latitude",
-                          "valueDecimal": 47.4936
-                        },
-                        {
-                          "url": "longitude",
-                          "valueDecimal": 7.5912
-                        }
-                      ]
-                    }
-                  ],
-                  "period": {
-                    "end": "2026-02-28"
-                  }
-                }
-              }
-            ],
-            "alias": [
-              "Pack Alpha Group"
-            ]
+            "text": "Organization as proposed (structured)"
+          },
+          "valueReference": {
+            "reference": "#proposed-organization"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0108-doc-0",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0108-doc-0",
-            "status": "current",
-            "type": {
-              "text": "Commercial register extract"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "official-register-extract",
-                    "display": "Commercial register extract"
-                  }
-                ]
+                "system": "http://example.org/fhir-gra/CodeSystem/eu-variation-task-input",
+                "code": "previous-version",
+                "display": "Version on file"
               }
             ],
-            "content": [
-              {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Commercial register extract (synthetic placeholder)"
-                }
-              }
-            ]
+            "text": "Organization as currently on file at EMA"
+          },
+          "valueReference": {
+            "reference": "Organization/pack-alpha/_history/1"
           }
         },
         {
-          "fullUrl": "http://example.org/fhir-gra/DocumentReference/euv-2026-0108-doc-1",
-          "resource": {
-            "resourceType": "DocumentReference",
-            "id": "euv-2026-0108-doc-1",
-            "status": "current",
-            "type": {
-              "text": "Amended dossier sections"
-            },
-            "category": [
+          "type": {
+            "coding": [
               {
-                "coding": [
-                  {
-                    "system": "http://example.org/fhir-gra/CodeSystem/variation-document-category",
-                    "code": "amended-dossier-section",
-                    "display": "Amended dossier sections"
-                  }
-                ]
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "application-form",
+                "display": "Application Form"
               }
             ],
-            "content": [
+            "text": "Commercial register extract"
+          },
+          "valueReference": {
+            "reference": "#doc-0"
+          }
+        },
+        {
+          "type": {
+            "coding": [
               {
-                "attachment": {
-                  "contentType": "application/pdf",
-                  "title": "Amended dossier sections (synthetic placeholder)"
-                }
+                "system": "http://hl7.org/fhir/uv/apix/CodeSystem/ctd-section",
+                "code": "3.2.P.3.1",
+                "display": "Manufacturer(s)"
               }
-            ]
+            ],
+            "text": "Amended dossier sections"
+          },
+          "valueReference": {
+            "reference": "#doc-1"
           }
         }
       ]

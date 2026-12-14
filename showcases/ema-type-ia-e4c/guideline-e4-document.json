@@ -474,7 +474,7 @@
                 "kind": "applicability",
                 "expression": {
                   "language": "text/fhirpath",
-                  "expression": "%proposed.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') ~ %current.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') and %proposed.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value = %current.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value and %proposed.type ~ %current.type"
+                  "expression": "%current.identifier.select(system + '|' + value).subsetOf(%proposed.identifier.select(system + '|' + value)) and %proposed.type ~ %current.type"
                 }
               }
             ]
@@ -677,7 +677,7 @@
                 "kind": "applicability",
                 "expression": {
                   "language": "text/fhirpath",
-                  "expression": "%proposed.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') ~ %current.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') and %proposed.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value = %current.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value and %proposed.type ~ %current.type"
+                  "expression": "%current.identifier.select(system + '|' + value).subsetOf(%proposed.identifier.select(system + '|' + value)) and %proposed.type ~ %current.type"
                 }
               }
             ]
@@ -860,7 +860,7 @@
                 "kind": "applicability",
                 "expression": {
                   "language": "text/fhirpath",
-                  "expression": "%proposed.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') ~ %current.contact.address.where(use != 'old').extension('http://hl7.org/fhir/StructureDefinition/geolocation') and %proposed.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value = %current.identifier.where(system='https://spor.ema.europa.eu/v1/locations').value and %proposed.type ~ %current.type"
+                  "expression": "%current.identifier.select(system + '|' + value).subsetOf(%proposed.identifier.select(system + '|' + value)) and %proposed.type ~ %current.type"
                 }
               }
             ]
