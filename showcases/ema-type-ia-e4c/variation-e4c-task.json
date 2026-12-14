@@ -75,7 +75,22 @@
             ],
             "city": "Reinach BL",
             "country": "CH",
-            "postalCode": "4153"
+            "postalCode": "4153",
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/geolocation",
+                "extension": [
+                  {
+                    "url": "latitude",
+                    "valueDecimal": 47.4936
+                  },
+                  {
+                    "url": "longitude",
+                    "valueDecimal": 7.5912
+                  }
+                ]
+              }
+            ]
           }
         }
       ],

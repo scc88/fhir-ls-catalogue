@@ -14,7 +14,7 @@ All files are HL7 FHIR R5 JSON. All companies, products, identifiers and procedu
 | `guideline-e4-document.json` | Category E.4 of the Commission Variations Guidelines (C/2025/5045) as a FHIR Document bundle. This is the rules file. |
 | `variation-e4c-task.json` | The notification the company sends for the Pack Alpha change (E.4.c, Type IA): one initial-submission Task following the HL7 RWI (APIX) implementation guide. |
 | `organization-pack-alpha-v1.json` | The packaging organization as approved: identical to `sakura-bloom-r2/fhir/resources/Organization-pack-alpha.json` in the Sakura Bloom dossier. |
-| `organization-pack-alpha-v2.json` | The same organization after the change, as submitted. Compared with the dossier record, only `name`, the street line and the narrative text differ. |
+| `organization-pack-alpha-v2.json` | The same organization after the change, as submitted. Compared with the dossier record, only `name`, the street line and the narrative text differ, and a geolocation extension is added to the address. |
 | `intake-queue.json` | The eight notifications used by the intake dashboard (`queue`, each an RWI Task built the same way), plus the organization records on file that they are compared with (`baseline`). |
 
 ## The rules file (`guideline-e4-document.json`)
