@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Implant, layer by layer – MedTech Label | FHIR for Global Regulatory Affairs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+:root { --bg: #f5f5f7; --surface: #fff; --ink: #1d1d1f; --muted: #6e6e73; --line: #d2d2d7; --sep: #e5e5ea; --fill: #f2f2f7; --accent: #0a7d8c; --accent-soft: #e2f4f6; --mono: "JetBrains Mono", ui-monospace, monospace; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, -apple-system, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+.top { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding: 12px 24px; background: rgba(255,255,255,.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--sep); position: sticky; top: 0; z-index: 10; }
+.top .back { font-size: 14px; }
+.top .brand { display: flex; flex-direction: column; line-height: 1.2; }
+.top .brand b { font-size: 15px; } .top .brand small { font-size: 12px; color: var(--muted); }
+.top .syn { margin-left: auto; font-size: 12px; font-weight: 600; color: #8a4b00; background: #fff1de; padding: 4px 10px; border-radius: 999px; }
+main { max-width: 1440px; margin: 0 auto; padding: 24px 24px 48px; }
+.intro h1 { margin: 0 0 8px; font-size: 32px; font-weight: 800; letter-spacing: -.02em; }
+.intro p { margin: 0 0 20px; max-width: 92ch; font-size: 16.5px; line-height: 1.55; color: #48484d; }
+.stage { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr); gap: 16px; align-items: stretch; }
+.viewer { position: relative; min-height: 560px; border-radius: 22px; overflow: hidden; background: radial-gradient(120% 90% at 50% 30%, #f7f8fa 0%, #e4e8ee 55%, #d3d9e1 100%); }
+#c { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+#c:active { cursor: grabbing; }
+#labels { position: absolute; inset: 0; pointer-events: none; }
+.lbl { position: absolute; transform: translate(-50%, -100%); white-space: nowrap; font-size: 12px; font-weight: 600; color: var(--ink); background: rgba(255,255,255,.92); border: 1px solid var(--sep); border-radius: 8px; padding: 3px 8px; box-shadow: 0 2px 8px rgba(0,0,0,.06); transition: opacity .15s; }
+.lbl small { display: block; font-weight: 500; color: var(--muted); font-size: 11px; }
+.lbl i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 0; border: 1px solid rgba(0,0,0,.15); }
+.packsw { position: absolute; z-index: 2; top: 14px; left: 14px; display: flex; gap: 4px; background: rgba(255,255,255,.85); border-radius: 12px; padding: 4px; border: 1px solid var(--sep); }
+.packsw button { border: 0; background: none; font: inherit; font-size: 13px; padding: 8px 12px; border-radius: 9px; cursor: pointer; color: #3a3a3c; min-height: 36px; }
+.packsw button[aria-pressed="true"] { background: var(--accent); color: #fff; font-weight: 600; }
+.hint { position: absolute; bottom: 12px; right: 14px; font-size: 12px; color: var(--muted); }
+.stagename { position: absolute; top: 18px; right: 18px; font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: .04em; text-transform: uppercase; }
+.meta { background: var(--surface); border-radius: 22px; padding: 22px 24px; overflow: auto; max-height: 640px; }
+.meta .kicker { margin: 0 0 4px; font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: .05em; text-transform: uppercase; }
+.meta h2 { margin: 0 0 6px; font-size: 24px; font-weight: 800; letter-spacing: -.01em; }
+.meta .lead { margin: 0 0 14px; font-size: 14.5px; line-height: 1.5; color: #48484d; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.chip { font-family: var(--mono); font-size: 11.5px; color: var(--accent); background: var(--accent-soft); padding: 3px 8px; border-radius: 6px; }
+.kv { display: grid; grid-template-columns: fit-content(42%) minmax(0, 1fr); gap: 6px 14px; margin: 0 0 14px; font-size: 13.5px; line-height: 1.45; }
+.kv dt { color: var(--muted); } .kv dd { margin: 0; font-weight: 500; }
+.kv dd ul { margin: 0; padding-left: 16px; }
+.sub { border: 1px solid var(--sep); border-radius: 14px; padding: 12px 14px; margin: 0 0 10px; background: #fafafb; }
+.sub h3 { margin: 0 0 8px; font-size: 14.5px; }
+.sub .kv { margin: 0; font-size: 13px; }
+.ing { display: grid; grid-template-columns: 14px minmax(0, 1fr) auto; gap: 4px 10px; align-items: start; width: 100%; text-align: left; border: 1px solid var(--sep); border-radius: 12px; padding: 10px 12px; margin: 0 0 8px; background: #fafafb; font: inherit; color: inherit; cursor: pointer; }
+.ing:hover, .ing.on { border-color: var(--accent); background: var(--accent-soft); }
+.ing .dot { width: 12px; height: 12px; border-radius: 50%; margin-top: 4px; border: 1px solid rgba(0,0,0,.18); }
+.ing b { font-size: 14px; } .ing .amt { font-family: var(--mono); font-size: 12.5px; font-weight: 600; }
+.ing .d { grid-column: 2 / 4; font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+.grp { margin: 14px 0 8px; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.ctrl { display: flex; align-items: center; gap: 16px; margin-top: 16px; background: var(--surface); border-radius: 18px; padding: 14px 18px; }
+.ctrl .play { border: 0; background: var(--accent); color: #fff; font: inherit; font-weight: 600; font-size: 14px; border-radius: 999px; padding: 0 18px; min-height: 44px; cursor: pointer; white-space: nowrap; }
+.slider { flex: 1; min-width: 0; }
+.slider input { width: 100%; accent-color: var(--accent); height: 28px; margin: 0; }
+.ticks { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 2px; }
+.ticks button { border: 0; background: none; font: inherit; font-size: 13px; color: var(--muted); cursor: pointer; padding: 6px 2px; min-height: 36px; }
+.ticks button:nth-child(1) { text-align: left; } .ticks button:nth-child(2), .ticks button:nth-child(3) { text-align: center; } .ticks button:nth-child(4) { text-align: right; }
+.ticks button.on { color: var(--ink); font-weight: 700; }
+.note { margin: 14px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+@media (max-width: 980px) { .stage { grid-template-columns: 1fr; } .viewer { min-height: 420px; } .meta { max-height: none; } }
+.stage { display: grid; grid-template-columns: 240px minmax(0, 1.6fr) minmax(300px, 1fr); gap: 16px; align-items: stretch; height: calc(100vh - 96px); min-height: 560px; }
+.viewer { min-height: 0 !important; }
+.meta { max-height: none !important; min-height: 0; }
+.rail { background: var(--surface); border-radius: 22px; padding: 14px 12px; display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+.rail .play { border: 0; background: var(--accent); color: #fff; font: inherit; font-weight: 600; font-size: 14px; border-radius: 999px; padding: 0 18px; min-height: 44px; cursor: pointer; white-space: nowrap; }
+.track { flex: 1; display: flex; gap: 6px; min-height: 0; }
+.track input { writing-mode: vertical-lr; direction: ltr; width: 26px; height: 100%; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.steps { flex: 1; display: flex; flex-direction: column; list-style: none; margin: 0; padding: 0; min-height: 0; }
+.steps li { flex: 1; display: flex; min-height: 0; }
+.steps button { width: 100%; display: flex; flex-direction: column; justify-content: center; gap: 1px; text-align: left; border: 0; border-left: 3px solid var(--sep); background: none; font: inherit; font-size: 12.5px; line-height: 1.25; color: var(--muted); padding: 2px 8px; cursor: pointer; overflow: hidden; border-radius: 0 8px 8px 0; }
+.steps button:hover { background: var(--fill, #f2f2f7); color: var(--ink); }
+.steps button.on { color: var(--ink); font-weight: 700; background: var(--accent-soft); }
+.steps button .ph { font-size: 10px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+@media (max-width: 980px) { .stage { grid-template-columns: 1fr; height: auto; } .rail { order: -1; } .track { min-height: 260px; } .viewer { min-height: 420px !important; } }
+
+
+.track.rows5 input { height: 80%; margin: auto 0; }
+.steps li.demo button { border-left: 3px dashed #aeaeb2; color: #8e8e93; }
+.steps li.demo button.on { background: #ececef; color: #48484d; }
+.steps li.demo .ph::after { content: " · optional"; font-weight: 600; }
+.viewer { transition: filter .4s; }
+.viewer.demo { background: radial-gradient(120% 90% at 50% 30%, #f4f4f5 0%, #e6e6e9 55%, #d6d6da 100%); }
+.meta.demo .kicker, .viewer.demo .stagename { color: #6e6e73; }
+.meta.demo .chip { color: #48484d; background: #ececef; }
+.demo-note { border: 1px dashed #aeaeb2; background: #f6f6f7; border-radius: 12px; padding: 10px 12px; font-size: 13px; line-height: 1.45; color: #48484d; margin: 0 0 14px; }
+table.el { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: 0 0 14px; }
+table.el th { text-align: left; font-weight: 600; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; padding: 4px 6px; border-bottom: 1px solid var(--sep); }
+table.el td { padding: 5px 6px; border-bottom: 1px solid var(--sep); vertical-align: top; line-height: 1.35; }
+table.el td.c { font-family: var(--mono); color: var(--accent); white-space: nowrap; }
+table.el td.o { color: var(--muted); white-space: nowrap; }
+.haz { color: #b3261e; font-weight: 700; }
+
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="back" href="../../standard-medtech-label.html">← MedTech Label — Device Labelling</a>
+  <div class="brand"><b>MedTech Label</b><small>Implant, layer by layer</small></div>
+  <a class="back" href="implant.html#approach" style="margin-left:12px">Use case 1: implant label and implant card</a>
+  <span class="syn" title="Fictitious device. Every resource is tagged HTEST.">Synthetic data</span>
+</header>
+<main>
+  <section class="intro">
+    <h1>Implant, layer by layer</h1>
+    <p>The Ultra Implantable humeral head, rebuilt from its FHIR labelling resources. Move the slider to take it apart: the carton and its label, the sterile barrier system with the implant card and patient information, the device, and its material. The last step is the demonstrator: the same unit after implantation. The panel on the right shows the structured data for each layer and the information elements it supplies.</p>
+  </section>
+  <div class="stage">
+    <nav class="rail" aria-label="Layers">
+      <button type="button" class="play" id="play">▶ Play</button>
+      <div class="track rows5">
+        <input type="range" id="s" min="0" max="4" step="0.001" value="0" aria-label="Layer: 0 carton and label, 1 sterile packaging and documents, 2 device, 3 material, 4 implanted device">
+        <ol class="steps" id="ticks">
+          <li><button type="button" data-v="0"><span class="ph">Layer 1</span>Carton and label</button></li>
+          <li><button type="button" data-v="1"><span class="ph">Layer 2</span>Sterile packaging and documents</button></li>
+          <li><button type="button" data-v="2"><span class="ph">Layer 3</span>Device</button></li>
+          <li><button type="button" data-v="3"><span class="ph">Layer 4</span>Material</button></li>
+          <li class="demo"><button type="button" data-v="4"><span class="ph">Demonstrator</span>Implanted device</button></li>
+        </ol>
+      </div>
+    </nav>
+    <div class="viewer" id="viewer">
+      <canvas id="c" aria-label="3D view of the implant and its packaging" role="img"></canvas>
+      <div id="labels" aria-hidden="true"></div>
+      <div class="stagename" id="stagename"></div>
+      <div class="hint">Drag to rotate</div>
+    </div>
+    <aside class="meta" id="meta" aria-live="polite"></aside>
+  </div>
+  <p class="note">Illustrative: the shapes are schematic and the label symbols and matrix code are placeholders, not ISO 15223-1 artwork or a scannable code. Every name, identifier, value and code comes from the FHIR resources of the synthetic use case (DeviceDefinition, Device, Composition, Organization, RegulatedAuthorization, DeviceAssociation, Procedure, Patient, Provenance). The alloy shares are the midpoints of the composition ranges. The device, companies, patient and data are fictitious.</p>
+</main>
+<script src="../vendor/three-r149.min.js"></script>
+<script src="data/mtl-data.js"></script>
+<script>
+(function () {
+  "use strict";
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+  const seg = (s, a, b) => clamp((s - a) / (b - a), 0, 1);
+  const ease = (t) => t * t * (3 - 2 * t);
+  const lerp = (a, b, t) => a + (b - a) * t;
+
+  // ---------- data from the generated FHIR resources ----------
+  const D = window.MTLDATA, DEV = D.device, F = D.files;
+  const res = (bundle) => (F[bundle] ? F[bundle].entry.map((e) => e.resource) : []);
+  const find = (list, type, id) => list.find((r) => r.resourceType === type && (!id || r.id === id)) || {};
+  const MASTER = res("Bundle-mtl-manufacturer-master-data.json");
+  const LABEL = res("Bundle-mtl-implant-label.json");
+  const CARD = res("Bundle-mtl-implant-card-record.json");
+  const DD = find(MASTER, "DeviceDefinition");
+  const LOT = find(LABEL, "Device");
+  const LBLCOMP = find(LABEL, "Composition");
+  const MFR = find(MASTER, "Organization", "globalmed");
+  const AR = find(MASTER, "Organization", "meddevfront");
+  const NB = find(MASTER, "Organization", "nb-1234");
+  const AUTH = find(MASTER, "RegulatedAuthorization");
+  const PAT = find(CARD, "Patient"), PROC = find(CARD, "Procedure"), ASSOC = find(CARD, "DeviceAssociation");
+  const UNIT = find(CARD, "Device"), HOSP = find(CARD, "Organization"), ICOMP = find(CARD, "Composition"), PROV = find(CARD, "Provenance");
+  const txt = (cc) => (cc ? cc.text || (cc.coding && cc.coding[0] && cc.coding[0].display) || "" : "");
+  const els = (art) => D.elements.filter((e) => e.artefact === art);
+  const OWN = { manufacturer: "Manufacturer", production: "Production", hcp: "Hospital" };
+  const patName = PAT.name ? `${PAT.name[0].given.join(" ")} ${PAT.name[0].family}` : "";
+  const prop = (code) => (DD.property || []).find((p) => p.type.coding[0].code === code);
+
+  // ---------- three.js scene ----------
+  const canvas = $("#c"), viewer = $("#viewer");
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 100);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x9aa3b0, 0.85));
+  const key = new THREE.DirectionalLight(0xffffff, 0.75); key.position.set(4, 7, 6); scene.add(key);
+  const rim = new THREE.DirectionalLight(0xffffff, 0.45); rim.position.set(-6, 2, -4); scene.add(rim);
+  const rig = new THREE.Group(); scene.add(rig);
+
+  const sh = document.createElement("canvas"); sh.width = sh.height = 128;
+  const sg = sh.getContext("2d"), grad = sg.createRadialGradient(64, 64, 4, 64, 64, 62);
+  grad.addColorStop(0, "rgba(0,0,0,0.22)"); grad.addColorStop(1, "rgba(0,0,0,0)"); sg.fillStyle = grad; sg.fillRect(0, 0, 128, 128);
+  const shadow = new THREE.Mesh(new THREE.PlaneGeometry(4.4, 4.4), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sh), transparent: true, depthWrite: false }));
+  shadow.rotation.x = -Math.PI / 2; shadow.position.y = -1.32; scene.add(shadow);
+
+  const mat = (color, o) => new THREE.MeshStandardMaterial(Object.assign({ color, roughness: 0.55, metalness: 0.0, transparent: true }, o || {}));
+  const fade = (obj, a) => obj.traverse((m) => { if (m.material) { m.material.opacity = a * (m.userData.baseOpacity || 1); m.material.depthWrite = a > 0.98 && !m.userData.baseOpacity; m.visible = a > 0.01; } });
+  const tex = (cv) => { const t = new THREE.CanvasTexture(cv); t.encoding = THREE.sRGBEncoding; t.anisotropy = 4; return t; };
+  const mkCanvas = (w, h) => { const cv = document.createElement("canvas"); cv.width = w; cv.height = h; return [cv, cv.getContext("2d")]; };
+  const FONT = "Inter, Arial, sans-serif";
+
+  // symbol drawn as a small boxed text code (schematic, not the ISO artwork)
+  function sym(g, x, y, w, h, t, size) {
+    g.strokeStyle = "#1d1d1f"; g.lineWidth = 2; g.strokeRect(x, y, w, h);
+    g.font = `700 ${size || 20}px ${FONT}`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = "#1d1d1f"; g.fillText(t, x + w / 2, y + h / 2 + 1);
+    g.textAlign = "left"; g.textBaseline = "alphabetic";
+  }
+  // schematic 2D matrix code (deterministic pattern, not a scannable code)
+  function matrix(g, x, y, n, cell) {
+    let seed = 7;
+    const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+    g.fillStyle = "#1d1d1f";
+    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+      const edge = i === 0 || j === n - 1;
+      const timing = (j === 0 && i % 2 === 0) || (i === n - 1 && j % 2 === 1);
+      if (edge || timing || (i > 0 && j < n - 1 && rnd() > 0.52)) g.fillRect(x + j * cell, y + i * cell, cell, cell);
+    }
+  }
+  const exp = DEV.exp, hriShort = `(01)${DEV.di} (17)${exp.slice(2, 4)}${exp.slice(5, 7)}${exp.slice(8, 10)} (10)${DEV.lot}`;
+
+  function labelCanvas(w, h, compact) {
+    const [cv, g] = mkCanvas(w, h);
+    g.fillStyle = "#ffffff"; g.fillRect(0, 0, w, h);
+    g.fillStyle = "#0a7d8c"; g.fillRect(0, 0, w, 14);
+    const k = w / 1024;
+    g.save(); g.scale(k, k);
+    g.fillStyle = "#1d1d1f";
+    g.font = `800 64px ${FONT}`; g.fillText(`${DEV.brand}®`, 48, 104);
+    g.font = `600 34px ${FONT}`; g.fillText(`${DEV.trade}™ – Humeral Head, CoCr`, 48, 154);
+    g.font = `500 30px ${FONT}`; g.fillStyle = "#48484d"; g.fillText(`${DEV.size_d} mm x ${DEV.size_h} mm`, 48, 196);
+    g.fillStyle = "#1d1d1f";
+    const rows = [["REF", DEV.ref], ["LOT", DEV.lot], ["EXP", exp]];
+    rows.forEach(([s, v], i) => { sym(g, 48, 232 + i * 62, 82, 44, s, 20); g.font = `600 32px ${FONT}`; g.fillText(v, 148, 264 + i * 62); });
+    sym(g, 48, 432, 150, 44, "STERILE R", 20); sym(g, 210, 432, 60, 44, "MD", 20); sym(g, 282, 432, 76, 44, "UDI", 20); sym(g, 370, 432, 58, 44, "1", 20);
+    g.font = `800 40px ${FONT}`; g.fillText("CE", 446, 470); g.font = `600 26px ${FONT}`; g.fillText("1234", 506, 470);
+    if (!compact) {
+      g.font = `500 22px ${FONT}`; g.fillStyle = "#48484d";
+      g.fillText("Do not re-use · Do not resterilize · Keep dry · ≤ 45 °C · MR Conditional", 48, 530);
+      g.fillStyle = "#b3261e"; g.font = `600 22px ${FONT}`; g.fillText("Contains hazardous substances: Cobalt (CAS 7440-48-4)", 48, 566);
+      g.fillStyle = "#48484d"; g.font = `500 22px ${FONT}`;
+      g.fillText("eIFU: www.globalmed.example/eifu · Rx ONLY · Made in USA", 48, 602);
+      g.fillText("EC REP: MedDevFront, Brussels · GlobalMed, Somewhere, US", 48, 638);
+    }
+    matrix(g, 720, 70, 22, 11);
+    g.fillStyle = "#1d1d1f"; g.font = `500 17px ${"JetBrains Mono, monospace"}`;
+    hriShort.split(" ").forEach((t, i) => g.fillText(t, 720, 340 + i * 26));
+    g.fillStyle = "#8a4b00"; g.font = `600 20px ${FONT}`; g.fillText("Synthetic example · not a real device", 48, compact ? 540 : 700);
+    g.restore();
+    return cv;
+  }
+  function sideCanvas() {
+    const [cv, g] = mkCanvas(512, 256); g.fillStyle = "#f6f7f8"; g.fillRect(0, 0, 512, 256);
+    g.fillStyle = "#0a7d8c"; g.fillRect(0, 0, 512, 10);
+    g.fillStyle = "#1d1d1f"; g.textAlign = "center"; g.font = `800 40px ${FONT}`; g.fillText(DEV.brand, 256, 110);
+    g.font = `500 26px ${FONT}`; g.fillText(`${DEV.trade} · ${DEV.ref}`, 256, 160); return cv;
+  }
+  function cardCanvas(filled) {
+    const [cv, g] = mkCanvas(640, 400);
+    g.fillStyle = "#ffffff"; g.fillRect(0, 0, 640, 400); g.fillStyle = "#0a7d8c"; g.fillRect(0, 0, 640, 56);
+    g.fillStyle = "#fff"; g.font = `700 28px ${FONT}`; g.fillText("Implant card", 24, 38);
+    g.fillStyle = "#1d1d1f"; g.font = `700 22px ${FONT}`; g.fillText(`${DEV.trade} Humeral Head`, 24, 96);
+    sym(g, 540, 70, 70, 36, "MD", 18);
+    g.font = `500 18px ${FONT}`; g.fillStyle = "#48484d";
+    [["REF", DEV.ref], ["LOT", DEV.lot], ["SN", DEV.sn], ["UDI", `(01)${DEV.di}`]].forEach(([k, v], i) => g.fillText(`${k}  ${v}`, 24, 132 + i * 28));
+    matrix(g, 480, 120, 14, 8);
+    const rows = [["Patient", filled ? patName : ""], ["Implanted on", filled ? PROC.occurrenceDateTime : ""], ["Hospital", filled ? (HOSP.name || "").split(",")[0] : ""]];
+    rows.forEach(([k, v], i) => {
+      const y = 270 + i * 40; g.fillStyle = "#6e6e73"; g.font = `500 17px ${FONT}`; g.fillText(k, 24, y);
+      g.strokeStyle = "#c7c7cc"; g.lineWidth = 1.5; g.beginPath(); g.moveTo(170, y + 4); g.lineTo(610, y + 4); g.stroke();
+      if (v) { g.fillStyle = "#1a3fa0"; g.font = `600 20px ${FONT}`; g.fillText(v, 176, y); }
+    });
+    g.fillStyle = "#6e6e73"; g.font = `500 14px ${FONT}`; g.fillText("www.globalmed.example/implant", 24, 388);
+    return cv;
+  }
+  function leafletCanvas() {
+    const [cv, g] = mkCanvas(400, 520); g.fillStyle = "#fbfbf8"; g.fillRect(0, 0, 400, 520);
+    g.fillStyle = "#1d1d1f"; g.font = `700 24px ${FONT}`; g.fillText("Information for", 28, 52); g.fillText("the patient", 28, 82);
+    g.font = `500 16px ${FONT}`; g.fillStyle = "#48484d"; g.fillText(`${DEV.trade} Humeral Head`, 28, 112);
+    g.fillStyle = "#d1d1d6";
+    for (let i = 0; i < 13; i++) { const y = 146 + i * 26; g.fillRect(28, y, i % 4 === 0 ? 180 : 344 - (i * 37) % 90, 9); }
+    g.fillStyle = "#6e6e73"; g.font = `500 14px ${FONT}`; g.fillText("www.globalmed.example/implant", 28, 496);
+    return cv;
+  }
+
+  // ---------- carton ----------
+  const W = 2.7, H = 1.95, Dp = 1.15;
+  const front = tex(labelCanvas(1024, Math.round(1024 * H / W)));
+  const side = tex(sideCanvas());
+  const box = new THREE.Group(); rig.add(box);
+  const faces = [
+    { geo: [W, H], pos: [0, 0, Dp / 2], rot: [0, 0, 0], n: [0, 0, 1], tex: front },
+    { geo: [W, H], pos: [0, 0, -Dp / 2], rot: [0, Math.PI, 0], n: [0, 0, -1], tex: side },
+    { geo: [Dp, H], pos: [W / 2, 0, 0], rot: [0, Math.PI / 2, 0], n: [1, 0, 0], tex: side },
+    { geo: [Dp, H], pos: [-W / 2, 0, 0], rot: [0, -Math.PI / 2, 0], n: [-1, 0, 0], tex: side },
+    { geo: [W, Dp], pos: [0, H / 2, 0], rot: [-Math.PI / 2, 0, 0], n: [0, 1, 0] },
+    { geo: [W, Dp], pos: [0, -H / 2, 0], rot: [Math.PI / 2, 0, 0], n: [0, -1, 0] },
+  ].map((f) => {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(f.geo[0], f.geo[1]), mat(f.tex ? "#ffffff" : "#eef1f3", { map: f.tex || null, side: THREE.DoubleSide, roughness: 0.85 }));
+    m.position.set(...f.pos); m.rotation.set(...f.rot); m.userData = { p0: new THREE.Vector3(...f.pos), n: new THREE.Vector3(...f.n), r0: m.rotation.clone() };
+    box.add(m); return m;
+  });
+  const BOXY = H / 2 - 1.3; box.position.y = BOXY;
+
+  // ---------- sterile barrier system: PETG tray with peelable lid ----------
+  const prim = new THREE.Group(); rig.add(prim);
+  const TW = 2.15, TD = 1.5, TH = 0.5;
+  const tray = new THREE.Group(); prim.add(tray);
+  const trayMat = mat("#dfeff3", { roughness: 0.15, metalness: 0.0, side: THREE.DoubleSide, opacity: 0.38 });
+  trayMat.userData = {};
+  const trayBody = new THREE.Mesh(new THREE.BoxGeometry(TW, TH, TD), trayMat); trayBody.userData.baseOpacity = 0.38; trayBody.position.y = -TH / 2;
+  const trayEdges = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(TW, TH, TD)), new THREE.LineBasicMaterial({ color: 0x7fa9b3, transparent: true }));
+  trayEdges.position.y = -TH / 2;
+  const flange = new THREE.Mesh(new THREE.BoxGeometry(TW + 0.2, 0.02, TD + 0.2), mat("#d7e9ee", { roughness: 0.2, opacity: 0.6 })); flange.userData.baseOpacity = 0.6;
+  tray.add(trayBody, trayEdges, flange);
+  const lidPivot = new THREE.Group(); lidPivot.position.set(-(TW + 0.2) / 2, 0.02, 0); prim.add(lidPivot);
+  const lidTex = tex(labelCanvas(1024, Math.round(1024 * (TD + 0.2) / (TW + 0.2)), true));
+  const lid = new THREE.Mesh(new THREE.PlaneGeometry(TW + 0.2, TD + 0.2), mat("#ffffff", { map: lidTex, roughness: 0.95, side: THREE.DoubleSide }));
+  lid.rotation.x = -Math.PI / 2; lid.position.x = (TW + 0.2) / 2; lidPivot.add(lid);
+  const PRIMY0 = BOXY;
+
+  // ---------- documents in the carton ----------
+  const cardBlank = tex(cardCanvas(false)), cardFilled = tex(cardCanvas(true));
+  const card = new THREE.Mesh(new THREE.BoxGeometry(0.86, 0.54, 0.008), [0, 0, 0, 0, 0, 0].map((_, i) => mat(i === 4 ? "#ffffff" : "#f3f5f7", i === 4 ? { map: cardBlank, roughness: 0.6 } : { roughness: 0.6 })));
+  const leaflet = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.8, 0.02), [0, 0, 0, 0, 0, 0].map((_, i) => mat(i === 4 ? "#ffffff" : "#f1f1ec", i === 4 ? { map: tex(leafletCanvas()), roughness: 0.9 } : { roughness: 0.9 })));
+  rig.add(card, leaflet);
+
+  // ---------- humeral head (spherical cap with taper) ----------
+  const S = 1.4 / DEV.size_d, a = DEV.size_d / 2, hh = DEV.size_h, R = (a * a + hh * hh) / (2 * hh);
+  const prof = [];
+  const n = 40, th0 = Math.asin(a / R);
+  for (let i = 0; i <= n; i++) { const t = (i / n) * th0; prof.push(new THREE.Vector2(Math.max(0.0001, R * Math.sin(t)) * S, (R * Math.cos(t) - (R - hh)) * S)); }
+  prof.push(new THREE.Vector2(a * S * 0.97, -0.6 * S), new THREE.Vector2(7.2 * S, -0.6 * S), new THREE.Vector2(6.8 * S, -8 * S), new THREE.Vector2(5.6 * S, -9 * S), new THREE.Vector2(0.0001, -9 * S));
+  const headGroup = new THREE.Group(); rig.add(headGroup);
+  const headMat = mat("#c4c9d0", { roughness: 0.22, metalness: 0.65, side: THREE.DoubleSide });
+  const head = new THREE.Mesh(new THREE.LatheGeometry(prof, 96), headMat);
+  head.position.y = -((hh - 9) / 2) * S; headGroup.add(head);
+  // polished-highlight ring to read as metal without an environment map
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(a * S * 0.985, 0.006, 8, 96), mat("#8d949c", { metalness: 0.5, roughness: 0.4 }));
+  ring.rotation.x = Math.PI / 2; ring.position.y = head.position.y; headGroup.add(ring);
+
+  // ---------- alloy constituents ----------
+  const ALLOY = [
+    { id: "co", name: "Cobalt", share: 64, color: "#3d6fd1", note: "Balance · CMR category 1B", hazard: true },
+    { id: "cr", name: "Chromium", share: 28, color: "#9aa5b1", note: "26–30 %" },
+    { id: "mo", name: "Molybdenum", share: 6, color: "#c58a3a", note: "5–7 %" },
+  ];
+  const ballGeo = new THREE.SphereGeometry(0.05, 14, 10);
+  const clusters = ALLOY.map((c, ci) => {
+    const g = new THREE.Group(); const m = mat(c.color, { roughness: 0.35, metalness: 0.4 }); const balls = [];
+    const cnt = Math.max(8, Math.round(c.share * 0.9));
+    for (let k = 0; k < cnt; k++) {
+      const b = new THREE.Mesh(ballGeo, m); const r = 0.06 + Math.cbrt(cnt) * 0.05 * Math.cbrt(Math.random());
+      const t1 = Math.random() * Math.PI * 2, p1 = Math.acos(2 * Math.random() - 1);
+      b.userData.home = new THREE.Vector3(r * Math.sin(p1) * Math.cos(t1), r * Math.cos(p1) * 0.85, r * Math.sin(p1) * Math.sin(t1));
+      b.userData.seed = new THREE.Vector3((Math.random() - .5) * .4, (Math.random() - .5) * .3, (Math.random() - .5) * .4);
+      g.add(b); balls.push(b);
+    }
+    const ang = Math.PI / 2 + ci * (Math.PI * 2 / 3);
+    rig.add(g);
+    return Object.assign({}, c, { g, m, balls, target: new THREE.Vector3(Math.cos(ang) * 1.65, -0.15 + (ci === 0 ? 0.25 : 0), Math.sin(ang) * 1.25) });
+  });
+
+  // ---------- demonstrator: schematic humeral stem ----------
+  const stem = new THREE.Group(); rig.add(stem);
+  const stemMat = mat("#d9cdb6", { roughness: 0.8 });
+  const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.12, 2.0, 32), stemMat); shaft.position.set(0.15, -1.05, 0); shaft.rotation.z = 0.08;
+  const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.28, 0.45, 32), stemMat); neck.position.set(0, -0.12, 0); neck.rotation.z = -0.55;
+  stem.add(shaft, neck);
+  const stemLbl = new THREE.Object3D(); stemLbl.position.set(0.25, -1.2, 0.2); stem.add(stemLbl);
+
+  // ---------- labels ----------
+  const labels = [];
+  function mkLabel(obj, offset, title, sub, vis, color) {
+    const el = document.createElement("div"); el.className = "lbl";
+    el.innerHTML = `${color ? `<i style="background:${color}"></i>` : ""}${title}${sub ? `<small>${sub}</small>` : ""}`;
+    $("#labels").appendChild(el); const l = { el, obj, offset: new THREE.Vector3(...offset), vis }; labels.push(l); return l;
+  }
+  mkLabel(box, [0, H / 2 + 0.05, Dp / 2], "Carton with label", `REF ${esc(DEV.ref)} · LOT ${esc(DEV.lot)}`, (s) => seg(s, 0, 0.02) * (1 - seg(s, 0.12, 0.3)) + (s < 0.01 ? 1 : 0));
+  mkLabel(lid, [0.2, 0, -0.45], "Sterile barrier system", "PETG tray, Tyvek lid · STERILE R", (s) => seg(s, 0.8, 1.0) * (1 - seg(s, 1.3, 1.45)));
+  mkLabel(card, [0, 0.33, 0], "Implant card (blank)", "Completed at implantation", (s) => seg(s, 0.85, 1.0) * (1 - seg(s, 1.25, 1.4)));
+  mkLabel(leaflet, [0, 0.46, 0], "Information for the patient", "Art. 18(1)(b)–(d)", (s) => seg(s, 0.85, 1.0) * (1 - seg(s, 1.25, 1.4)));
+  mkLabel(head, [0, 0.62, 0], `Ø ${DEV.size_d} mm × ${DEV.size_h} mm`, "Humeral head, CoCrMo", (s) => seg(s, 1.85, 2.0) * (1 - seg(s, 2.2, 2.35)));
+  mkLabel(head, [0, -0.3, 0], "Taper", "Connects to the stem", (s) => seg(s, 1.9, 2.05) * (1 - seg(s, 2.2, 2.35)));
+  clusters.forEach((c) => mkLabel(c.g, [0, 0.4, 0], `${c.name}${c.hazard ? ' <span class="haz">CMR 1B</span>' : ""}`, c.note, (s) => seg(s, 2.7, 2.9) * (1 - seg(s, 3.05, 3.2)), c.color));
+  mkLabel(headGroup, [0, 0.62, 0], "Implanted", `${esc(PROC.occurrenceDateTime || "")} · ${esc((PROC.bodySite && PROC.bodySite[0].text) || "")}`, (s) => seg(s, 3.75, 3.95));
+  mkLabel(stemLbl, [0, 0, 0], "Humeral stem (other device)", "Schematic", (s) => seg(s, 3.75, 3.95));
+  mkLabel(card, [0, 0.33, 0], "Implant card (completed)", esc(patName), (s) => seg(s, 3.8, 3.98));
+
+  // ---------- metadata panel ----------
+  const kv = (rows) => `<dl class="kv">${rows.filter((r) => r[1] && (!Array.isArray(r[1]) || r[1].length)).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${Array.isArray(v) ? `<ul>${v.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : esc(v)}</dd>`).join("")}</dl>`;
+  const chips = (list) => `<div class="chips">${list.map((c) => `<span class="chip">${esc(c)}</span>`).join("")}</div>`;
+  const elTable = (list, valFn) => `<table class="el"><thead><tr><th>Code</th><th>Information element</th><th>${valFn ? "Value" : "Source"}</th></tr></thead><tbody>${list.map((e) => `<tr><td class="c">${e.code}</td><td>${esc(e.display)}</td><td class="o">${esc(valFn ? valFn(e) : OWN[e.owner] || e.owner)}</td></tr>`).join("")}</tbody></table>`;
+  const NAMES = ["Carton and label", "Sterile packaging and documents", "Device", "Material", "Implanted device"];
+  let lastStage = -1;
+  function stageOf(s) { return clamp(Math.round(s), 0, 4); }
+  function renderMeta(force) {
+    const st = stageOf(sCur);
+    if (st === lastStage && !force) return;
+    lastStage = st;
+    const M = $("#meta");
+    M.classList.toggle("demo", st === 4); viewer.classList.toggle("demo", st === 4);
+    $("#stagename").textContent = st === 4 ? `Demonstrator · ${NAMES[4]}` : `${st + 1} · ${NAMES[st]}`;
+    document.querySelectorAll("#ticks button").forEach((b) => b.classList.toggle("on", +b.dataset.v === st));
+    const shelf = (DD.shelfLifeStorage || [])[0] || {};
+    if (st === 0) {
+      const lab = els("label").filter((e) => e.labelValue);
+      M.innerHTML = `<p class="kicker">Layer 1 · Levels 1–2</p><h2>Carton and label</h2>
+        <p class="lead">The label content is a document (Composition, type label) whose entries reference the device master data and the production data for the lot. The UDI on the label joins the two.</p>
+        ${chips(["Composition (label)", "DeviceDefinition", "Device (lot)", "Organization", "RegulatedAuthorization"])}
+        ${kv([["Document", LBLCOMP.title], ["UDI-DI", DEV.di], ["Basic UDI-DI", DEV.basic_udi], ["UDI carrier (HRI)", (LOT.udiCarrier || [{}])[0].carrierHRF], ["Manufacturer", MFR.name], ["EU authorised representative", AR.name], ["Notified body", NB.name], ["Packaging", txt(((DD.packaging || [])[0] || {}).type)]])}
+        <div class="grp">Label information elements (${lab.length})</div>${elTable(lab, (e) => e.labelValue)}`;
+    } else if (st === 1) {
+      const ster = prop("sterilization");
+      M.innerHTML = `<p class="kicker">Layer 2 · Levels 1–2</p><h2>Sterile packaging and documents</h2>
+        <p class="lead">Inside the carton: the sterile barrier system holding the device, a blank implant card and the information for the patient. The card is supplied by the manufacturer and completed by the hospital.</p>
+        ${chips(["DeviceDefinition.packaging", "DeviceDefinition.shelfLifeStorage", "Composition (implant card · level 1)", "Composition (patient information)"])}
+        ${kv([["Sterile barrier system", txt(((DD.packaging || [])[0] || {}).type)], ["Sterilization", ster ? txt(ster.valueCodeableConcept) : ""], ["Shelf life", shelf.periodDuration ? `${shelf.periodDuration.value} ${shelf.periodDuration.unit}` : ""], ["Storage", (shelf.specialPrecautionsForStorage || []).map(txt)], ["Use by", LOT.expirationDate]])}
+        <div class="sub"><h3>Implant card: who supplies each element</h3>${elTable(els("implant-card"))}</div>
+        <div class="sub"><h3>Information for the patient</h3><p class="small" style="margin:0;font-size:13px;line-height:1.45">${els("patient-information").length} information elements, published as a versioned document with coded sections (level 1), with phrases linked to the device data (level 3). Address: ${esc(DEV.patient_site)}</p></div>`;
+    } else if (st === 2) {
+      const cls = (DD.classification || [])[0] || {};
+      M.innerHTML = `<p class="kicker">Layer 3 · Level 2</p><h2>${esc(DEV.trade)} humeral head</h2>
+        <p class="lead">${esc(DEV.desc)}. The device type is described once by the manufacturer (DeviceDefinition, UDI-DI level). Each produced lot or unit is a Device carrying the UDI-PI.</p>
+        ${chips(["DeviceDefinition", "Device", "udiCarrier"])}
+        <div class="sub"><h3>Device type · DeviceDefinition</h3>${kv([["Catalogue number", DD.partNumber || DEV.ref], ["Classification", txt(cls.type)], ["Diameter", `${DEV.size_d} mm`], ["Height", `${DEV.size_h} mm`], ["Safety", (DD.safety || []).map(txt)], ["eIFU", DEV.eifu]])}</div>
+        <div class="sub"><h3>Produced unit · Device</h3>${kv([["Lot", DEV.lot], ["Serial number", DEV.sn], ["Manufactured", DEV.mfd], ["Expiry", DEV.exp], ["UDI (HRI)", D.hri], ["GS1 Digital Link", D.digitalLink]])}</div>`;
+    } else if (st === 3) {
+      const mats = (DD.material || []).map((m) => txt(m.substance) || "");
+      const haz = (DD.material || []).map((m) => (m.extension || []).map((x) => txt(x.valueCodeableConcept)).join("")).filter(Boolean);
+      const relevant = D.elements.filter((e) => ["L19", "L27", "P02", "P10"].includes(e.code));
+      M.innerHTML = `<p class="kicker">Layer 4 · Level 2</p><h2>Material</h2>
+        <p class="lead">The alloy and its hazardous constituent are recorded once on the device type. The label symbol, the patient information on composition and the CMR statement are all derived from this.</p>
+        ${chips(["DeviceDefinition.material", "extension: substance-hazard", "allergenicIndicator"])}
+        ${kv([["Materials", mats], ["Hazard classification", haz], ["Allergenic", (DD.material || []).some((m) => m.allergenicIndicator) ? "Yes (alloy)" : ""]])}
+        ${ALLOY.map((c) => `<div class="ing" style="cursor:default"><span class="dot" style="background:${c.color}"></span><b>${c.name}</b><span class="amt">${c.note.split(" · ")[0]}</span><span class="d">${c.hazard ? '<span class="haz">CMR category 1B</span> · above 0.1 % w/w, so labelled and explained to the patient' : "Alloying element"}</span></div>`).join("")}
+        <div class="grp">Information elements that use this data</div>${elTable(relevant, (e) => e.labelValue || e.mdr)}`;
+    } else {
+      M.innerHTML = `<p class="kicker">Demonstrator · use case 1</p><h2>Implanted device</h2>
+        <div class="demo-note">Optional, not part of the common framework. It uses data held by the hospital and links the patient to the produced unit and to the revision of the patient information that applied at implantation.</div>
+        ${chips(["DeviceAssociation", "Procedure.focalDevice", "Patient", "Composition (implant card · level 1)", "Provenance", "DocumentReference"])}
+        ${kv([["Patient", patName], ["Procedure", txt(PROC.code)], ["Date", PROC.occurrenceDateTime], ["Hospital", HOSP.name], ["Association status", txt(ASSOC.status)], ["Implanted unit", `SN ${DEV.sn} · LOT ${DEV.lot}`], ["Implant card", (ICOMP.identifier || [{}])[0].value], ["Recorded", PROV.activity ? txt(PROV.activity) : ""]])}`;
+    }
+  }
+
+  // ---------- controls ----------
+  const MAX = 4, slider = $("#s");
+  let sTarget = 0, sCur = 0, playing = false, hold = 0;
+  const stop = () => { playing = false; $("#play").textContent = "▶ Play"; };
+  slider.addEventListener("input", () => { sTarget = +slider.value; stop(); });
+  document.querySelectorAll("#ticks button").forEach((b) => b.onclick = () => { sTarget = +b.dataset.v; slider.value = sTarget; stop(); });
+  $("#play").onclick = () => { playing = !playing; if (playing && sTarget >= MAX - 0.001) { sTarget = 0; sCur = 0; } hold = 0; $("#play").textContent = playing ? "❚❚ Pause" : "▶ Play"; };
+  let rotY = -0.5, rotX = 0.12, drag = null, idle = 0;
+  canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: e.clientY, ry: rotY, rx: rotX }; canvas.setPointerCapture(e.pointerId); });
+  canvas.addEventListener("pointermove", (e) => { if (!drag) return; rotY = drag.ry + (e.clientX - drag.x) * 0.008; rotX = clamp(drag.rx + (e.clientY - drag.y) * 0.005, -0.5, 0.7); idle = 0; });
+  canvas.addEventListener("pointerup", () => { drag = null; });
+  function resize() { const w = viewer.clientWidth, h = viewer.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+  new ResizeObserver(resize).observe(viewer);
+
+  // ---------- frame ----------
+  const v3 = new THREE.Vector3(), tmpE = new THREE.Euler();
+  function update(s) {
+    rig.rotation.set(rotX, rotY, 0);
+    // 0 → 1: carton opens
+    const e0 = ease(seg(s, 0.08, 0.9));
+    faces.forEach((f) => { const d = f.userData; f.position.copy(d.p0).addScaledVector(d.n, e0 * 2.6); f.rotation.set(d.r0.x + d.n.y * e0 * 0.6, d.r0.y + d.n.x * e0 * 0.5, d.r0.z + d.n.z * e0 * 0.4); f.material.opacity = 1 - seg(s, 0.35, 0.9); f.visible = f.material.opacity > 0.01; f.material.depthWrite = f.material.opacity > 0.98; });
+    const tilt = ease(seg(s, 0.45, 1.0));
+    prim.rotation.set(lerp(Math.PI / 2, 0.62, tilt), 0, 0);
+    prim.position.set(0, lerp(PRIMY0, -0.45, tilt), lerp(-0.05, 0, tilt));
+    // documents: lie in front of the tray inside the carton, then move aside
+    const dOut = ease(seg(s, 0.3, 1.0)), dGone = seg(s, 1.25, 1.55);
+    card.position.set(lerp(0.35, 1.5, dOut), lerp(BOXY - 0.2, 0.45, dOut), lerp(0.45, 0.35, dOut)); card.rotation.set(0, lerp(0, -0.35, dOut), lerp(0, 0.06, dOut));
+    leaflet.position.set(lerp(-0.3, -1.55, dOut), lerp(BOXY - 0.1, 0.35, dOut), lerp(0.42, 0.3, dOut)); leaflet.rotation.set(0, lerp(0, 0.35, dOut), lerp(0, -0.05, dOut));
+    // 1 → 2: lid peels, tray fades
+    const peel = ease(seg(s, 1.05, 1.5));
+    lidPivot.rotation.z = peel * 2.3;
+    fade(lid, 1 - seg(s, 1.45, 1.75));
+    fade(tray, 1 - seg(s, 1.5, 1.9));
+    // head: sits in the tray, then lifts out and grows
+    const inTray = new THREE.Vector3(0, -0.46, 0).applyEuler(prim.rotation).add(prim.position);
+    const lift = ease(seg(s, 1.4, 2.0));
+    const demo = ease(seg(s, 3.25, 3.8));
+    const p2 = new THREE.Vector3(0, 0.2, 0), p4 = new THREE.Vector3(-0.15, 0.55, 0);
+    headGroup.position.copy(inTray).lerp(p2, lift).lerp(p4, demo);
+    headGroup.scale.setScalar(lerp(lerp(1, 1.3, lift), 1.15, demo));
+    headGroup.rotation.set(lerp(prim.rotation.x, 0.15, lift), 0, lerp(lerp(0, 1.05, lift), 0.55, demo));
+    // 2 → 3: head turns translucent, constituents come out
+    const xr = seg(s, 2.15, 2.5) * (1 - seg(s, 3.05, 3.35));
+    headMat.opacity = 1 - 0.82 * xr; headMat.depthWrite = headMat.opacity > 0.98; ring.material.opacity = headMat.opacity;
+    const b = ease(seg(s, 2.35, 2.9)) * (1 - ease(seg(s, 3.0, 3.35)));
+    clusters.forEach((c) => {
+      const show = b > 0.01; c.g.visible = show; if (!show) return;
+      c.g.position.copy(c.target).multiplyScalar(b).add(new THREE.Vector3(0, 0.2 * (1 - b), 0));
+      c.balls.forEach((bl) => bl.position.copy(bl.userData.home).multiplyScalar(lerp(0.3, 1, b)).addScaledVector(bl.userData.seed, (1 - b) * 0.5));
+      c.m.opacity = seg(b, 0, 0.3);
+    });
+    // 3 → 4: demonstrator
+    fade(stem, demo);
+    stem.position.set(headGroup.position.x + 0.32, headGroup.position.y - 0.38, 0);
+    card.material[4].map = s > 3.2 ? cardFilled : cardBlank;
+    const cardBack = ease(seg(s, 3.4, 3.9));
+    const cardA = Math.max(1 - dGone, cardBack);
+    fade(card, cardA);
+    if (cardBack > 0) { card.position.set(lerp(2.0, 1.35, cardBack), 0.55, 0.3); card.rotation.set(0, -0.35, 0.04); card.scale.setScalar(lerp(1, 1.35, cardBack)); } else card.scale.setScalar(1);
+    fade(leaflet, 1 - dGone);
+    // camera
+    const dist = s < 1 ? lerp(8.8, 7.2, ease(s)) : s < 2 ? lerp(7.2, 6.2, ease(s - 1)) : s < 3 ? lerp(6.2, 7.0, ease(seg(s, 2.2, 2.9))) : lerp(7.0, 7.6, ease(s - 3));
+    const yc = s < 1 ? 0 : s < 2 ? lerp(0, 0.15, ease(s - 1)) : s < 3 ? 0.1 : lerp(0.1, -0.2, ease(s - 3));
+    camera.position.set(0, yc + dist * 0.28, dist); camera.lookAt(0, yc, 0);
+    shadow.material.opacity = 1 - 0.6 * seg(s, 1.6, 2) + 0.4 * demo;
+    // labels
+    const Wv = viewer.clientWidth, Hv = viewer.clientHeight;
+    labels.forEach((l) => {
+      const al = clamp(l.vis(s), 0, 1);
+      if (al < 0.02) { l.el.style.opacity = 0; return; }
+      l.obj.updateWorldMatrix(true, false);
+      v3.copy(l.offset).applyMatrix4(l.obj.matrixWorld).project(camera);
+      l.el.style.opacity = al; l.el.style.left = ((v3.x + 1) / 2 * Wv) + "px"; l.el.style.top = ((1 - v3.y) / 2 * Hv) + "px";
+    });
+  }
+  function frame() {
+    if (playing) {
+      if (hold > 0) hold--;
+      else { const before = sTarget; sTarget = Math.min(MAX, sTarget + 0.0065); if (Math.floor(before) !== Math.floor(sTarget)) hold = 70; if (sTarget >= MAX) stop(); }
+      slider.value = sTarget;
+    }
+    sCur += (sTarget - sCur) * 0.12;
+    if (Math.abs(sTarget - sCur) < 0.0005) sCur = sTarget;
+    if (!drag) { idle++; if (idle > 120) rotY += 0.0018; }
+    update(sCur);
+    renderMeta(false);
+    renderer.render(scene, camera);
+    requestAnimationFrame(frame);
+  }
+  // test hook: render a given position without animation
+  window.__mtlLayers = { show(s) { sTarget = sCur = s; slider.value = s; update(s); renderMeta(true); renderer.render(scene, camera); } };
+  const start = parseFloat((location.hash.match(/s=([\d.]+)/) || [])[1]);
+  if (!isNaN(start)) { sTarget = sCur = clamp(start, 0, MAX); slider.value = sTarget; }
+  resize();
+  renderMeta(true);
+  requestAnimationFrame(frame);
+})();
+
+</script>
+</body>
+</html>

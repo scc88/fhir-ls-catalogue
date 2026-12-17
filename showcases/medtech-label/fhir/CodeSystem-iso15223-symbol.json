@@ -1,0 +1,87 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "iso15223-symbol",
+  "url": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+  "version": "0.1.0",
+  "name": "Iso15223Symbol",
+  "title": "ISO 15223-1 Symbol Reference (placeholder)",
+  "status": "draft",
+  "experimental": true,
+  "description": "Placeholder codes for ISO 15223-1:2021 symbols, keyed by clause number, until an agreed code system exists.",
+  "caseSensitive": true,
+  "content": "fragment",
+  "concept": [
+    {
+      "code": "5.1.1",
+      "display": "Manufacturer"
+    },
+    {
+      "code": "5.1.2",
+      "display": "Authorized representative in the European Community"
+    },
+    {
+      "code": "5.1.4",
+      "display": "Use-by date"
+    },
+    {
+      "code": "5.1.5",
+      "display": "Batch code"
+    },
+    {
+      "code": "5.1.6",
+      "display": "Catalogue number"
+    },
+    {
+      "code": "5.1.7",
+      "display": "Serial number"
+    },
+    {
+      "code": "5.2.4",
+      "display": "Sterilized using irradiation"
+    },
+    {
+      "code": "5.2.6",
+      "display": "Do not resterilize"
+    },
+    {
+      "code": "5.2.8",
+      "display": "Do not use if package is damaged"
+    },
+    {
+      "code": "5.2.12",
+      "display": "Single sterile barrier system"
+    },
+    {
+      "code": "5.3.4",
+      "display": "Keep dry"
+    },
+    {
+      "code": "5.3.6",
+      "display": "Upper limit of temperature"
+    },
+    {
+      "code": "5.4.2",
+      "display": "Do not re-use"
+    },
+    {
+      "code": "5.4.3",
+      "display": "Consult instructions for use or consult electronic instructions for use"
+    },
+    {
+      "code": "5.4.4",
+      "display": "Caution"
+    },
+    {
+      "code": "5.4.10",
+      "display": "Contains hazardous substances"
+    },
+    {
+      "code": "5.7.7",
+      "display": "Medical device"
+    },
+    {
+      "code": "5.7.10",
+      "display": "Unique device identifier"
+    }
+  ]
+}

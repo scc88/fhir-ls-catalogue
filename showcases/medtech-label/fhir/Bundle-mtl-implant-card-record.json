@@ -1,0 +1,757 @@
+{
+  "resourceType": "Bundle",
+  "id": "mtl-implant-card-record",
+  "meta": {
+    "security": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+        "code": "HTEST",
+        "display": "test health data"
+      }
+    ],
+    "profile": [
+      "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Bundle-implant-card-record"
+    ]
+  },
+  "type": "document",
+  "identifier": {
+    "system": "https://id.globalmed.example/implant-card",
+    "value": "IC-GM0004521"
+  },
+  "timestamp": "2027-02-03T14:20:00+01:00",
+  "entry": [
+    {
+      "fullUrl": "https://fhir.example-hospital.no/Composition/implant-card-gm0004521",
+      "resource": {
+        "resourceType": "Composition",
+        "id": "implant-card-gm0004521",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Composition-implant-card"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://id.globalmed.example/implant-card",
+            "value": "IC-GM0004521"
+          }
+        ],
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-labeling-document-type",
+              "code": "implant-card",
+              "display": "Implant Card Information"
+            }
+          ]
+        },
+        "subject": [
+          {
+            "reference": "Patient/kari-nordmann"
+          }
+        ],
+        "date": "2027-02-03",
+        "author": [
+          {
+            "reference": "Organization/example-hospital"
+          }
+        ],
+        "title": "Implant card - Ultra Implantable humeral head",
+        "language": "en",
+        "section": [
+          {
+            "title": "Device name and device type",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "C01",
+                  "display": "Device name and device type"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "c01-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "https://fhir.globalmed.example/DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "deviceName.where(type = 'registered-name').name"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "c01-2"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "https://fhir.globalmed.example/DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "classification.first().type"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"c01-1\">Ultra Implantable</span> humeral head - shoulder joint replacement (<span id=\"c01-2\">MD</span>)</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "https://fhir.globalmed.example/DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Catalogue / model number",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "C03",
+                  "display": "Catalogue / model number"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "c03-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "https://fhir.globalmed.example/DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "partNumber"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>REF <span id=\"c03-1\">UI-HH-4617</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "https://fhir.globalmed.example/DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "UDI: human-readable DI and PI, with UDI symbol",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "C04",
+                  "display": "UDI: human-readable DI and PI, with UDI symbol"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "c04-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Device/implant-gm0004521"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "udiCarrier.carrierHRF"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>UDI <span id=\"c04-1\">(01)01234567891019(17)310526(10)123456789(21)GM0004521</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Device/implant-gm0004521"
+              }
+            ]
+          },
+          {
+            "title": "Lot or serial number",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "C06",
+                  "display": "Lot or serial number"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "c06-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Device/implant-gm0004521"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "lotNumber"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "c06-2"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Device/implant-gm0004521"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "serialNumber"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>LOT <span id=\"c06-1\">123456789</span> · SN <span id=\"c06-2\">GM0004521</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Device/implant-gm0004521"
+              }
+            ]
+          },
+          {
+            "title": "Manufacturer name, address and website",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "C07",
+                  "display": "Manufacturer name, address and website"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>GlobalMed, 123 Technology Dr, Somewhere, US 00000 · www.globalmed.example</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "https://fhir.globalmed.example/Organization/globalmed"
+              }
+            ]
+          },
+          {
+            "title": "Website for patient information",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "C08",
+                  "display": "Website for patient information"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>https://www.globalmed.example/implant</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DocumentReference/pil-at-implantation"
+              }
+            ]
+          },
+          {
+            "title": "Patient name or patient ID",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "C09",
+                  "display": "Patient name or patient ID"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "c09-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Patient/kari-nordmann"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "name"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"c09-1\">Kari Nordmann</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Patient/kari-nordmann"
+              }
+            ]
+          },
+          {
+            "title": "Date of implantation",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "C10",
+                  "display": "Date of implantation"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "c10-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Procedure/tsa-2027-02-03"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "occurrence"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"c10-1\">2027-02-03</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Procedure/tsa-2027-02-03"
+              },
+              {
+                "reference": "DeviceAssociation/assoc-gm0004521"
+              }
+            ]
+          },
+          {
+            "title": "Healthcare institution / provider that implanted",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "C11",
+                  "display": "Healthcare institution / provider that implanted"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "c11-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Organization/example-hospital"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "name"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"c11-1\">Example University Hospital, Orthopaedic Department</span>, Oslo</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Organization/example-hospital"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.example-hospital.no/Patient/kari-nordmann",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "kari-nordmann",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ]
+        },
+        "identifier": [
+          {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.1",
+            "value": "13116900216",
+            "use": "official"
+          }
+        ],
+        "name": [
+          {
+            "family": "Nordmann",
+            "given": [
+              "Kari"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1969-11-13"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.example-hospital.no/Device/implant-gm0004521",
+      "resource": {
+        "resourceType": "Device",
+        "id": "implant-gm0004521",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Device-device-elabel"
+          ]
+        },
+        "status": "active",
+        "definition": {
+          "reference": {
+            "reference": "https://fhir.globalmed.example/DeviceDefinition/ultra-implantable-hh-4617"
+          }
+        },
+        "udiCarrier": [
+          {
+            "deviceIdentifier": "01234567891019",
+            "issuer": "http://hl7.org/fhir/NamingSystem/gs1-di",
+            "jurisdiction": "http://hl7.org/fhir/NamingSystem/eu-ec-udi",
+            "carrierHRF": "(01)01234567891019(17)310526(10)123456789(21)GM0004521",
+            "carrierAIDC": "MDEwMTIzNDU2Nzg5MTAxOTE3MzEwNTI2MTAxMjM0NTY3ODkdMjFHTTAwMDQ1MjE=",
+            "entryType": "barcode"
+          }
+        ],
+        "expirationDate": "2031-05-26",
+        "lotNumber": "123456789",
+        "serialNumber": "GM0004521",
+        "name": [
+          {
+            "value": "Ultra Implantable Humeral Head 46 x 17 mm, CoCr",
+            "type": "user-friendly-name"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.example-hospital.no/DeviceAssociation/assoc-gm0004521",
+      "resource": {
+        "resourceType": "DeviceAssociation",
+        "id": "assoc-gm0004521",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/DeviceAssociation-implant"
+          ]
+        },
+        "device": {
+          "reference": "Device/implant-gm0004521"
+        },
+        "status": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/deviceassociation-status",
+              "code": "implanted",
+              "display": "Implanted"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/kari-nordmann"
+        },
+        "bodyStructure": {
+          "reference": "#rs"
+        },
+        "period": {
+          "start": "2027-02-03"
+        },
+        "contained": [
+          {
+            "resourceType": "BodyStructure",
+            "id": "rs",
+            "includedStructure": [
+              {
+                "structure": {
+                  "text": "Right shoulder joint, proximal humerus"
+                },
+                "laterality": {
+                  "text": "right"
+                }
+              }
+            ],
+            "patient": {
+              "reference": "Patient/kari-nordmann"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.example-hospital.no/Procedure/tsa-2027-02-03",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "tsa-2027-02-03",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Procedure-implantation"
+          ]
+        },
+        "status": "completed",
+        "code": {
+          "text": "Anatomic total shoulder arthroplasty, right"
+        },
+        "subject": {
+          "reference": "Patient/kari-nordmann"
+        },
+        "occurrenceDateTime": "2027-02-03",
+        "performer": [
+          {
+            "actor": {
+              "reference": "Organization/example-hospital"
+            }
+          }
+        ],
+        "bodySite": [
+          {
+            "text": "Right shoulder"
+          }
+        ],
+        "focalDevice": [
+          {
+            "action": {
+              "text": "Implanted"
+            },
+            "manipulated": {
+              "reference": "Device/implant-gm0004521"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.example-hospital.no/Organization/example-hospital",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "example-hospital",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Organization-device-elabel"
+          ]
+        },
+        "active": true,
+        "name": "Example University Hospital, Orthopaedic Department",
+        "contact": [
+          {
+            "address": {
+              "city": "Oslo",
+              "country": "NO"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.example-hospital.no/DocumentReference/pil-at-implantation",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "pil-at-implantation",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ]
+        },
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-labeling-document-type",
+              "code": "patient-information",
+              "display": "Patient Information"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/kari-nordmann"
+        },
+        "description": "Information for patients as applicable at implantation (revision 1). The persistent identifier resolves to the current revision.",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/fhir+json",
+              "url": "https://fhir.globalmed.example/Bundle/mtl-patient-information-r1",
+              "title": "Ultra Implantable Humeral Head - information for patients, revision 1"
+            }
+          }
+        ],
+        "identifier": [
+          {
+            "system": "https://www.globalmed.example/labelling",
+            "value": "PI-UI-HH"
+          }
+        ],
+        "version": "1"
+      }
+    },
+    {
+      "fullUrl": "https://fhir.example-hospital.no/Provenance/prov-implant-card",
+      "resource": {
+        "resourceType": "Provenance",
+        "id": "prov-implant-card",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ]
+        },
+        "target": [
+          {
+            "reference": "Composition/implant-card-gm0004521"
+          },
+          {
+            "reference": "Device/implant-gm0004521"
+          },
+          {
+            "reference": "DeviceAssociation/assoc-gm0004521"
+          },
+          {
+            "reference": "Procedure/tsa-2027-02-03"
+          }
+        ],
+        "recorded": "2027-02-03T14:20:00+01:00",
+        "activity": {
+          "text": "Implant card completed at implantation (UDI scanned from the carton label)"
+        },
+        "agent": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/provenance-participant-type",
+                  "code": "author",
+                  "display": "Author"
+                }
+              ]
+            },
+            "who": {
+              "reference": "Organization/example-hospital"
+            }
+          }
+        ],
+        "entity": [
+          {
+            "role": "source",
+            "what": {
+              "reference": "https://fhir.globalmed.example/DeviceDefinition/ultra-implantable-hh-4617"
+            }
+          },
+          {
+            "role": "source",
+            "what": {
+              "display": "UDI scanned: (01)01234567891019(17)310526(10)123456789(21)GM0004521"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

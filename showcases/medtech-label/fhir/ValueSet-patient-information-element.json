@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "patient-information-element",
+  "url": "http://hl7.org/fhir/uv/med-tech-label/ValueSet/patient-information-element",
+  "version": "0.1.0",
+  "name": "PatientInformationElement",
+  "title": "Patient Information Element",
+  "status": "draft",
+  "experimental": true,
+  "description": "Information elements of the Information supplied to the patient (Art. 18(1)(b)-(d)) for a sterile, implantable device that is not exempt under MDR Art. 18(3). Filtered from the master matrix.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+        "filter": [
+          {
+            "property": "artefact",
+            "op": "=",
+            "value": "patient-information"
+          }
+        ]
+      }
+    ]
+  }
+}

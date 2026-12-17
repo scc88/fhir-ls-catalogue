@@ -1,0 +1,855 @@
+{
+  "resourceType": "Bundle",
+  "id": "mtl-patient-information-r2",
+  "meta": {
+    "security": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+        "code": "HTEST",
+        "display": "test health data"
+      }
+    ],
+    "profile": [
+      "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Bundle-device-elabel"
+    ]
+  },
+  "type": "document",
+  "timestamp": "2027-09-15T08:00:00Z",
+  "entry": [
+    {
+      "fullUrl": "https://fhir.globalmed.example/Composition/pil-ultra-implantable-hh-r2",
+      "resource": {
+        "resourceType": "Composition",
+        "id": "pil-ultra-implantable-hh-r2",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Composition-patient-information"
+          ]
+        },
+        "url": "https://fhir.globalmed.example/Composition/pil-ultra-implantable-hh",
+        "identifier": [
+          {
+            "system": "https://www.globalmed.example/labelling",
+            "value": "PI-UI-HH"
+          }
+        ],
+        "version": "2",
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-labeling-document-type",
+              "code": "patient-information",
+              "display": "Patient Information"
+            }
+          ]
+        },
+        "subject": [
+          {
+            "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+          }
+        ],
+        "date": "2027-09-15",
+        "author": [
+          {
+            "reference": "Organization/globalmed"
+          }
+        ],
+        "title": "Ultra Implantable Humeral Head - information for patients",
+        "language": "en",
+        "section": [
+          {
+            "title": "Intended purpose",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P01",
+                  "display": "Intended purpose"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>The Ultra Implantable humeral head replaces the ball at the top of your upper arm bone as part of a total shoulder replacement. It is used together with a humeral stem and a glenoid component.</p></div>"
+            }
+          },
+          {
+            "title": "Qualitative and quantitative material composition",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P02",
+                  "display": "Qualitative and quantitative material composition"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "p02-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "material.where(allergenicIndicator = true).substance"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>The humeral head is made of a <span id=\"p02-1\">cobalt-chromium-molybdenum alloy (ISO 5832-12)</span>:</p><table><tr><th>Element</th><th>Proportion</th></tr><tr><td>Cobalt</td><td>balance (about 64-69 %)</td></tr><tr><td>Chromium</td><td>26-30 %</td></tr><tr><td>Molybdenum</td><td>5-7 %</td></tr></table></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Indications and contraindications",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P03",
+                  "display": "Indications and contraindications"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "p03-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "guideline.contraindication.where(text.contains('allergy'))"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Used for</b> severe shoulder pain or loss of function caused by osteoarthritis, rheumatoid arthritis or arthritis after an injury.</p><p><b>Not used</b> if you have an active infection, a torn rotator cuff that cannot be repaired, or a <span id=\"p03-1\">known allergy to cobalt, chromium or molybdenum</span>.</p></div>"
+            }
+          },
+          {
+            "title": "Clinical benefit",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P04",
+                  "display": "Clinical benefit"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Most patients have less pain and can move their shoulder better after surgery.</p></div>"
+            }
+          },
+          {
+            "title": "Performance characteristics",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P05",
+                  "display": "Performance characteristics"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>The head is polished to a smooth surface so that it moves against the glenoid component with low friction and wear.</p></div>"
+            }
+          },
+          {
+            "title": "Warnings, precautions and measures to be taken by the patient",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P06",
+                  "display": "Warnings, precautions and measures to be taken by the patient"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Tell any doctor, dentist or radiographer that you have a shoulder implant and show them your implant card. Avoid lifting heavy loads and contact sports unless your surgeon allows them.</p></div>"
+            }
+          },
+          {
+            "title": "Interference with reasonably foreseeable external influences, including MRI",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P07",
+                  "display": "Interference with reasonably foreseeable external influences, including MRI"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "p07-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "safety.where(text.startsWith('MR'))"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b><span id=\"p07-1\">MR Conditional.</span></b> A patient with this implant can be scanned safely in an MR system under these conditions:</p><ul><li>Static magnetic field of 1.5 T or 3 T</li><li>Maximum spatial field gradient 19 T/m</li><li>Maximum whole-body averaged SAR 1 W/kg at 3 T, 2 W/kg at 1.5 T, for 15 minutes of continuous scanning</li></ul><p>New testing with the complete shoulder system lowered the limits for 3 T scanning.</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Expected lifetime and necessary follow-up",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P08",
+                  "display": "Expected lifetime and necessary follow-up"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Shoulder implants usually last many years. See your surgeon for follow-up as agreed, and sooner if you have new pain, swelling or loss of movement.</p></div>"
+            }
+          },
+          {
+            "title": "Residual risks and side-effects",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P09",
+                  "display": "Residual risks and side-effects"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Possible complications include infection, loosening, dislocation, wear, nerve injury and reaction to metal particles.</p></div>"
+            }
+          },
+          {
+            "title": "CMR or endocrine-disrupting substances",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P10",
+                  "display": "CMR or endocrine-disrupting substances"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "p10-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "material.where(extension('http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/substance-hazard').exists()).substance"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "p10-2"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "material.where(extension('http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/substance-hazard').exists()).extension('http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/substance-hazard').value"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>The alloy contains <b>cobalt</b> (<span id=\"p10-1\">CAS 7440-48-4</span>), classified as carcinogenic and toxic for reproduction (<span id=\"p10-2\">category 1B</span>), at more than 0.1 % by weight. The benefit-risk assessment found the use justified; the amount released from the polished surface is very low.</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Serious incident reporting",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P11",
+                  "display": "Serious incident reporting"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>If you think the implant has caused a serious incident, tell your doctor and report it to GlobalMed and to your national competent authority.</p></div>"
+            }
+          },
+          {
+            "title": "Implant models covered by this information",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "P12",
+                  "display": "Implant models covered by this information"
+                }
+              ]
+            },
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>This information covers Ultra Implantable humeral heads in all sizes (REF UI-HH-xxxx).</p></div>"
+            }
+          }
+        ],
+        "relatesTo": [
+          {
+            "type": "replaces",
+            "resourceReference": {
+              "reference": "https://fhir.globalmed.example/Composition/pil-ultra-implantable-hh-r1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.globalmed.example/DeviceDefinition/ultra-implantable-hh-4617",
+      "resource": {
+        "resourceType": "DeviceDefinition",
+        "id": "ultra-implantable-hh-4617",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/DeviceDefinition-device-elabel"
+          ]
+        },
+        "description": "Humeral head, cobalt-chromium, for anatomic total shoulder arthroplasty. Size 46 mm x 17 mm.",
+        "identifier": [
+          {
+            "system": "https://www.globalmed.example/catalogue",
+            "value": "UI-HH-4617"
+          }
+        ],
+        "udiDeviceIdentifier": [
+          {
+            "deviceIdentifier": "01234567891019",
+            "issuer": "http://hl7.org/fhir/NamingSystem/gs1-di",
+            "jurisdiction": "http://hl7.org/fhir/NamingSystem/eu-ec-udi"
+          }
+        ],
+        "regulatoryIdentifier": [
+          {
+            "type": "basic",
+            "deviceIdentifier": "0123456789UIHHCC",
+            "issuer": "http://hl7.org/fhir/NamingSystem/gs1-di",
+            "jurisdiction": "http://hl7.org/fhir/NamingSystem/eu-ec-udi"
+          }
+        ],
+        "partNumber": "UI-HH-4617",
+        "manufacturer": {
+          "reference": "Organization/globalmed"
+        },
+        "deviceName": [
+          {
+            "name": "Ultra Implantable",
+            "type": "registered-name"
+          },
+          {
+            "name": "Ultra Implantable Humeral Head 46 x 17 mm, CoCr",
+            "type": "user-friendly-name"
+          }
+        ],
+        "modelNumber": "UI-HH",
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/authorised-representative",
+            "valueReference": {
+              "reference": "Organization/meddevfront"
+            }
+          },
+          {
+            "url": "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/implant-card-required",
+            "valueBoolean": true
+          }
+        ],
+        "classification": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-regulatory-class",
+                  "code": "eu-mdr-III",
+                  "display": "EU MDR Class III"
+                }
+              ],
+              "text": "Medical device, EU MDR class III (shoulder joint replacement, Annex VIII Rule 8)"
+            }
+          },
+          {
+            "type": {
+              "text": "EMDN: to be confirmed (shoulder prosthesis, humeral head)"
+            }
+          }
+        ],
+        "conformsTo": [
+          {
+            "specification": {
+              "text": "ISO 20417:2021"
+            }
+          },
+          {
+            "specification": {
+              "text": "EN ISO 15223-1:2021"
+            }
+          },
+          {
+            "specification": {
+              "text": "EN ISO 14630:2024"
+            }
+          },
+          {
+            "specification": {
+              "text": "ASTM F2503"
+            }
+          }
+        ],
+        "packaging": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                  "code": "5.2.12",
+                  "display": "Single sterile barrier system"
+                }
+              ],
+              "text": "Single sterile barrier system in a carton"
+            },
+            "count": 1,
+            "udiDeviceIdentifier": [
+              {
+                "deviceIdentifier": "01234567891019",
+                "issuer": "http://hl7.org/fhir/NamingSystem/gs1-di",
+                "jurisdiction": "http://hl7.org/fhir/NamingSystem/eu-ec-udi"
+              }
+            ]
+          }
+        ],
+        "safety": [
+          {
+            "text": "MR Conditional (ASTM F2503)"
+          },
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                "code": "5.4.2",
+                "display": "Do not re-use"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                "code": "5.2.6",
+                "display": "Do not resterilize"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                "code": "5.2.8",
+                "display": "Do not use if package is damaged"
+              }
+            ]
+          }
+        ],
+        "shelfLifeStorage": [
+          {
+            "type": {
+              "text": "Shelf life of the device in its sterile barrier system"
+            },
+            "periodDuration": {
+              "value": 5,
+              "unit": "years",
+              "system": "http://unitsofmeasure.org",
+              "code": "a"
+            },
+            "specialPrecautionsForStorage": [
+              {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                    "code": "5.3.6",
+                    "display": "Upper limit of temperature"
+                  }
+                ],
+                "text": "Upper temperature limit 45 °C"
+              },
+              {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                    "code": "5.3.4",
+                    "display": "Keep dry"
+                  }
+                ],
+                "text": "Keep dry"
+              }
+            ]
+          }
+        ],
+        "languageCode": [
+          {
+            "coding": [
+              {
+                "system": "urn:ietf:bcp:47",
+                "code": "en",
+                "display": "English"
+              }
+            ]
+          }
+        ],
+        "property": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-property-type",
+                  "code": "diameter",
+                  "display": "Head diameter"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 46,
+              "unit": "mm",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm"
+            }
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-property-type",
+                  "code": "height",
+                  "display": "Head height"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 17,
+              "unit": "mm",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm"
+            }
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-property-type",
+                  "code": "sterilization",
+                  "display": "Sterilization method"
+                }
+              ]
+            },
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                  "code": "5.2.4",
+                  "display": "Sterilized using irradiation"
+                }
+              ]
+            }
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-property-type",
+                  "code": "rx",
+                  "display": "Prescription status (US)"
+                }
+              ]
+            },
+            "valueCodeableConcept": {
+              "text": "Rx only - 21 CFR 801.109(b)(1)"
+            }
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-property-type",
+                  "code": "origin",
+                  "display": "Country of origin"
+                }
+              ]
+            },
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "system": "urn:iso:std:iso:3166",
+                  "code": "US",
+                  "display": "United States of America"
+                }
+              ]
+            }
+          }
+        ],
+        "material": [
+          {
+            "substance": {
+              "text": "Cobalt-chromium-molybdenum alloy (ISO 5832-12): Co balance, Cr 26-30 %, Mo 5-7 %"
+            },
+            "allergenicIndicator": true
+          },
+          {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/substance-hazard",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/substance-hazard-class",
+                      "code": "cmr-1b",
+                      "display": "CMR category 1B"
+                    }
+                  ],
+                  "text": "Cobalt: Carc. 1B, Repr. 1B, present above 0.1 % w/w"
+                }
+              }
+            ],
+            "substance": {
+              "text": "Cobalt (CAS 7440-48-4, EC 231-158-0)"
+            },
+            "alternate": false
+          }
+        ],
+        "guideline": {
+          "intendedUse": "Replacement of the articular surface of the humeral head in anatomic total shoulder arthroplasty, in combination with a GlobalMed humeral stem and glenoid component.",
+          "indication": [
+            {
+              "text": "Severe pain or disability of the shoulder joint due to osteoarthritis, rheumatoid arthritis or post-traumatic arthritis"
+            }
+          ],
+          "contraindication": [
+            {
+              "text": "Active infection"
+            },
+            {
+              "text": "Deficient rotator cuff"
+            },
+            {
+              "text": "Known allergy to cobalt, chromium or molybdenum"
+            }
+          ],
+          "warning": [
+            {
+              "text": "Single use. Do not resterilize. Do not use if the sterile barrier is damaged."
+            }
+          ],
+          "relatedArtifact": [
+            {
+              "type": "documentation",
+              "label": "eIFU",
+              "display": "Electronic instructions for use",
+              "document": {
+                "url": "https://www.globalmed.example/eifu",
+                "contentType": "text/html"
+              }
+            },
+            {
+              "type": "documentation",
+              "label": "patient-information",
+              "display": "Information for patients (Art. 18)",
+              "document": {
+                "url": "https://www.globalmed.example/implant",
+                "contentType": "text/html"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://fhir.globalmed.example/Organization/globalmed",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "globalmed",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Organization-device-elabel"
+          ]
+        },
+        "active": true,
+        "type": [
+          {
+            "text": "Manufacturer"
+          }
+        ],
+        "name": "GlobalMed",
+        "contact": [
+          {
+            "address": {
+              "line": [
+                "123 Technology Dr"
+              ],
+              "city": "Somewhere",
+              "postalCode": "00000",
+              "country": "US"
+            },
+            "telecom": [
+              {
+                "system": "phone",
+                "value": "800.555.1234",
+                "use": "work"
+              },
+              {
+                "system": "url",
+                "value": "https://www.globalmed.example"
+              }
+            ]
+          }
+        ],
+        "identifier": [
+          {
+            "system": "https://ec.europa.eu/tools/eudamed/srn",
+            "value": "US-MF-000099999"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.globalmed.example/Organization/meddevfront",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "meddevfront",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Organization-device-elabel"
+          ]
+        },
+        "active": true,
+        "type": [
+          {
+            "text": "EU authorised representative"
+          }
+        ],
+        "name": "MedDevFront",
+        "contact": [
+          {
+            "address": {
+              "line": [
+                "Somewhere Europe"
+              ],
+              "postalCode": "9070 A1",
+              "city": "Brussels",
+              "country": "BE"
+            }
+          }
+        ],
+        "identifier": [
+          {
+            "system": "https://ec.europa.eu/tools/eudamed/srn",
+            "value": "BE-AR-000099999"
+          }
+        ]
+      }
+    }
+  ],
+  "identifier": {
+    "system": "https://www.globalmed.example/labelling",
+    "value": "PI-UI-HH-r2"
+  }
+}

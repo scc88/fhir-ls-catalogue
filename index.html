@@ -421,7 +421,7 @@
 
     .standards-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 16px;
     }
     @media (max-width: 1100px) { .standards-grid { grid-template-columns: repeat(2, 1fr); } }
@@ -463,6 +463,8 @@
 
     .card-epi .card-accent { background: linear-gradient(90deg, #0052CC, #2684FF); }
     .card-epi .card-badge { color: var(--color-epi); background: var(--color-epi-bg); }
+    .card-mtl .card-accent { background: linear-gradient(90deg, #0A7D8C, #2BB3C0); }
+    .card-mtl .card-badge { color: #0A7D8C; background: rgba(10,125,140,0.07); }
     .card-pqi .card-accent { background: linear-gradient(90deg, #00875A, #36B37E); }
     .card-pqi .card-badge { color: var(--color-pqi); background: var(--color-pqi-bg); }
     .card-apix .card-accent { background: linear-gradient(90deg, #6554C0, #8777D9); }
@@ -624,6 +626,7 @@
             <a href="#" class="nav-link">FHIR Standards and Showcases <span class="chevron">▾</span></a>
             <ul class="dropdown">
               <li><a href="standard-epi.html">ePI — Labelling</a></li>
+              <li><a href="standard-medtech-label.html">MedTech Label — Device Labelling</a></li>
               <li><a href="standard-pqi.html">PQI — CMC Quality</a></li>
               <li><a href="standard-rwi.html">RWI — Regulatory Workflow</a></li>
               <li><a href="standard-rtq.html">RTQ — Regulatory Questions</a></li>
@@ -807,6 +810,22 @@
             <div class="card-arrow">→</div>
           </a>
 
+          <a href="standard-medtech-label.html" class="standard-card card-mtl">
+            <div class="card-accent"></div>
+            <div class="card-header">
+              <span class="card-badge">MTL</span>
+              <span class="card-version">v0.1.0-draft</span>
+            </div>
+            <div class="card-icon">🩺</div>
+            <h3>MedTech Labelling</h3>
+            <p>Digital labelling for medical devices and IVDs: label, IFU, implant card and patient information as data, linked by UDI.</p>
+            <div class="card-meta">
+              <span class="meta-item">Use case 1: implants</span>
+              <span class="status-pill status-proposed">Proposed</span>
+            </div>
+            <div class="card-arrow">→</div>
+          </a>
+
           <a href="standard-pqi.html" class="standard-card card-pqi">
             <div class="card-accent"></div>
             <div class="card-header">
@@ -878,6 +897,7 @@
           <h5>Standards</h5>
           <ul>
             <li><a href="standard-epi.html">ePI — Labelling</a></li>
+            <li><a href="standard-medtech-label.html">MedTech Label — Device Labelling</a></li>
             <li><a href="standard-pqi.html">PQI — CMC Quality</a></li>
             <li><a href="standard-rwi.html">RWI (formerly APIX) — Regulatory Workflow</a></li>
             <li><a href="standard-rtq.html">RTQ — Questions</a></li>

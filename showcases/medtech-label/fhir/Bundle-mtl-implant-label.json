@@ -1,0 +1,1985 @@
+{
+  "resourceType": "Bundle",
+  "id": "mtl-implant-label",
+  "meta": {
+    "security": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+        "code": "HTEST",
+        "display": "test health data"
+      }
+    ],
+    "profile": [
+      "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Bundle-device-elabel"
+    ]
+  },
+  "type": "document",
+  "timestamp": "2026-05-26T08:00:00Z",
+  "entry": [
+    {
+      "fullUrl": "https://fhir.globalmed.example/Composition/label-ultra-implantable-hh-4617",
+      "resource": {
+        "resourceType": "Composition",
+        "id": "label-ultra-implantable-hh-4617",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Composition-label"
+          ]
+        },
+        "contained": [
+          {
+            "resourceType": "Binary",
+            "id": "udi-carrier",
+            "contentType": "image/svg+xml",
+            "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDggMTA4IiB3aWR0aD0iMTA4IiBoZWlnaHQ9IjEwOCI+PHRpdGxlPlVESSBjYXJyaWVyIChzY2hlbWF0aWMgR1MxIERhdGFNYXRyaXgsIG5vdCBzY2FubmFibGUpPC90aXRsZT48cmVjdCB3aWR0aD0iMTA4IiBoZWlnaHQ9IjEwOCIgZmlsbD0iI2ZmZiIvPjxnIGZpbGw9IiMwMDAiPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIxMiIgeT0iMCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjI0IiB5PSIwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMzYiIHk9IjAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI0OCIgeT0iMCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjYwIiB5PSIwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNzIiIHk9IjAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI4NCIgeT0iMCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9Ijk2IiB5PSIwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTAyIiB5PSIwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMCIgeT0iNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjEyIiB5PSI2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTgiIHk9IjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIzNiIgeT0iNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjQyIiB5PSI2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNDgiIHk9IjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI1NCIgeT0iNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjYwIiB5PSI2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNjYiIHk9IjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI4NCIgeT0iNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjAiIHk9IjEyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTIiIHk9IjEyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTgiIHk9IjEyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMjQiIHk9IjEyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMzAiIHk9IjEyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNDgiIHk9IjEyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNzIiIHk9IjEyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iOTYiIHk9IjEyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTAyIiB5PSIxMiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjAiIHk9IjE4IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNDIiIHk9IjE4IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNDgiIHk9IjE4IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNjAiIHk9IjE4IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNzIiIHk9IjE4IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNzgiIHk9IjE4IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iODQiIHk9IjE4IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMCIgeT0iMjQiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIxMiIgeT0iMjQiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIyNCIgeT0iMjQiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI0OCIgeT0iMjQiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI1NCIgeT0iMjQiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI2NiIgeT0iMjQiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI5NiIgeT0iMjQiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIxMDIiIHk9IjI0IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMCIgeT0iMzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIxOCIgeT0iMzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIzMCIgeT0iMzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIzNiIgeT0iMzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI0MiIgeT0iMzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI0OCIgeT0iMzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI1NCIgeT0iMzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI2MCIgeT0iMzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI5NiIgeT0iMzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIwIiB5PSIzNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjEyIiB5PSIzNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjI0IiB5PSIzNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjQyIiB5PSIzNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjY2IiB5PSIzNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjcyIiB5PSIzNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9Ijc4IiB5PSIzNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjkwIiB5PSIzNiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjEwMiIgeT0iMzYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIwIiB5PSI0MiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjYiIHk9IjQyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMzAiIHk9IjQyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNDIiIHk9IjQyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNDgiIHk9IjQyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNTQiIHk9IjQyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNzgiIHk9IjQyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iOTAiIHk9IjQyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iOTYiIHk9IjQyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMCIgeT0iNDgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI2IiB5PSI0OCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjEyIiB5PSI0OCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjE4IiB5PSI0OCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjI0IiB5PSI0OCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjQyIiB5PSI0OCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjQ4IiB5PSI0OCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjcyIiB5PSI0OCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9Ijc4IiB5PSI0OCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjkwIiB5PSI0OCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9Ijk2IiB5PSI0OCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjEwMiIgeT0iNDgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIwIiB5PSI1NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjI0IiB5PSI1NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjMwIiB5PSI1NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjM2IiB5PSI1NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjQyIiB5PSI1NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjQ4IiB5PSI1NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjYwIiB5PSI1NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9Ijc4IiB5PSI1NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9Ijg0IiB5PSI1NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjkwIiB5PSI1NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjAiIHk9IjYwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTIiIHk9IjYwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTgiIHk9IjYwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMjQiIHk9IjYwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMzYiIHk9IjYwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNDgiIHk9IjYwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNjYiIHk9IjYwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNzgiIHk9IjYwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iOTYiIHk9IjYwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTAyIiB5PSI2MCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjAiIHk9IjY2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNiIgeT0iNjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIxMiIgeT0iNjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIxOCIgeT0iNjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIyNCIgeT0iNjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIzMCIgeT0iNjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIzNiIgeT0iNjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI0OCIgeT0iNjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI1NCIgeT0iNjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI2MCIgeT0iNjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI2NiIgeT0iNjYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIwIiB5PSI3MiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjYiIHk9IjcyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMzAiIHk9IjcyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNDgiIHk9IjcyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNjAiIHk9IjcyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNjYiIHk9IjcyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iOTYiIHk9IjcyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTAyIiB5PSI3MiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjAiIHk9Ijc4IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNiIgeT0iNzgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIzMCIgeT0iNzgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI1NCIgeT0iNzgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI2MCIgeT0iNzgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI3MiIgeT0iNzgiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIwIiB5PSI4NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjE4IiB5PSI4NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjI0IiB5PSI4NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjMwIiB5PSI4NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjQyIiB5PSI4NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjQ4IiB5PSI4NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjU0IiB5PSI4NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjYwIiB5PSI4NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjY2IiB5PSI4NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9Ijk2IiB5PSI4NCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjEwMiIgeT0iODQiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIwIiB5PSI5MCIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjYiIHk9IjkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTIiIHk9IjkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTgiIHk9IjkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMjQiIHk9IjkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMzAiIHk9IjkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNDgiIHk9IjkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNTQiIHk9IjkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNzgiIHk9IjkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iODQiIHk9IjkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iOTAiIHk9IjkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iOTYiIHk9IjkwIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMCIgeT0iOTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIxMiIgeT0iOTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIyNCIgeT0iOTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIzMCIgeT0iOTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIzNiIgeT0iOTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI0MiIgeT0iOTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI0OCIgeT0iOTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI2MCIgeT0iOTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI2NiIgeT0iOTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI3MiIgeT0iOTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI4NCIgeT0iOTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIxMDIiIHk9Ijk2IiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMCIgeT0iMTAyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNiIgeT0iMTAyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTIiIHk9IjEwMiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjE4IiB5PSIxMDIiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIyNCIgeT0iMTAyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMzAiIHk9IjEwMiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjM2IiB5PSIxMDIiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI0MiIgeT0iMTAyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNDgiIHk9IjEwMiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjU0IiB5PSIxMDIiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI2MCIgeT0iMTAyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iNjYiIHk9IjEwMiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjcyIiB5PSIxMDIiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI3OCIgeT0iMTAyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iODQiIHk9IjEwMiIgd2lkdGg9IjYiIGhlaWdodD0iNiIvPjxyZWN0IHg9IjkwIiB5PSIxMDIiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSI5NiIgeT0iMTAyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8+PHJlY3QgeD0iMTAyIiB5PSIxMDIiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48L2c+PC9zdmc+"
+          }
+        ],
+        "identifier": [
+          {
+            "system": "https://www.globalmed.example/labelling",
+            "value": "LBL-UI-HH-4617"
+          }
+        ],
+        "version": "A",
+        "status": "final",
+        "type": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-labeling-document-type",
+              "code": "label",
+              "display": "Label"
+            }
+          ],
+          "text": "Sterile barrier system label"
+        },
+        "subject": [
+          {
+            "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+          }
+        ],
+        "date": "2026-05-26",
+        "author": [
+          {
+            "reference": "Organization/globalmed"
+          }
+        ],
+        "title": "Ultra Implantable Humeral Head 46 x 17 mm - sterile barrier system label",
+        "language": "en",
+        "section": [
+          {
+            "title": "Manufacturer registered trade name",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L01",
+                  "display": "Manufacturer registered trade name"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l01-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Organization/globalmed"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "name"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l01-1\">GlobalMed</span>®</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Organization/globalmed"
+              }
+            ]
+          },
+          {
+            "title": "Device description",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L02",
+                  "display": "Device description"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l02-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "deviceName.where(type = 'registered-name').name"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l02-2"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "description"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l02-img"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DocumentReference/ultra-implantable-hh-image"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l02-1\">Ultra Implantable</span>™ - <span id=\"l02-2\">Humeral Head, CoCr</span></p><p><img id=\"l02-img\" src=\"https://fhir.globalmed.example/Binary/ultra-implantable-hh-drawing\" alt=\"Ultra Implantable humeral head, schematic drawing\"/></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              },
+              {
+                "reference": "DocumentReference/ultra-implantable-hh-image"
+              }
+            ]
+          },
+          {
+            "title": "Device size",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L03",
+                  "display": "Device size"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l03-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "property.where(type.coding.code = 'diameter').value"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l03-2"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "property.where(type.coding.code = 'height').value"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l03-1\">46 mm</span> x <span id=\"l03-2\">17 mm</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Expiry date (symbol) with value",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L04",
+                  "display": "Expiry date (symbol) with value"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l04-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Device/lot-123456789"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "expirationDate"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l04-1\">2031-05-26</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Device/lot-123456789"
+              }
+            ]
+          },
+          {
+            "title": "Catalogue number with value",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L05",
+                  "display": "Catalogue number with value"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l05-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "partNumber"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l05-1\">UI-HH-4617</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Unique Device Identifier (symbol)",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L06",
+                  "display": "Unique Device Identifier (symbol)"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l06-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "udiDeviceIdentifier.deviceIdentifier"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l06-1\">UDI</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Electronic IFU indicator and address",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L07",
+                  "display": "Electronic IFU indicator and address"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l07-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "guideline.relatedArtifact.where(label = 'eIFU').document.url"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l07-1\">www.globalmed.example/eifu</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Medical device (symbol)",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L08",
+                  "display": "Medical device (symbol)"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l08-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "classification.first().type"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l08-1\">MD</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "CE marking with notified body number",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L09",
+                  "display": "CE marking with notified body number"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l09-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "RegulatedAuthorization/ce-ultra-implantable-hh"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "type"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l09-2"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Organization/nb-1234"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "identifier.value"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l09-1\">CE</span> <span id=\"l09-2\">1234</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "RegulatedAuthorization/ce-ultra-implantable-hh"
+              }
+            ]
+          },
+          {
+            "title": "Prescription only (US)",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L10",
+                  "display": "Prescription only (US)"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l10-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "property.where(type.coding.code = 'rx').value"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l10-1\">Rx ONLY</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Manufacturer and address",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L11",
+                  "display": "Manufacturer and address"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l11-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Organization/globalmed"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "name"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l11-2"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Organization/globalmed"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "contact.address"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l11-3"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Organization/globalmed"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "contact.telecom.where(system = 'phone').value"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l11-1\">GlobalMed</span>, <span id=\"l11-2\">123 Technology Dr, Somewhere, US 00000</span> · <span id=\"l11-3\">800.555.1234</span> (USA)</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Organization/globalmed"
+              }
+            ]
+          },
+          {
+            "title": "Upper temperature limit (symbol) with value",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L12",
+                  "display": "Upper temperature limit (symbol) with value"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l12-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "shelfLifeStorage.specialPrecautionsForStorage.where(coding.code = '5.3.6')"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l12-1\">45 °C</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Keep dry (symbol)",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L13",
+                  "display": "Keep dry (symbol)"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l13-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "shelfLifeStorage.specialPrecautionsForStorage.where(coding.code = '5.3.4')"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l13-1\">Keep dry</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Country of origin (\"Made in\")",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L14",
+                  "display": "Country of origin (\"Made in\")"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l14-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "property.where(type.coding.code = 'origin').value"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l14-1\">Made in USA</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Caution (symbol)",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L15",
+                  "display": "Caution (symbol)"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l15-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "guideline.warning"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l15-1\">Caution - consult instructions for use</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Do not use if package is damaged (symbol)",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L16",
+                  "display": "Do not use if package is damaged (symbol)"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l16-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "safety.where(coding.code = '5.2.8')"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l16-1\">Do not use if package is damaged</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "MR Conditional (symbol)",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L17",
+                  "display": "MR Conditional (symbol)"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l17-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "safety.where(text.startsWith('MR'))"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l17-1\">MR Conditional</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "EU authorised representative and address",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L18",
+                  "display": "EU authorised representative and address"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l18-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Organization/meddevfront"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "name"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l18-2"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Organization/meddevfront"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "contact.address"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l18-1\">MedDevFront</span>, <span id=\"l18-2\">Somewhere Europe, 9070 A1 Brussels</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Organization/meddevfront"
+              }
+            ]
+          },
+          {
+            "title": "Contains hazardous substances (symbol) with CMR substance",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L19",
+                  "display": "Contains hazardous substances (symbol) with CMR substance"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l19-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "material.where(extension('http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/substance-hazard').exists()).substance"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l19-1\">Cobalt: CAS No. 7440-48-4; EC No. 231-158-0</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Do not re-use (symbol)",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L20",
+                  "display": "Do not re-use (symbol)"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l20-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "safety.where(coding.code = '5.4.2')"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l20-1\">Do not re-use</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Do not resterilize (symbol)",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L21",
+                  "display": "Do not resterilize (symbol)"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l21-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "safety.where(coding.code = '5.2.6')"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l21-1\">Do not resterilize</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Sterile barrier system (symbol)",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L22",
+                  "display": "Sterile barrier system (symbol)"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l22-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "packaging.type"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l22-1\">Single sterile barrier system</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Sterilized using irradiation (symbol)",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L23",
+                  "display": "Sterilized using irradiation (symbol)"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l23-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "property.where(type.coding.code = 'sterilization').value"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l23-1\">STERILE R</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "UDI carrier: DI + PI in GS1 DataMatrix",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L24",
+                  "display": "UDI carrier: DI + PI in GS1 DataMatrix"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l24-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Device/lot-123456789"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "udiCarrier.deviceIdentifier"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l24-2"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Device/lot-123456789"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "expirationDate"
+                    }
+                  ]
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l24-3"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Device/lot-123456789"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "lotNumber"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><img src=\"#udi-carrier\" alt=\"UDI carrier, GS1 DataMatrix (schematic)\"/></p><p><span id=\"l24-1\">(01)01234567891019</span> <span id=\"l24-2\">(17)310526</span> <span id=\"l24-3\">(10)123456789</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Device/lot-123456789"
+              }
+            ]
+          },
+          {
+            "title": "Packaged quantity (symbol) with value",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L25",
+                  "display": "Packaged quantity (symbol) with value"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l25-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "packaging.count"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l25-1\">1</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          },
+          {
+            "title": "Lot / batch number with value",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L26",
+                  "display": "Lot / batch number with value"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l26-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "Device/lot-123456789"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "lotNumber"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l26-1\">123456789</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "Device/lot-123456789"
+              }
+            ]
+          },
+          {
+            "title": "Implant material with value",
+            "code": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+                  "code": "L27",
+                  "display": "Implant material with value"
+                }
+              ]
+            },
+            "text": {
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/textLink",
+                  "extension": [
+                    {
+                      "url": "htmlid",
+                      "valueString": "l27-1"
+                    },
+                    {
+                      "url": "data",
+                      "valueUri": "DeviceDefinition/ultra-implantable-hh-4617"
+                    },
+                    {
+                      "url": "selector",
+                      "valueString": "material.where(allergenicIndicator = true).substance"
+                    }
+                  ]
+                }
+              ],
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><span id=\"l27-1\">CoCr</span></p></div>"
+            },
+            "entry": [
+              {
+                "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.globalmed.example/DeviceDefinition/ultra-implantable-hh-4617",
+      "resource": {
+        "resourceType": "DeviceDefinition",
+        "id": "ultra-implantable-hh-4617",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/DeviceDefinition-device-elabel"
+          ]
+        },
+        "description": "Humeral head, cobalt-chromium, for anatomic total shoulder arthroplasty. Size 46 mm x 17 mm.",
+        "identifier": [
+          {
+            "system": "https://www.globalmed.example/catalogue",
+            "value": "UI-HH-4617"
+          }
+        ],
+        "udiDeviceIdentifier": [
+          {
+            "deviceIdentifier": "01234567891019",
+            "issuer": "http://hl7.org/fhir/NamingSystem/gs1-di",
+            "jurisdiction": "http://hl7.org/fhir/NamingSystem/eu-ec-udi"
+          }
+        ],
+        "regulatoryIdentifier": [
+          {
+            "type": "basic",
+            "deviceIdentifier": "0123456789UIHHCC",
+            "issuer": "http://hl7.org/fhir/NamingSystem/gs1-di",
+            "jurisdiction": "http://hl7.org/fhir/NamingSystem/eu-ec-udi"
+          }
+        ],
+        "partNumber": "UI-HH-4617",
+        "manufacturer": {
+          "reference": "Organization/globalmed"
+        },
+        "deviceName": [
+          {
+            "name": "Ultra Implantable",
+            "type": "registered-name"
+          },
+          {
+            "name": "Ultra Implantable Humeral Head 46 x 17 mm, CoCr",
+            "type": "user-friendly-name"
+          }
+        ],
+        "modelNumber": "UI-HH",
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/authorised-representative",
+            "valueReference": {
+              "reference": "Organization/meddevfront"
+            }
+          },
+          {
+            "url": "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/implant-card-required",
+            "valueBoolean": true
+          }
+        ],
+        "classification": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-regulatory-class",
+                  "code": "eu-mdr-III",
+                  "display": "EU MDR Class III"
+                }
+              ],
+              "text": "Medical device, EU MDR class III (shoulder joint replacement, Annex VIII Rule 8)"
+            }
+          },
+          {
+            "type": {
+              "text": "EMDN: to be confirmed (shoulder prosthesis, humeral head)"
+            }
+          }
+        ],
+        "conformsTo": [
+          {
+            "specification": {
+              "text": "ISO 20417:2021"
+            }
+          },
+          {
+            "specification": {
+              "text": "EN ISO 15223-1:2021"
+            }
+          },
+          {
+            "specification": {
+              "text": "EN ISO 14630:2024"
+            }
+          },
+          {
+            "specification": {
+              "text": "ASTM F2503"
+            }
+          }
+        ],
+        "packaging": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                  "code": "5.2.12",
+                  "display": "Single sterile barrier system"
+                }
+              ],
+              "text": "Single sterile barrier system in a carton"
+            },
+            "count": 1,
+            "udiDeviceIdentifier": [
+              {
+                "deviceIdentifier": "01234567891019",
+                "issuer": "http://hl7.org/fhir/NamingSystem/gs1-di",
+                "jurisdiction": "http://hl7.org/fhir/NamingSystem/eu-ec-udi"
+              }
+            ]
+          }
+        ],
+        "safety": [
+          {
+            "text": "MR Conditional (ASTM F2503)"
+          },
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                "code": "5.4.2",
+                "display": "Do not re-use"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                "code": "5.2.6",
+                "display": "Do not resterilize"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                "code": "5.2.8",
+                "display": "Do not use if package is damaged"
+              }
+            ]
+          }
+        ],
+        "shelfLifeStorage": [
+          {
+            "type": {
+              "text": "Shelf life of the device in its sterile barrier system"
+            },
+            "periodDuration": {
+              "value": 5,
+              "unit": "years",
+              "system": "http://unitsofmeasure.org",
+              "code": "a"
+            },
+            "specialPrecautionsForStorage": [
+              {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                    "code": "5.3.6",
+                    "display": "Upper limit of temperature"
+                  }
+                ],
+                "text": "Upper temperature limit 45 °C"
+              },
+              {
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                    "code": "5.3.4",
+                    "display": "Keep dry"
+                  }
+                ],
+                "text": "Keep dry"
+              }
+            ]
+          }
+        ],
+        "languageCode": [
+          {
+            "coding": [
+              {
+                "system": "urn:ietf:bcp:47",
+                "code": "en",
+                "display": "English"
+              }
+            ]
+          }
+        ],
+        "property": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-property-type",
+                  "code": "diameter",
+                  "display": "Head diameter"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 46,
+              "unit": "mm",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm"
+            }
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-property-type",
+                  "code": "height",
+                  "display": "Head height"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 17,
+              "unit": "mm",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm"
+            }
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-property-type",
+                  "code": "sterilization",
+                  "display": "Sterilization method"
+                }
+              ]
+            },
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
+                  "code": "5.2.4",
+                  "display": "Sterilized using irradiation"
+                }
+              ]
+            }
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-property-type",
+                  "code": "rx",
+                  "display": "Prescription status (US)"
+                }
+              ]
+            },
+            "valueCodeableConcept": {
+              "text": "Rx only - 21 CFR 801.109(b)(1)"
+            }
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-property-type",
+                  "code": "origin",
+                  "display": "Country of origin"
+                }
+              ]
+            },
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "system": "urn:iso:std:iso:3166",
+                  "code": "US",
+                  "display": "United States of America"
+                }
+              ]
+            }
+          }
+        ],
+        "material": [
+          {
+            "substance": {
+              "text": "Cobalt-chromium-molybdenum alloy (ISO 5832-12): Co balance, Cr 26-30 %, Mo 5-7 %"
+            },
+            "allergenicIndicator": true
+          },
+          {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/substance-hazard",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/substance-hazard-class",
+                      "code": "cmr-1b",
+                      "display": "CMR category 1B"
+                    }
+                  ],
+                  "text": "Cobalt: Carc. 1B, Repr. 1B, present above 0.1 % w/w"
+                }
+              }
+            ],
+            "substance": {
+              "text": "Cobalt (CAS 7440-48-4, EC 231-158-0)"
+            },
+            "alternate": false
+          }
+        ],
+        "guideline": {
+          "intendedUse": "Replacement of the articular surface of the humeral head in anatomic total shoulder arthroplasty, in combination with a GlobalMed humeral stem and glenoid component.",
+          "indication": [
+            {
+              "text": "Severe pain or disability of the shoulder joint due to osteoarthritis, rheumatoid arthritis or post-traumatic arthritis"
+            }
+          ],
+          "contraindication": [
+            {
+              "text": "Active infection"
+            },
+            {
+              "text": "Deficient rotator cuff"
+            },
+            {
+              "text": "Known allergy to cobalt, chromium or molybdenum"
+            }
+          ],
+          "warning": [
+            {
+              "text": "Single use. Do not resterilize. Do not use if the sterile barrier is damaged."
+            }
+          ],
+          "relatedArtifact": [
+            {
+              "type": "documentation",
+              "label": "eIFU",
+              "display": "Electronic instructions for use",
+              "document": {
+                "url": "https://www.globalmed.example/eifu",
+                "contentType": "text/html"
+              }
+            },
+            {
+              "type": "documentation",
+              "label": "patient-information",
+              "display": "Information for patients (Art. 18)",
+              "document": {
+                "url": "https://www.globalmed.example/implant",
+                "contentType": "text/html"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://fhir.globalmed.example/Device/lot-123456789",
+      "resource": {
+        "resourceType": "Device",
+        "id": "lot-123456789",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Device-device-elabel"
+          ]
+        },
+        "status": "active",
+        "definition": {
+          "reference": {
+            "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+          }
+        },
+        "udiCarrier": [
+          {
+            "deviceIdentifier": "01234567891019",
+            "issuer": "http://hl7.org/fhir/NamingSystem/gs1-di",
+            "jurisdiction": "http://hl7.org/fhir/NamingSystem/eu-ec-udi",
+            "carrierHRF": "(01)01234567891019(17)310526(10)123456789",
+            "entryType": "barcode"
+          }
+        ],
+        "manufactureDate": "2026-05-26",
+        "expirationDate": "2031-05-26",
+        "lotNumber": "123456789",
+        "note": [
+          {
+            "text": "Lot-level production record: supplies the UDI-PI values printed on the carton label."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.globalmed.example/Organization/globalmed",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "globalmed",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Organization-device-elabel"
+          ]
+        },
+        "active": true,
+        "type": [
+          {
+            "text": "Manufacturer"
+          }
+        ],
+        "name": "GlobalMed",
+        "contact": [
+          {
+            "address": {
+              "line": [
+                "123 Technology Dr"
+              ],
+              "city": "Somewhere",
+              "postalCode": "00000",
+              "country": "US"
+            },
+            "telecom": [
+              {
+                "system": "phone",
+                "value": "800.555.1234",
+                "use": "work"
+              },
+              {
+                "system": "url",
+                "value": "https://www.globalmed.example"
+              }
+            ]
+          }
+        ],
+        "identifier": [
+          {
+            "system": "https://ec.europa.eu/tools/eudamed/srn",
+            "value": "US-MF-000099999"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.globalmed.example/Organization/meddevfront",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "meddevfront",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Organization-device-elabel"
+          ]
+        },
+        "active": true,
+        "type": [
+          {
+            "text": "EU authorised representative"
+          }
+        ],
+        "name": "MedDevFront",
+        "contact": [
+          {
+            "address": {
+              "line": [
+                "Somewhere Europe"
+              ],
+              "postalCode": "9070 A1",
+              "city": "Brussels",
+              "country": "BE"
+            }
+          }
+        ],
+        "identifier": [
+          {
+            "system": "https://ec.europa.eu/tools/eudamed/srn",
+            "value": "BE-AR-000099999"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.globalmed.example/Organization/nb-1234",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "nb-1234",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ],
+          "profile": [
+            "http://hl7.org/fhir/uv/med-tech-label/StructureDefinition/Organization-device-elabel"
+          ]
+        },
+        "active": true,
+        "type": [
+          {
+            "text": "Notified body"
+          }
+        ],
+        "name": "Notified Body 1234 (fictitious)",
+        "contact": [
+          {
+            "address": {
+              "city": "Somewhere",
+              "country": "DE"
+            }
+          }
+        ],
+        "identifier": [
+          {
+            "system": "https://ec.europa.eu/growth/tools-databases/nando",
+            "value": "1234"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.globalmed.example/RegulatedAuthorization/ce-ultra-implantable-hh",
+      "resource": {
+        "resourceType": "RegulatedAuthorization",
+        "id": "ce-ultra-implantable-hh",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ]
+        },
+        "identifier": [
+          {
+            "system": "https://nb-1234.example/certificates",
+            "value": "CE-1234-2026-0417"
+          }
+        ],
+        "subject": [
+          {
+            "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+          }
+        ],
+        "type": {
+          "text": "EU MDR technical documentation certificate (CE marking with notified body number)"
+        },
+        "region": [
+          {
+            "coding": [
+              {
+                "system": "urn:iso:std:iso:3166",
+                "code": "EU",
+                "display": "European Union"
+              }
+            ]
+          }
+        ],
+        "status": {
+          "text": "valid"
+        },
+        "statusDate": "2026-04-17",
+        "holder": {
+          "reference": "Organization/globalmed"
+        },
+        "regulator": {
+          "reference": "Organization/nb-1234"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://fhir.globalmed.example/DocumentReference/ultra-implantable-hh-image",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "ultra-implantable-hh-image",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ]
+        },
+        "status": "current",
+        "version": "1",
+        "type": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/device-labeling-document-type",
+              "code": "device-image",
+              "display": "Device Image"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "DeviceDefinition/ultra-implantable-hh-4617"
+        },
+        "date": "2026-05-26T08:00:00Z",
+        "author": [
+          {
+            "reference": "Organization/globalmed"
+          }
+        ],
+        "description": "Schematic drawing of the Ultra Implantable humeral head, held once and reused by the labeling documents of the device model.",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "image/svg+xml",
+              "url": "https://fhir.globalmed.example/Binary/ultra-implantable-hh-drawing",
+              "title": "Humeral head, 46 x 17 mm",
+              "creation": "2026-05-26"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://fhir.globalmed.example/Binary/ultra-implantable-hh-drawing",
+      "resource": {
+        "resourceType": "Binary",
+        "id": "ultra-implantable-hh-drawing",
+        "meta": {
+          "security": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-ActReason",
+              "code": "HTEST",
+              "display": "test health data"
+            }
+          ]
+        },
+        "contentType": "image/svg+xml",
+        "data": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDAgMTcwIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjE3MCI+PHRpdGxlPlVsdHJhIEltcGxhbnRhYmxlIGh1bWVyYWwgaGVhZCwgNDYgeCAxNyBtbSAoc2NoZW1hdGljIGRyYXdpbmcpPC90aXRsZT48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNlZWYxZjQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5YWEzYWQiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBkPSJNMzAgMTEwIEE5MCA5MCAwIDAgMSAyMTAgMTEwIFoiIGZpbGw9InVybCgjZykiIHN0cm9rZT0iIzViNjM2YyIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTEwNiAxMTAgTDExMCAxNTAgTDEzMCAxNTAgTDEzNCAxMTAgWiIgZmlsbD0iI2I5YzBjOCIgc3Ryb2tlPSIjNWI2MzZjIiBzdHJva2Utd2lkdGg9IjIiLz48bGluZSB4MT0iMzAiIHkxPSIxMjUiIHgyPSIyMTAiIHkyPSIxMjUiIHN0cm9rZT0iIzViNjM2YyIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHRleHQgeD0iMTIwIiB5PSIxNDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzMzMyI+NDYgbW08L3RleHQ+PGxpbmUgeDE9IjIyMiIgeTE9IjYyIiB4Mj0iMjIyIiB5Mj0iMTEwIiBzdHJva2U9IiM1YjYzNmMiLz48dGV4dCB4PSIyMjYiIHk9IjkwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiMzMzMiPjE3PC90ZXh0Pjwvc3ZnPg=="
+      }
+    }
+  ],
+  "identifier": {
+    "system": "https://www.globalmed.example/labelling",
+    "value": "LBL-UI-HH-4617-A"
+  }
+}

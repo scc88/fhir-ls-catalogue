@@ -1,0 +1,1848 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "labeling-information-element",
+  "url": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/labeling-information-element",
+  "version": "0.1.0",
+  "name": "LabelingInformationElement",
+  "title": "Labeling Information Element",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-16",
+  "publisher": "HL7 International / Biomedical Research and Regulation",
+  "description": "Draft master matrix of labeling information elements (implant label, implant card, information for the patient). Each element carries its legal source, standard, data owner, applicability rule and FHIR R5 location.",
+  "caseSensitive": true,
+  "content": "complete",
+  "count": 50,
+  "property": [
+    {
+      "code": "artefact",
+      "description": "Labelling artefact the element belongs to",
+      "type": "code"
+    },
+    {
+      "code": "regulatory-source",
+      "description": "Legal source (MDR article / Annex I paragraph or other regulation)",
+      "type": "string"
+    },
+    {
+      "code": "standard",
+      "description": "Standard and clause",
+      "type": "string"
+    },
+    {
+      "code": "owner",
+      "description": "Who supplies the value: manufacturer | production | hcp",
+      "type": "code"
+    },
+    {
+      "code": "applies-when",
+      "description": "Applicability condition over the device questions",
+      "type": "string"
+    },
+    {
+      "code": "fhir-location",
+      "description": "Where the value lives in FHIR R5",
+      "type": "string"
+    },
+    {
+      "code": "fhir-fit",
+      "description": "direct | property | extension",
+      "type": "code"
+    },
+    {
+      "code": "symbol",
+      "description": "ISO 15223-1 symbol clause, if the element is shown as a symbol",
+      "type": "code"
+    }
+  ],
+  "concept": [
+    {
+      "code": "L01",
+      "display": "Manufacturer registered trade name",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(a)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.2"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Organization.name (DeviceDefinition.manufacturer)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "L02",
+      "display": "Device description",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(c)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.3 a,b"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.deviceName + DeviceDefinition.description"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "L03",
+      "display": "Device size",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(b)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.1 c,1"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.property (size)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "property"
+        }
+      ]
+    },
+    {
+      "code": "L04",
+      "display": "Expiry date (symbol) with value",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(i)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.4 d; ISO 15223-1 5.1.4; ISO 8601"
+        },
+        {
+          "code": "owner",
+          "valueCode": "production"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Device.expirationDate; UDI AI (17)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.1.4"
+        }
+      ]
+    },
+    {
+      "code": "L05",
+      "display": "Catalogue number with value",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(b)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.3 b; ISO 15223-1 5.1.6"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.partNumber"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.1.6"
+        }
+      ]
+    },
+    {
+      "code": "L06",
+      "display": "Unique Device Identifier (symbol)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(h)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.4 f; ISO 15223-1 5.7.10"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.udiDeviceIdentifier"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.7.10"
+        }
+      ]
+    },
+    {
+      "code": "L07",
+      "display": "Electronic IFU indicator and address",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.1; Reg. (EU) 2021/2226 Art. 6(1)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.3 g; ISO 15223-1 5.4.3"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.guideline.relatedArtifact (type=documentation)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.4.3"
+        }
+      ]
+    },
+    {
+      "code": "L08",
+      "display": "Medical device (symbol)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(q)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.5.1 j; ISO 15223-1 5.7.7"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.classification"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.7.7"
+        }
+      ]
+    },
+    {
+      "code": "L09",
+      "display": "CE marking with notified body number",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "MDR Art. 20(3)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 7.5 a"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "RegulatedAuthorization (subject=DeviceDefinition, regulator=notified body)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "L10",
+      "display": "Prescription only (US)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "21 CFR 801.109(b)(1)"
+        },
+        {
+          "code": "standard",
+          "valueString": "-"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "usMarket"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.property (prescription status)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "property"
+        }
+      ]
+    },
+    {
+      "code": "L11",
+      "display": "Manufacturer and address",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(d)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.2 b,c; ISO 15223-1 5.1.1"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Organization.contact.address"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.1.1"
+        }
+      ]
+    },
+    {
+      "code": "L12",
+      "display": "Upper temperature limit (symbol) with value",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(k)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.5.3 a; ISO 15223-1 5.3.6"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.shelfLifeStorage.specialPrecautionsForStorage"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.3.6"
+        }
+      ]
+    },
+    {
+      "code": "L13",
+      "display": "Keep dry (symbol)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(k)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.5.3 a; ISO 15223-1 5.3.4"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.shelfLifeStorage.specialPrecautionsForStorage"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.3.4"
+        }
+      ]
+    },
+    {
+      "code": "L14",
+      "display": "Country of origin (\"Made in\")",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "US 19 CFR 134.45 / 134.46"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.2 e"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "usMarket"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.property (country of origin)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "property"
+        }
+      ]
+    },
+    {
+      "code": "L15",
+      "display": "Caution (symbol)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(m)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.6 e; ISO 15223-1 5.4.4"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.guideline.warning"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.4.4"
+        }
+      ]
+    },
+    {
+      "code": "L16",
+      "display": "Do not use if package is damaged (symbol)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.3(j)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.5.4 d; ISO 15223-1 5.2.8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "sterile"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.safety"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "property"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.2.8"
+        }
+      ]
+    },
+    {
+      "code": "L17",
+      "display": "MR Conditional (symbol)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(m)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.6.2 j; ASTM F2503"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "mrConditional"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.safety"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "L18",
+      "display": "EU authorised representative and address",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(d)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.2 d; ISO 15223-1 5.1.2"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "mfrOutsideEU"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.extension[authorisedRepresentative] -> Organization"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "extension"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.1.2"
+        }
+      ]
+    },
+    {
+      "code": "L19",
+      "display": "Contains hazardous substances (symbol) with CMR substance",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(f); 10.4.5"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.3 f; ISO 15223-1 5.4.10"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "cmr"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.material + extension[substanceHazard]"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "extension"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.4.10"
+        }
+      ]
+    },
+    {
+      "code": "L20",
+      "display": "Do not re-use (symbol)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(n)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.3 h; ISO 15223-1 5.4.2"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "singleUse"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.safety"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "property"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.4.2"
+        }
+      ]
+    },
+    {
+      "code": "L21",
+      "display": "Do not resterilize (symbol)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(n)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 15223-1 5.2.6"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "sterile"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.safety"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "property"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.2.6"
+        }
+      ]
+    },
+    {
+      "code": "L22",
+      "display": "Sterile barrier system (symbol)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.3(a)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.5.4 c; ISO 15223-1 5.2.12"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "sterile"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.packaging.type"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.2.12"
+        }
+      ]
+    },
+    {
+      "code": "L23",
+      "display": "Sterilized using irradiation (symbol)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.3(b,c)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.3 k; ISO 15223-1 5.2.4"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "sterile"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.property (sterilization method)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "property"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.2.4"
+        }
+      ]
+    },
+    {
+      "code": "L24",
+      "display": "UDI carrier: DI + PI in GS1 DataMatrix",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(h)"
+        },
+        {
+          "code": "standard",
+          "valueString": "GS1 General Specifications; ISO 20417 6.1.4 f"
+        },
+        {
+          "code": "owner",
+          "valueCode": "production"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Device.udiCarrier.carrierAIDC / carrierHRF"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "L25",
+      "display": "Packaged quantity (symbol) with value",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(b)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.5.1 o; ISO 7000-2794"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.packaging.count"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "L26",
+      "display": "Lot / batch number with value",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(g)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ISO 20417 6.1.4 b; ISO 15223-1 5.1.5"
+        },
+        {
+          "code": "owner",
+          "valueCode": "production"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "always"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Device.lotNumber; UDI AI (10)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.1.5"
+        }
+      ]
+    },
+    {
+      "code": "L27",
+      "display": "Implant material with value",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "label"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.2(b); 23.4(u)"
+        },
+        {
+          "code": "standard",
+          "valueString": "EN ISO 14630 11.3 c; ASTM F1378"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.material"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "C01",
+      "display": "Device name and device type",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "implant-card"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(a)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.deviceName; DeviceDefinition.classification"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "C02",
+      "display": "Medical device symbol",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "implant-card"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(a)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8; ISO 15223-1 5.7.7"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.classification"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.7.7"
+        }
+      ]
+    },
+    {
+      "code": "C03",
+      "display": "Catalogue / model number",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "implant-card"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(a)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.partNumber"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.1.6"
+        }
+      ]
+    },
+    {
+      "code": "C04",
+      "display": "UDI: human-readable DI and PI, with UDI symbol",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "implant-card"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(a)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8; ISO 15223-1 5.7.10"
+        },
+        {
+          "code": "owner",
+          "valueCode": "production"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Device.udiCarrier.carrierHRF"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.7.10"
+        }
+      ]
+    },
+    {
+      "code": "C05",
+      "display": "UDI in AIDC form (bar code)",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "implant-card"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(a)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "production"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Device.udiCarrier.carrierAIDC"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "C06",
+      "display": "Lot or serial number",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "implant-card"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(a)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8; ISO 15223-1 5.1.5 / 5.1.7"
+        },
+        {
+          "code": "owner",
+          "valueCode": "production"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Device.lotNumber; Device.serialNumber"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.1.7"
+        }
+      ]
+    },
+    {
+      "code": "C07",
+      "display": "Manufacturer name, address and website",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "implant-card"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(a)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8; ISO 15223-1 5.1.1"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Organization (manufacturer); Composition.identifier / access URL"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        },
+        {
+          "code": "symbol",
+          "valueCode": "5.1.1"
+        }
+      ]
+    },
+    {
+      "code": "C08",
+      "display": "Website for patient information",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "implant-card"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(a)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "DeviceDefinition.guideline.relatedArtifact (patient information)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "C09",
+      "display": "Patient name or patient ID",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "implant-card"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(2)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "hcp"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Patient.name / Patient.identifier"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "C10",
+      "display": "Date of implantation",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "implant-card"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(2)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "hcp"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Procedure.occurrenceDateTime; DeviceAssociation.period.start"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "C11",
+      "display": "Healthcare institution / provider that implanted",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "implant-card"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(2)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "hcp"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Procedure.performer.onBehalfOf (Organization)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "P01",
+      "display": "Intended purpose",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(b); Annex I 23.4(b)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.section + DeviceDefinition.guideline.intendedUse"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "P02",
+      "display": "Qualitative and quantitative material composition",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.4(aa)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.section + DeviceDefinition.material"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "P03",
+      "display": "Indications and contraindications",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.4(b)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.section + DeviceDefinition.guideline.indication / contraindication"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "P04",
+      "display": "Clinical benefit",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.4(c)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.section"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "P05",
+      "display": "Performance characteristics",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 23.4(e)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.section + DeviceDefinition.property"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "P06",
+      "display": "Warnings, precautions and measures to be taken by the patient",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(b); Annex I 23.4(g)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.section + DeviceDefinition.guideline.warning"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "P07",
+      "display": "Interference with reasonably foreseeable external influences, including MRI",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(b)"
+        },
+        {
+          "code": "standard",
+          "valueString": "ASTM F2503; ISO 20417 6.6.2 j"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.section + DeviceDefinition.safety"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "P08",
+      "display": "Expected lifetime and necessary follow-up",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(c)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.section"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "P09",
+      "display": "Residual risks and side-effects",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(c); Annex I 23.4(g)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.section"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "P10",
+      "display": "CMR or endocrine-disrupting substances",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Annex I 10.4.5"
+        },
+        {
+          "code": "standard",
+          "valueString": "-"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt and cmr"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.section + DeviceDefinition.material.extension[substanceHazard]"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "extension"
+        }
+      ]
+    },
+    {
+      "code": "P11",
+      "display": "Serious incident reporting",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(d)"
+        },
+        {
+          "code": "standard",
+          "valueString": "MDCG 2019-8"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.section"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    },
+    {
+      "code": "P12",
+      "display": "Implant models covered by this information",
+      "property": [
+        {
+          "code": "artefact",
+          "valueCode": "patient-information"
+        },
+        {
+          "code": "regulatory-source",
+          "valueString": "Art. 18(1)(b)"
+        },
+        {
+          "code": "standard",
+          "valueString": "-"
+        },
+        {
+          "code": "owner",
+          "valueCode": "manufacturer"
+        },
+        {
+          "code": "applies-when",
+          "valueString": "implantable and not art18exempt"
+        },
+        {
+          "code": "fhir-location",
+          "valueString": "Composition.subject (DeviceDefinition list)"
+        },
+        {
+          "code": "fhir-fit",
+          "valueCode": "direct"
+        }
+      ]
+    }
+  ]
+}
