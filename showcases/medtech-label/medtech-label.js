@@ -135,7 +135,12 @@
     hosp: '<svg viewBox="0 0 24 24"><path d="M3 21V9l9-5 9 5v12z" fill="none" stroke="#111" stroke-width="1.6"/><path d="M12 10v7M8.5 13.5h7" stroke="#111" stroke-width="2"/></svg>',
     web: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#111" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="#111" stroke-width="1.3"/></svg>',
     md: '<svg viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" fill="none" stroke="#111" stroke-width="1.6"/><text x="12" y="16" font-size="9" font-weight="700" text-anchor="middle" font-family="Arial">MD</text></svg>',
-  };
+  };  // Placeholder for a copyrighted standard symbol (ISO 15223-1, ASTM F2503): the artwork is not reproduced.
+  // The data holds the clause code; a renderer with a licence draws the real symbol.
+  const ph = (label, ref, title) => `<span class="iso-ph" title="${esc(title)}: symbol artwork not reproduced (copyright)"><b>${label}</b><i>${esc(ref)}</i></span>`;
+  const phc = (code, label) => { const e = EL[code] || {}; return ph(label, e.symbol || "ISO 15223-1", `ISO 15223-1 ${e.symbol || ""} ${e.display || ""}`); };
+  const PH_LEGEND = `<p class="ph-legend">${ph("REF", "5.1.6", "Example")}<span>Dashed boxes stand for ISO 15223-1 (and ASTM F2503) symbols. The artwork is copyrighted and not reproduced here; each box shows the clause number that the data carries, from which a licensed renderer draws the symbol.</span></p>`;
+
   function matrix(seed, n) { // pseudo 2D code, illustrative only (not scannable)
     n = n || 14; let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
     const rnd = () => ((h = (h * 1103515245 + 12345) >>> 0) / 4294967296);
@@ -214,12 +219,12 @@
         ${le("L02", `<span class="tn">Ultra Implantable™</span><br><span class="ds">Humeral Head, CoCr</span>`)}<br>
         ${le("L03", `<span class="ds">${d.size_d} mm x ${d.size_h} mm</span>`)}</div>
       <div class="row" style="justify-content:center">${le("L27", `<span class="mat">${v("L27")}</span>`)}</div>
-      <div class="row sp">${le("L05", `<span class="sym"><span class="box">REF</span>${v("L05")}</span>`)}${le("L04", `<span class="sym">${S.hourglass}${v("L04")}</span>`)}${le("L26", `<span class="sym"><span class="box">LOT</span>${v("L26")}</span>`)}${le("L25", `<span class="sym">${S.qty}</span>`)}</div>
-      <div class="row">${le("L06", '<span class="box">UDI</span>')}${le("L24", `<span class="sym">${matrix(D.hri)}<span class="hri">(01)${d.di}<br>(17)${d.exp.slice(2, 4)}${d.exp.slice(5, 7)}${d.exp.slice(8, 10)}<br>(10)${d.lot}</span></span>`)}</div>
+      <div class="row sp">${le("L05", `<span class="sym">${phc("L05", "REF")}${v("L05")}</span>`)}${le("L04", `<span class="sym">${phc("L04", "USE-BY")}${v("L04")}</span>`)}${le("L26", `<span class="sym">${phc("L26", "LOT")}${v("L26")}</span>`)}${le("L25", `<span class="sym">${S.qty}</span>`)}</div>
+      <div class="row">${le("L06", phc("L06", "UDI"))}${le("L24", `<span class="sym">${matrix(D.hri)}<span class="hri">(01)${d.di}<br>(17)${d.exp.slice(2, 4)}${d.exp.slice(5, 7)}${d.exp.slice(8, 10)}<br>(10)${d.lot}</span></span>`)}</div>
       <div style="display:flex;flex-direction:column;gap:9px">
-        <div class="row">${le("L08", '<span class="box">MD</span>')}${le("L09", '<span class="sym" style="font-weight:800;font-size:17px;font-family:Arial">CE<span style="font-size:9px;writing-mode:vertical-rl">1234</span></span>')}${le("L07", `<span class="sym">${S.book}<span style="font-size:9px">www.globalmed.example/eifu</span></span>`)}${le("L15", S.caution)}${le("L17", S.mr)}${le("L23", '<span class="box">STERILE&nbsp;&nbsp;R</span>')}${le("L22", S.sbs)}${le("L20", S.noreuse)}${le("L21", S.noresteril)}</div>
-        <div class="row">${le("L10", '<span style="font-weight:700;font-size:13px">℞ ONLY</span>')}${le("L12", `<span class="sym">${S.thermo}<span style="font-size:9px">45 °C</span></span>`)}${le("L13", S.umbrella)}${le("L16", S.damaged)}${le("L19", `<span class="sym">${S.hazard}<span style="font-size:8.5px;max-width:120px">Cobalt: CAS No. 7440-48-4;<br>EC No. 231-158-0</span></span>`)}${le("L18", `<span class="sym"><span class="box" style="font-size:9px">EC&nbsp;REP</span><span class="addr">MedDevFront<br>Somewhere Europe<br>9070 A1 Brussels</span></span>`)}</div>
-        <div class="row sp">${le("L11", `<span class="sym">${S.factory}<span class="addr">GlobalMed<br>123 Technology Dr<br>Somewhere, US 00000<br>800.555.1234 (USA)</span></span>`)}${le("L14", '<span style="font-size:10px">Made in USA</span>')}</div>
+        <div class="row">${le("L08", phc("L08", "MD"))}${le("L09", '<span class="sym" style="font-weight:800;font-size:17px;font-family:Arial">CE<span style="font-size:9px;writing-mode:vertical-rl">1234</span></span>')}${le("L07", `<span class="sym">${phc("L07", "eIFU")}<span style="font-size:9px">www.globalmed.example/eifu</span></span>`)}${le("L15", phc("L15", "CAUTION"))}${le("L17", ph("MR COND.", "ASTM F2503", "ASTM F2503 MR Conditional"))}${le("L23", phc("L23", "STERILE R"))}${le("L22", phc("L22", "SINGLE SBS"))}${le("L20", phc("L20", "NO RE-USE"))}${le("L21", phc("L21", "NO RESTERIL."))}</div>
+        <div class="row">${le("L10", '<span style="font-weight:700;font-size:13px">℞ ONLY</span>')}${le("L12", `<span class="sym">${phc("L12", "TEMP LIMIT")}<span style="font-size:9px">45 °C</span></span>`)}${le("L13", phc("L13", "KEEP DRY"))}${le("L16", phc("L16", "PKG DAMAGED"))}${le("L19", `<span class="sym">${phc("L19", "HAZARDOUS")}<span style="font-size:8.5px;max-width:120px">Cobalt: CAS No. 7440-48-4;<br>EC No. 231-158-0</span></span>`)}${le("L18", `<span class="sym">${phc("L18", "EC REP")}<span class="addr">MedDevFront<br>Somewhere Europe<br>9070 A1 Brussels</span></span>`)}</div>
+        <div class="row sp">${le("L11", `<span class="sym">${phc("L11", "MFR")}<span class="addr">GlobalMed<br>123 Technology Dr<br>Somewhere, US 00000<br>800.555.1234 (USA)</span></span>`)}${le("L14", '<span style="font-size:10px">Made in USA</span>')}</div>
       </div></div>`;
   }
   function labelView(main, param) {
@@ -233,7 +238,8 @@
         <div class="seg">${["all", "direct", "property", "extension"].map((f) => `<button data-fit="${f}" aria-pressed="${lblOpts.fit === f}">${f === "all" ? "All" : esc(FITLBL[f])}${f === "all" ? "" : " · " + fits[f]}</button>`).join("")}</div></div>
       <div class="lbl-wrap"><div>${printedLabel()}
         <div class="legend-row" style="margin-top:10px"><span class="owner-mfr"><i></i>Manufacturer master data (UDI-DI level)</span><span class="owner-prod"><i></i>Production data (UDI-PI: lot, expiry)</span></div>
-        <p class="small muted">Symbols are simplified drawings, and the 2D code is illustrative and not scannable. Layout after the MedTechLabel "label requirements anatomy" example; the device is changed to a humeral head so that an implant card applies.</p></div>
+        ${PH_LEGEND}
+        <p class="small muted">The 2D code is illustrative and not scannable. Layout after the MedTechLabel "label requirements anatomy" example; the device is changed to a humeral head so that an implant card applies.</p></div>
         <div class="card flat" style="padding:10px"><div class="scroll el-list">${els.map((e) => `<button data-ie="${e.code}" class="owner-${OWN[e.owner]}"><span class="nn">${+e.code.slice(1)}</span><span>${esc(e.display)}<br><span class="small muted">${esc(e.mdr)}</span></span>${fitChip(e.fit)}</button>`).join("")}</div></div></div>`;
     $("#o-nums", main).onchange = (ev) => { lblOpts.nums = ev.target.checked; labelView(main); };
     $("#o-own", main).onchange = (ev) => { lblOpts.owners = ev.target.checked; labelView(main); };
@@ -257,23 +263,23 @@
     const d = D.device;
     main.innerHTML = head("Use case 1b · Implant card", "Implant card (MDR Art. 18): fields and data owners",
       "Card content has three sources: the manufacturer (device and manufacturer details), production (UDI with lot and serial number, here on a label from the carton) and the healthcare institution (patient, date of implantation, institution). The completed card is a Composition about the patient that references the manufacturer's data.") +
-      `<div class="legend-row" style="margin-bottom:12px"><span class="owner-mfr"><i></i>Printed by the manufacturer</span><span class="owner-prod"><i></i>Production sticker (UDI-PI)</span><span class="owner-hcp"><i></i>Completed by the hospital</span></div>
+      `<div class="legend-row" style="margin-bottom:12px"><span class="owner-mfr"><i></i>Printed by the manufacturer</span><span class="owner-prod"><i></i>Production sticker (UDI-PI)</span><span class="owner-hcp"><i></i>Completed by the hospital</span></div>${PH_LEGEND}
       <div class="cards show-owners" id="cards">
         <div class="icard"><span class="side">Front</span>
           <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="ttl">Implant card</span><span class="mfr">GlobalMed</span></div>
-          ${cf("C02", `${S.md}<span><b>Ultra Implantable</b> humeral head</span>`)}
+          ${cf("C02", `${phc("C02", "MD")}<span><b>Ultra Implantable</b> humeral head</span>`)}
           ${cf("C01", `<span></span><span class="small">Shoulder joint replacement · humeral component</span>`)}
-          ${cf("C09", `${S.person}<span class="hw">Kari Nordmann</span>`)}
-          ${cf("C10", `${S.cal}<span class="hw">03.02.2027</span>`)}
-          ${cf("C11", `${S.hosp}<span class="hw" style="font-size:12px">Example Univ. Hospital, Oslo</span>`)}
-          ${cf("C08", `${S.web}<span class="small">${esc(d.patient_site)}</span>`)}
+          ${cf("C09", `${ph("PATIENT", "15223-1", "ISO 15223-1 Patient name")}<span class="hw">Kari Nordmann</span>`)}
+          ${cf("C10", `${ph("DATE", "15223-1", "ISO 15223-1 Date")}<span class="hw">03.02.2027</span>`)}
+          ${cf("C11", `${ph("HOSPITAL", "15223-1", "ISO 15223-1 Health care centre or doctor")}<span class="hw" style="font-size:12px">Example Univ. Hospital, Oslo</span>`)}
+          ${cf("C08", `${ph("PATIENT INFO", "15223-1", "ISO 15223-1 Patient information website")}<span class="small">${esc(d.patient_site)}</span>`)}
         </div>
         <div class="icard"><span class="side">Back</span>
-          ${cf("C07", `<span>${S.factory.replace('class="s"', "")}</span><span class="small">GlobalMed · 123 Technology Dr, Somewhere, US 00000 · www.globalmed.example</span>`)}
-          ${cf("C03", `<span class="small"><b>REF</b></span><span>${esc(d.ref)}</span>`)}
+          ${cf("C07", `${phc("C07", "MFR")}<span class="small">GlobalMed · 123 Technology Dr, Somewhere, US 00000 · www.globalmed.example</span>`)}
+          ${cf("C03", `${phc("C03", "REF")}<span>${esc(d.ref)}</span>`)}
           <div class="sticker">${cf("C05", matrix(D.hri, 16), "dmw")}<div style="display:flex;flex-direction:column;gap:2px">
-            ${cf("C04", `<span class="small"><b>UDI</b></span><span class="small" style="font-family:'Courier New',monospace">${esc(D.hri.replace(/\(1[07]\)|\(21\)/g, (m) => "\n" + m)).replace(/\n/g, "<br>")}</span>`)}
-            ${cf("C06", `<span class="small"><b>LOT</b></span><span class="small">${esc(d.lot)} · <b>SN</b> ${esc(d.sn)}</span>`)}</div></div>
+            ${cf("C04", `${phc("C04", "UDI")}<span class="small" style="font-family:'Courier New',monospace">${esc(D.hri.replace(/\(1[07]\)|\(21\)/g, (m) => "\n" + m)).replace(/\n/g, "<br>")}</span>`)}
+            ${cf("C06", `${ph("LOT", "5.1.5", "ISO 15223-1 5.1.5 Batch code")}<span class="small">${esc(d.lot)}</span>${ph("SN", "5.1.7", "ISO 15223-1 5.1.7 Serial number")}<span class="small">${esc(d.sn)}</span>`)}</div></div>
         </div>
       </div>
       <div class="grid g2" style="margin-top:18px">

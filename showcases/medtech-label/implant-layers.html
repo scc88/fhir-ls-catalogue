@@ -130,10 +130,10 @@ table.el td.o { color: var(--muted); white-space: nowrap; }
     </div>
     <aside class="meta" id="meta" aria-live="polite"></aside>
   </div>
-  <p class="note">Illustrative: the shapes are schematic and the label symbols and matrix code are placeholders, not ISO 15223-1 artwork or a scannable code. Every name, identifier, value and code comes from the FHIR resources of the synthetic use case (DeviceDefinition, Device, Composition, Organization, RegulatedAuthorization, DeviceAssociation, Procedure, Patient, Provenance). The alloy shares are the midpoints of the composition ranges. The device, companies, patient and data are fictitious.</p>
+  <p class="note">Illustrative: the shapes are schematic and the matrix code is not scannable. Dashed, hatched boxes on the label and the implant card stand for ISO 15223-1 symbols: the artwork is copyrighted and not reproduced, and each box shows the clause number that the data carries. Every name, identifier, value and code comes from the FHIR resources of the synthetic use case (DeviceDefinition, Device, Composition, Organization, RegulatedAuthorization, DeviceAssociation, Procedure, Patient, Provenance). The alloy shares are the midpoints of the composition ranges. The device, companies, patient and data are fictitious.</p>
 </main>
 <script src="../vendor/three-r149.min.js"></script>
-<script src="data/mtl-data.js"></script>
+<script src="data/mtl-data.js?v=20261218b"></script>
 <script>
 (function () {
   "use strict";
@@ -196,6 +196,20 @@ table.el td.o { color: var(--muted); white-space: nowrap; }
     g.font = `700 ${size || 20}px ${FONT}`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = "#1d1d1f"; g.fillText(t, x + w / 2, y + h / 2 + 1);
     g.textAlign = "left"; g.textBaseline = "alphabetic";
   }
+  // placeholder for a copyrighted ISO 15223-1 symbol: dashed, hatched box with a short label and the clause number
+  function iso(g, x, y, w, h, label, clause) {
+    g.save();
+    g.beginPath(); g.rect(x, y, w, h); g.clip();
+    g.fillStyle = "#fff8f0"; g.fillRect(x, y, w, h);
+    g.strokeStyle = "#ffe0c2"; g.lineWidth = 3;
+    for (let k = -h; k < w; k += 9) { g.beginPath(); g.moveTo(x + k, y + h); g.lineTo(x + k + h, y); g.stroke(); }
+    g.restore();
+    g.setLineDash([6, 4]); g.strokeStyle = "#b25000"; g.lineWidth = 2.5; g.strokeRect(x, y, w, h); g.setLineDash([]);
+    g.fillStyle = "#7a3e00"; g.textAlign = "center";
+    g.font = `800 ${Math.round(h * 0.34)}px ${FONT}`; g.fillText(label, x + w / 2, y + h * 0.5);
+    g.font = `600 ${Math.round(h * 0.26)}px JetBrains Mono, monospace`; g.fillText(clause, x + w / 2, y + h * 0.86);
+    g.textAlign = "left";
+  }
   // schematic 2D matrix code (deterministic pattern, not a scannable code)
   function matrix(g, x, y, n, cell) {
     let seed = 7;
@@ -220,10 +234,10 @@ table.el td.o { color: var(--muted); white-space: nowrap; }
     g.font = `600 34px ${FONT}`; g.fillText(`${DEV.trade}™ – Humeral Head, CoCr`, 48, 154);
     g.font = `500 30px ${FONT}`; g.fillStyle = "#48484d"; g.fillText(`${DEV.size_d} mm x ${DEV.size_h} mm`, 48, 196);
     g.fillStyle = "#1d1d1f";
-    const rows = [["REF", DEV.ref], ["LOT", DEV.lot], ["EXP", exp]];
-    rows.forEach(([s, v], i) => { sym(g, 48, 232 + i * 62, 82, 44, s, 20); g.font = `600 32px ${FONT}`; g.fillText(v, 148, 264 + i * 62); });
-    sym(g, 48, 432, 150, 44, "STERILE R", 20); sym(g, 210, 432, 60, 44, "MD", 20); sym(g, 282, 432, 76, 44, "UDI", 20); sym(g, 370, 432, 58, 44, "1", 20);
-    g.font = `800 40px ${FONT}`; g.fillText("CE", 446, 470); g.font = `600 26px ${FONT}`; g.fillText("1234", 506, 470);
+    const rows = [["REF", "5.1.6", DEV.ref], ["LOT", "5.1.5", DEV.lot], ["USE-BY", "5.1.4", exp]];
+    rows.forEach(([s, c, v], i) => { iso(g, 48, 228 + i * 64, 96, 52, s, c); g.font = `600 32px ${FONT}`; g.fillText(v, 160, 264 + i * 64); });
+    iso(g, 48, 424, 124, 52, "STERILE R", "5.2.4"); iso(g, 180, 424, 112, 52, "SINGLE SBS", "5.2.11"); iso(g, 300, 424, 70, 52, "MD", "5.7.7"); iso(g, 378, 424, 76, 52, "UDI", "5.7.10"); sym(g, 462, 428, 44, 44, "1", 20);
+    g.fillStyle = "#1d1d1f"; g.font = `800 40px ${FONT}`; g.fillText("CE", 524, 466); g.font = `600 26px ${FONT}`; g.fillText("1234", 584, 466);
     if (!compact) {
       g.font = `500 22px ${FONT}`; g.fillStyle = "#48484d";
       g.fillText("Do not re-use · Do not resterilize · Keep dry · ≤ 45 °C · MR Conditional", 48, 530);
@@ -250,9 +264,9 @@ table.el td.o { color: var(--muted); white-space: nowrap; }
     g.fillStyle = "#ffffff"; g.fillRect(0, 0, 640, 400); g.fillStyle = "#0a7d8c"; g.fillRect(0, 0, 640, 56);
     g.fillStyle = "#fff"; g.font = `700 28px ${FONT}`; g.fillText("Implant card", 24, 38);
     g.fillStyle = "#1d1d1f"; g.font = `700 22px ${FONT}`; g.fillText(`${DEV.trade} Humeral Head`, 24, 96);
-    sym(g, 540, 70, 70, 36, "MD", 18);
+    iso(g, 532, 66, 84, 44, "MD", "5.7.7");
     g.font = `500 18px ${FONT}`; g.fillStyle = "#48484d";
-    [["REF", DEV.ref], ["LOT", DEV.lot], ["SN", DEV.sn], ["UDI", `(01)${DEV.di}`]].forEach(([k, v], i) => g.fillText(`${k}  ${v}`, 24, 132 + i * 28));
+    [["REF", "5.1.6", DEV.ref], ["LOT", "5.1.5", DEV.lot], ["SN", "5.1.7", DEV.sn], ["UDI", "5.7.10", `(01)${DEV.di}`]].forEach(([k, c, v], i) => { iso(g, 24, 112 + i * 30, 64, 26, k, c); g.fillStyle = "#48484d"; g.font = `500 18px ${FONT}`; g.fillText(v, 98, 132 + i * 30); });
     matrix(g, 480, 120, 14, 8);
     const rows = [["Patient", filled ? patName : ""], ["Implanted on", filled ? PROC.occurrenceDateTime : ""], ["Hospital", filled ? (HOSP.name || "").split(",")[0] : ""]];
     rows.forEach(([k, v], i) => {

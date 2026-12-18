@@ -126,7 +126,7 @@
               "coding": [
                 {
                   "system": "http://hl7.org/fhir/uv/med-tech-label/CodeSystem/iso15223-symbol",
-                  "code": "5.2.12",
+                  "code": "5.2.11",
                   "display": "Single sterile barrier system"
                 }
               ],
